@@ -1,0 +1,57 @@
+Subject: AppSec tooling landscape weekly update 2026-11-09: 0 new tools, 79 updates
+Run: weekly sweep, window 2026-10-26 to 2026-11-09, run started 2026-11-09 07:52 IST
+Headline: 241 tools tracked, 0 new tools, 70 tool rows updated (79 dated updates on 58 rows, plus 12 rows with data corrections only), 171 unchanged (57 checked with no change, 28 could not be verified, 86 not reached this run).
+
+New tools added:
+None
+Note: six of the seven category sweeps ran (the SCA sweep did not, because the shared web search allowance ran out). Candidates found were launched or funded before the window (depthfirst, Dam Secure, Corgea Sighthound, Insignary Clarity AIR, Trusera ai-bom, Magnitude, LogiGear SBOM Archi, Rein Security, Cantina, Phoenix PYRUS, Seezo and Oplane seed rounds, scan-for-secrets, Hush Security, Kaademos secure-sdlc-agents), were outside the seven categories (Northstar Security, Keycard, Microsoft Agent Package Manager) or had no dated launch (OWASP AppSec Agent, Zast.ai, AISLE Open Analyzer). OWASP AppSec Agent (an OWASP Lab project with a STRIDE threat modeling agent) is not in any tab and is worth dating and adding as a regular row in a later run.
+
+AI maturity changes:
+None
+Wording changed, level unchanged, on eight rows: Black Duck Polaris Platform and Black Duck secrets detection (Signal Agentic Fix pinned as Beta or Preview, early access), Semgrep AppSec Platform (Guardian Policies and local developer rules now under GA, scheduled Agentic Workflows public beta, Guardian for Copilot early access), Mend.io AppSec Platform (Mend Intelligent Agent added as open beta), Cycode platform and Cycode Secrets Detection (Citizen Developer Security added as private preview), ArmorCode (ArmorCode Zero added as limited rollout), OpenText Fortify credential detection (Agentic Analyzer 26.4 now on the regular release cadence, no GA label stated).
+
+Notable updates:
+Apiiro, Snyk and Endor Labs, Platforms and ASPM and SCA, 2026-11-04 to 2026-11-05: all three announced Leader placements in the new Forrester Wave for Agentic Development Security Tools, Q4 2026 (12 vendors; Apiiro highest Offering score, Snyk highest Strategy score). Semgrep says it is included but does not disclose its placement. Other vendors' placements were not found and will be checked next run.
+Semgrep, SAST, Secret Scanning, SCA and Platforms and ASPM, 2026-10-26 and 2026-11-03: Guardian Policies and local developer rules are generally available; Semgrep Secrets and Guardian can now be bought self-serve from the billing page with a 30-day trial and cancelled through Stripe, no sales call; Free and Teams plans lose Managed Scans against self-hosted source control. No list price change.
+Mend, SCA and Platforms and ASPM, 2026-11-01: release 26.10.1 ships the Mend Intelligent Agent in open beta (plain-language questions, navigation, executive risk summaries); the row previously said only that AI consent was required.
+Cycode, SAST, SCA, Secret Scanning and Platforms and ASPM, 2026-11-04: Citizen Developer Security in private preview inventories non-engineers building with AI agents, their unmanaged codebases, coding agents, MCP servers and AI tools, and applies AI Guardrails and Workstation Protection.
+ArmorCode, Platforms and ASPM, 2026-11-03: ArmorCode Zero, an agent that drafts triage, groups findings by the single change that fixes them and hands remediation to coding agents (Claude Code, Codex, Muse Code named); limited rollout to selected customers, no pricing.
+OpenText Fortify, SAST, Secret Scanning and Platforms and ASPM, 2026-10-28 and about 2026-11-04: Fortify Agentic Analyzer 26.4 (LLM agents that look for broken authorisation, flawed authentication and business-logic bugs using a customer-supplied LLM endpoint) now ships on the regular Fortify release cadence; Core Application Security 26.4 puts Remediation Aviator on a per-application issue quota (10,000 to start, 1,000 per month) and adds automatic SAST to DAST correlation.
+JFrog, Platforms and ASPM, 2026-11-03: Universal Zero-Touch Remediation announced with Broadcom, Chainguard, Echo and Red Hat as patching partners (press release, vendor claim).
+Sonatype, SCA, 2026-11-04: IQ Server 209 adds a preview of the Nexus One user interface and Agent P integration under "Sonatype AI Developer" for automated dependency upgrade pull requests validated in CI through GitHub; availability label not stated, to be verified next run.
+GitHub, SAST, SCA, Secret Scanning and SBOM and AI BOM, 2026-11-02 to 2026-11-05: Dependabot now updates Microsoft Agent Package Manager manifests for AI agent skills and prompts (GA, all plans); CodeQL 2.27.3 and 2.27.4 add Python 3.15, JSON data extensions, an opt-in "ai" threat model that treats LLM output as untrusted, and fewer Java and Rust false positives; secret scanning adds SpaceX as a partner and sharper detectors; security risk assessments now show whether each repository is protected.
+Veracode, SAST, SCA, Secret Scanning, SBOM and AI BOM and Platforms and ASPM, 2026-10-28 and 2026-11-05: Static Analysis Engine v2026.10 scans C# source code (previously compiled .NET only), JDK 27, Scala 3.9 and Spring AI applications; CLI v2.55.0 adds role-based access control to "veracode scan".
+SonarQube, SAST, 2026-11-03 to 2026-11-05: a coding agent working through the SonarQube CLI or MCP server can now analyse and propose a project's intended architecture on SonarQube Cloud; portfolio hierarchies; Server 2026.5.4 LTA patch bundles the eMudhra certificate fix.
+eMudhra certificate authority compromise follow-ups, several categories, 2026-10-29 to 2026-11-05: GitLab 19.5.3 and back-ports, JFrog Xray 3.157.16 and 3.156.33, HCL AppScan SAST client 8.0.1759 and SonarQube Server 2026.5.4 all stop trusting the affected certificates; upgrade. Node2Shell and Http2Shell fixes appear in the same JFrog, HCL and Endor Labs notes.
+HCL AppScan on Cloud, SAST, SCA, Secret Scanning, SBOM and AI BOM and Platforms and ASPM, 2026-10-27 to 2026-11-04: a CLI flag to turn on AI SAST, COBOL and .env/.npmrc file support, an SCA metadata scanner for Java archives and Windows binaries, generative AI monitoring for Ollama in IAST, Node2Shell detection.
+Arnica and Aikido, SAST, SCA and Secret Scanning, 2026-11-05 and 2026-11-06: Arnica started a controlled rollout of Agentic Pentesting that confirms or rules out AI SAST findings against the running application (vendor claim); Aikido changelog #59 adds AI Cloud Analysis, the ability to challenge pentest severity and Device Protection for WSL2 and Docker.
+Open source releases: PMD 7.29.0 (2026-10-30), cdxgen v13.6.0 (2026-10-31, inventories VS Code extensions and checks for the modified Claude Code build), OWASP pytm 1.4.1 (2026-11-01, two breaking changes), Devici 2.31.0 (2026-10-27), SD Elements 2026.11.1 (2026-11-07), DefectDojo Pro v3.5.0 (2026-11-02), agent-bom 0.114.0 (2026-11-08, notes unread). No acquisitions, shutdowns or list price changes were found in the window.
+
+Other updates recorded:
+All dated updates per category, including the ones listed above: SAST 17, SCA 18, Secret Scanning 13, SBOM and AI BOM 12, Threat Modeling 3, Security Requirements 1, Platforms and ASPM 15.
+The same news item is counted once on each row it applies to.
+Rows with data corrections only (older or undated facts fixed, no dated entry): SAST 3, SCA 3, Secret Scanning 0, SBOM and AI BOM 0, Threat Modeling 0, Security Requirements 3, Platforms and ASPM 3.
+
+Checked with no change:
+SAST 10, SCA 6, Secret Scanning 7, SBOM and AI BOM 5, Threat Modeling 12, Security Requirements 14, Platforms and ASPM 3
+
+Could not be verified this run:
+28 rows had no dated vendor page that could be read (pages not reachable by the fetch tool, undated or month-level release notes, or stale release pages):
+SAST (2): Opengrep, Pixee
+SCA (2): Checkmarx SCA, OpenText Fortify Software Composition Analysis / Core Open Source Select
+Secret Scanning (2): Betterleaks, Cremit
+SBOM and AI BOM (5): Checkmarx One SBOM, OpenText Core SCA (Debricked) SBOM, Anchore Enterprise, Chainloop, Microsoft sbom-tool
+Threat Modeling (7): Threat Composer, Amazon Q Developer / Bedrock threat modeling, Seezo, Oplane, MITRE ATLAS, OWASP Agentic Security Initiative, OWASP Cornucopia and Elevation of Privilege / Cumulus
+Security Requirements (4): Jama Connect, RequirementONE, SAMMY, Jit (Security Plans)
+Platforms and ASPM (6): GitHub Advanced Security, Wiz Code, Aikido Security, Contrast One, Nullify, Mobb
+A further 86 rows were not reached before the web search allowance ran out:
+SAST 6, SCA 12, Secret Scanning 5, SBOM and AI BOM 23, Threat Modeling 15, Security Requirements 6, Platforms and ASPM 19.
+They keep their old check date and go first next week. Names are in CHANGELOG.md under 2026-11-09.
+Main reasons: the fetch tool only accepted pages that a web search had returned first, so every vendor changelog cost a search; the GitHub API was limited to this repository; and the search allowance is shared across the seven parallel category agents and ran out this week, which cut the SCA agent off at 21 searches and left the long tail (mostly SBOM, Threat Modeling and ASPM) unreached.
+
+Where to look:
+Sheet tabs changed: Feature Updates (375 to 447 rows), SAST, SCA, Secret Scanning, SBOM & AI BOM, Threat Modeling, Security Requirements, Platforms & ASPM, AI Capabilities, Scoring Matrix, Executive Summary (research cut-off date only; totals unchanged at 241 tools, AI maturity GA 162, Beta or Preview 11, Marketing claim 15, None 53); New Entrants tab has no new rows
+Commit: https://github.com/yashwanthgk88/appsec-tooling-landscape/commit/2532d5c4a44e41b87d7d00c6e643764489be1843
+Workbook: https://github.com/yashwanthgk88/appsec-tooling-landscape/blob/main/AppSec_Tooling_Landscape_2026.xlsx
+
+Email to yashwanth.k@gds.ey.com was not sent: no Gmail or Outlook mail tool is connected in this session.
