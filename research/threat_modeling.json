@@ -22,7 +22,7 @@
       "indicative_cost_usd": "Not publicly disclosed; enterprise deals commonly reported in the mid five to six figures per year (unverified)",
       "pricing_confidence": "Low",
       "best_fit_for": "Regulated enterprises wanting library-driven, compliance-mapped threat models with an AI on-ramp; teams already on IriusRisk Community",
-      "last_verified": "2026-11-02",
+      "last_verified": "2026-11-09",
       "sources": "https://www.iriusrisk.com/ai-threat-modeling | https://www.iriusrisk.com/documentation/use-our-ai-assistant-jeff | https://www.iriusrisk.com/threat-modeling-platform | https://siliconangle.com/2026/01/08/threatmodeler-acquires-competing-threat-modeling-startup-iriusrisk/ | https://www.gartner.com/reviews/market/threat-modeling-automation"
     },
     {
@@ -45,7 +45,7 @@
       "indicative_cost_usd": "Not publicly disclosed; enterprise deals typically six figures per year (unverified)",
       "pricing_confidence": "Low",
       "best_fit_for": "Large enterprises and US federal agencies needing cloud-native, portfolio-scale threat modeling with FedRAMP and MCP-driven automation",
-      "last_verified": "2026-11-02",
+      "last_verified": "2026-11-09",
       "sources": "https://www.threatmodeler.ai/ | https://www.threatmodeler.ai/products/cloudmodeler | https://www.threatmodeler.ai/platform | https://siliconangle.com/2026/01/08/threatmodeler-acquires-competing-threat-modeling-startup-iriusrisk/ | https://finance.yahoo.com/news/threatmodeler-raises-60-million-invictus-133000790.html",
       "recent_updates": [
         {
@@ -70,8 +70,8 @@
       "type": "Commercial",
       "deployment": "SaaS / On-prem (self-managed) - on-prem historically offered; confirm current terms",
       "languages_coverage": "Questionnaires/surveys (primary), imported threat models (Devici, diagrams), code repository scans, natural language questions to Navigator, agent queries via MCP",
-      "key_features": "Survey-driven generation of security requirements (8,000+ pre-built) | 100+ compliance frameworks incl. PCI DSS, NIST 800-53, ISO 27001, SOC 2, HIPAA, OWASP | Just-in-Time Training | Jira/ADO push and CI/CD gating | Devici integration for diagrammatic threat models | ZeroPath AI SAST validation loop (per vendor page)",
-      "ai_capabilities": "AI-generated threat model from diagram/code: no (requirements are rule-derived; Devici supplies AI diagram generation) | AI assistant for threats and mitigations: Navigator answers requirement, control and regulatory questions in context | LLM-based diagram creation: no (via Devici) | AI threat libraries for AI/ML/LLM/agentic systems: content for AI-generated code and agentic workflows; 'SD Elements for Agentic AI Workflow' released 2026-02-19, documented from release 2026.8.1 as a four-stage prompt pipeline (Survey, Generate, Apply, Verify) with /generate-security-skill-files (SKILL.md generation), /verify-with-scanner and /generate-issue-tracker-tasks prompts | Agent/MCP: SD Elements MCP Server lets Copilot, Cursor, Claude query requirements while coding; /sync-devici-threat-model workflow prompt imports Devici threat models into SD Elements projects (release 2026.9.1; needs the devici and zeropath features enabled); release 2026.10.1 adds MCP OAuth setup guides (admin and user) for connecting Claude Code, GitHub Copilot in VS Code and ChatGPT Codex to the MCP Server | Model used: not publicly disclosed | On-prem AI: not disclosed",
+      "key_features": "Survey-driven generation of security requirements (8,000+ pre-built) | 100+ compliance frameworks incl. PCI DSS, NIST 800-53, ISO 27001, SOC 2, HIPAA, OWASP | Just-in-Time Training | Jira/ADO push and CI/CD gating | Devici integration for diagrammatic threat models | ZeroPath AI SAST validation loop (per vendor page) | Release 2026.10.1 (release notes dated 2026-10-10) added CJIS and GovRAMP countermeasures and compliance reports, Canadian ITSP.10.033 controls, countermeasures and a compliance report, more specific IEC 62443 countermeasures and requirements, and new components including macOS, FreeRTOS and Next.js",
+      "ai_capabilities": "AI-generated threat model from diagram/code: no (requirements are rule-derived; Devici supplies AI diagram generation) | AI assistant for threats and mitigations: Navigator answers requirement, control and regulatory questions in context | LLM-based diagram creation: no (via Devici) | AI threat libraries for AI/ML/LLM/agentic systems: content for AI-generated code and agentic workflows; 'SD Elements for Agentic AI Workflow' released 2026-02-19, documented from release 2026.8.1 as a four-stage prompt pipeline (Survey, Generate, Apply, Verify) with /generate-security-skill-files (SKILL.md generation), /verify-with-scanner and /generate-issue-tracker-tasks prompts; release 2026.10.1 reorganised AI Security content to separate LLM use cases, fine-tuning and training, and role-based from role-agnostic content | Agent/MCP: SD Elements MCP Server lets Copilot, Cursor, Claude query requirements while coding; /sync-devici-threat-model workflow prompt imports Devici threat models into SD Elements projects (release 2026.9.1; needs the devici and zeropath features enabled); release 2026.10.1 (release notes dated 2026-10-10) added OAuth sign-in for the MCP Server so users connect by signing in to SD Elements instead of using an API key (Claude, GitHub Copilot in VS Code and ChatGPT Codex; SaaS customers only, off by default), an 'Allow MCP server access' global permission granted by default to roles that can create API keys, and admin and user MCP OAuth setup guides; releases 2026.10.2 (2026-10-24) and 2026.11.1 (2026-11-07) list no documented changes | Model used: not publicly disclosed | On-prem AI: not disclosed",
       "ai_maturity": "GA (Navigator and MCP server marketed as available; Agentic AI Workflow launched Feb 2026)",
       "ai_verified_source": "https://www.securitycompass.com/sdelements/navigator/",
       "integrations": "Jira, GitHub, GitLab, Azure DevOps, Jenkins, GitHub Actions, GitLab CI, Copilot, Claude (Claude Code), Cursor, ChatGPT Codex (via MCP OAuth, release 2026.10.1), REST API, Devici, Splunk",
@@ -82,9 +82,15 @@
       "indicative_cost_usd": "Not publicly disclosed; enterprise deals commonly six figures per year (unverified)",
       "pricing_confidence": "Low",
       "best_fit_for": "Compliance-driven organisations that need traceable security requirements and audit evidence, and want agents to consume them via MCP",
-      "last_verified": "2026-10-19",
+      "last_verified": "2026-11-09",
       "sources": "https://www.securitycompass.com/sdelements/ | https://www.securitycompass.com/sdelements/navigator/ | https://docs.sdelements.com/release/latest/guide/docs/whatsnew.html | https://finance.yahoo.com/news/security-compass-releases-solution-address-133000786.html | https://www.gartner.com/reviews/market/threat-modeling-automation/vendor/security-compass/product/sd-elements",
       "recent_updates": [
+        {
+          "date": "2026-11-07",
+          "type": "Release",
+          "summary": "SD Elements release 2026.11.1 was published on 7 November 2026 per the docs release notes page; the page lists no documented changes for it (the same is true of 2026.10.2 on 24 October 2026). The most recent release with documented changes remains 2026.10.1, which the release notes date 10 October 2026: OAuth sign-in for the MCP Server (SaaS only, off by default, Claude, GitHub Copilot in VS Code and ChatGPT Codex), an 'Allow MCP server access' permission, and CJIS, GovRAMP and Canadian ITSP.10.033 content.",
+          "source": "https://docs.sdelements.com/master/guide/docs/release_notes/"
+        },
         {
           "date": "2026-10-19",
           "type": "Release",
@@ -101,11 +107,11 @@
       "type": "Commercial (free tier)",
       "deployment": "SaaS (annual billing); no on-prem published",
       "languages_coverage": "Diagrams (collaborative canvas), natural language architecture descriptions, code repositories via Code Genius (JavaScript, TypeScript, Python, Java, C#, C, C++), agent prompts via MCP",
-      "key_features": "10+ methodologies incl. STRIDE, LINDDUN, MAESTRO | Devici Codex curated threat and mitigation library keyed on component attributes | Real-time collaborative diagramming | Jira and Azure DevOps task push | SD Elements export for requirements | Flat enterprise pricing (no per-user/per-model fees)",
-      "ai_capabilities": "AI-generated threat model from description (paste text, canvas rendered with components, flows, trust boundaries) and from code repo (Code Genius, enterprise) | AI assistant for threats and mitigations (Codex attaches threats/default mitigations; AI-curated library covers adversarial ML, prompt injection, data poisoning) | LLM-based diagram creation: yes | AI threat libraries for AI/ML/LLM/agentic: MAESTRO framework plus AI-specific threat content | Agent/MCP: Devici MCP for Cursor, Claude Code, VS Code + Copilot (enterprise); User-role-scoped API tokens for least-privilege MCP access and /sync-devici-threat-model prompt to sync models with SD Elements MCP (v2.30.0, Sept 2026) | Model used: not publicly disclosed | On-prem AI: no",
+      "key_features": "10+ methodologies incl. STRIDE, LINDDUN, MAESTRO | Devici Codex curated threat and mitigation library keyed on component attributes | Real-time collaborative diagramming | Jira and Azure DevOps task push | SD Elements export for requirements | Flat enterprise pricing (no per-user/per-model fees) | v2.31.0 (2026-10-27): SD Elements custom attributes sync into the Devici Codex and can be applied to threat model elements, 'Not Applicable' threat status, canvas usability improvements (drag without delay, resize without selecting, easier connections below 100% zoom, Esc cancels drag, Shift+click multi-select, keyboard shortcut list), newest-first comment threads, closer OTM and draw.io import fidelity",
+      "ai_capabilities": "AI-generated threat model from description (paste text, canvas rendered with components, flows, trust boundaries) and from code repo (Code Genius, enterprise) | AI assistant for threats and mitigations (Codex attaches threats/default mitigations; AI-curated library covers adversarial ML, prompt injection, data poisoning) | LLM-based diagram creation: yes | AI threat libraries for AI/ML/LLM/agentic: MAESTRO framework plus AI-specific threat content | Agent/MCP: Devici MCP for Cursor, Claude Code, VS Code + Copilot (enterprise); User-role-scoped API tokens for least-privilege MCP access and /sync-devici-threat-model prompt to sync models with SD Elements MCP (v2.30.0, Sept 2026); v2.31.0 (Oct 2026) fixed Devici MCP tools so they run without being called by name | Model used: not publicly disclosed | On-prem AI: no",
       "ai_maturity": "GA (free tier has limited AI; Code Genius and MCP are enterprise features)",
       "ai_verified_source": "https://www.securitycompass.com/devici/ai-infusion/",
-      "integrations": "Jira, Azure DevOps, GitHub, Splunk, SD Elements (OTM export and /sync-devici-threat-model MCP workflow prompt), MCP (Cursor, Claude, Copilot; role-scoped API tokens), SSO/SAML, API",
+      "integrations": "Jira, Azure DevOps, GitHub, Splunk, SD Elements (OTM export, /sync-devici-threat-model MCP workflow prompt, and SD Elements custom attributes synced into the Codex since v2.31.0), MCP (Cursor, Claude, Copilot; role-scoped API tokens), OTM and draw.io import, SSO/SAML, API",
       "sectors_reference_customers": "Not publicly disclosed; positioned for developer teams in mid-market and enterprise",
       "analyst_position": "Gartner Peer Insights listed (0 reviews); no MQ/Wave",
       "cons_known_gaps": "SaaS only, no self-hosted option for air-gapped clients | Code Genius language coverage excludes Go, Rust, Kotlin, Swift and IaC | Positioning versus SD Elements still settling post-acquisition | Small vendor footprint pre-acquisition (1-10 employees per Crunchbase) | LLM and data-handling details not published",
@@ -113,9 +119,15 @@
       "indicative_cost_usd": "Free tier $0; enterprise custom, marketed as not scaling with users or models",
       "pricing_confidence": "Medium",
       "best_fit_for": "Developer-led teams wanting fast collaborative diagram-based modelling with MAESTRO and AI drafts, without per-seat cost growth",
-      "last_verified": "2026-11-02",
+      "last_verified": "2026-11-09",
       "sources": "https://www.securitycompass.com/devici/ai-infusion/ | https://www.securitycompass.com/devici/pricing | https://www.businesswire.com/news/home/20250603655492/en/Security-Compass-Acquires-Devici-to-Expand-Threat-Modeling-Capabilities | https://www.crunchbase.com/organization/devici",
       "recent_updates": [
+        {
+          "date": "2026-10-27",
+          "type": "Release",
+          "summary": "Devici 2.31.0 (27 October 2026) adds an SD Elements custom attributes integration (custom attributes from SD Elements sync into the Devici Codex and can be applied to threat model elements), a 'Not Applicable' threat status, and canvas usability improvements (drag without delay, resize without selecting first, easier connections when zoomed out, Esc to cancel a drag, Shift+click multi-select, keyboard shortcut list). Fixes include newest-first comment threads, closer OTM and draw.io import fidelity, and Devici MCP tools running without being called by name.",
+          "source": "https://docs.devici.com/latest/release-notes/"
+        },
         {
           "date": "2026-09-16",
           "type": "Release",
@@ -144,7 +156,7 @@
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "Low",
       "best_fit_for": "Teams that want AI-first, code-to-threat-model automation with their own LLM keys and existing SecureFlag training",
-      "last_verified": "2026-10-26",
+      "last_verified": "2026-11-09",
       "sources": "https://www.secureflag.com/threat-modeling/ | https://blog.secureflag.com/2026/01/13/code-repo-to-threatcanvas/ | https://owasp.github.io/blog/2024/05/30/secureflag-threatcanvas-member-benefit | https://www.gartner.com/reviews/market/threat-modeling-automation/vendor/secureflag/product/threat-canvas | https://www.securecodewarrior.com/article/threat-modeling-with-ai-turning-every-developer-into-a-threat-modeler",
       "recent_updates": [
         {
@@ -175,7 +187,7 @@
       "indicative_cost_usd": "$0",
       "pricing_confidence": "High",
       "best_fit_for": "Quick STRIDE DFD exercises, training, Microsoft-stack teams with no budget",
-      "last_verified": "2026-10-26",
+      "last_verified": "2026-11-09",
       "sources": "https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-releases | https://versprite.com/threat-modeling-tools/threat-modeling-tools-compared/ | https://www.gartner.com/reviews/market/threat-modeling-automation"
     },
     {
@@ -198,7 +210,7 @@
       "indicative_cost_usd": "$0",
       "pricing_confidence": "High",
       "best_fit_for": "Teams needing a free, auditable diagram-based tool with Git-native storage and Cornucopia gameplay",
-      "last_verified": "2026-10-26",
+      "last_verified": "2026-11-09",
       "sources": "https://github.com/owasp/threat-dragon/releases | https://owasp.org/www-project-threat-dragon/ | https://github.com/OWASP/threat-dragon"
     },
     {
@@ -209,20 +221,28 @@
       "type": "Open source",
       "deployment": "Desktop / CI (Python library, CLI, Docker)",
       "languages_coverage": "Threat-model-as-code in Python; natural language via pytmGPT (OpenAI) to draft models",
-      "key_features": "Programmatic model definition with 100+ threat rules (INP, CR, AC, DS, DE, DO, HA, SC, AA, LB, API, DR, LLM01-LLM09) | DFD and sequence diagram generation | Markdown/HTML/JSON/reveal.js outputs | OpenSSF Best Practices badge | Version-control friendly | v1.4.0 (latest on GitHub Releases): dedicated LLM element class with LLM-specific threat definitions, likelihood field on findings, Pydantic v2 internal model, Python 3.11 minimum, sqlDump removed",
+      "key_features": "Programmatic model definition with 100+ threat rules (INP, CR, AC, DS, DE, DO, HA, SC, AA, LB, API, DR, LLM01-LLM09) | DFD and sequence diagram generation | Markdown/HTML/JSON/reveal.js outputs | OpenSSF Best Practices badge | Version-control friendly | v1.4.0 (July 2026): dedicated LLM element class with LLM-specific threat definitions, likelihood field on findings, Pydantic v2 internal model, Python 3.11 minimum, sqlDump removed | v1.4.1 (2026-11-01): threat conditions validated at load time against a fixed set of 362 allowed names, LLM element usable in threat conditions, unused SetOfProcesses element removed, cyclic boundary parents raise ValueError, JSON dumps/loads round trip fixed, out-of-scope elements no longer inherit findings, Graphviz label escaping and UTF-8 template fixes, new README section on tm_skills, standard pyproject metadata, releases now published by a tag-triggered GitHub Actions workflow with PyPI Trusted Publishing",
       "ai_capabilities": "AI-generated threat model from description: pytmGPT (OpenAI) drafts a pytm model from natural language | AI assistant: no | LLM threat library: LLM01-LLM09 rules covering LLM application threats | Agent/MCP: none official | Model: OpenAI via user key | On-prem AI: not built in",
       "ai_maturity": "Beta or Preview (pytmGPT is community-contributed helper)",
       "ai_verified_source": "https://github.com/OWASP/pytm",
       "integrations": "CI/CD via CLI; Git; no Jira/ADO connectors",
       "sectors_reference_customers": "Engineering-centric teams; 1.2k GitHub stars",
       "analyst_position": "not rated",
-      "cons_known_gaps": "Requires Python skills; low accessibility for non-engineers | No GUI or collaboration | Threat rule quality is coarse (attribute-flag matching) | Sparse release cadence (latest release v1.4.0; no release in the 21 Sep to 5 Oct 2026 window) | v1.4.0 raises the minimum Python to 3.11 and requires Pydantic v2, which can break older model scripts | pytmGPT is a thin OpenAI wrapper",
+      "cons_known_gaps": "Requires Python skills; low accessibility for non-engineers | No GUI or collaboration | Threat rule quality is coarse (attribute-flag matching) | Release cadence irregular (v1.4.0 July 2026, then v1.4.1 on 2026-11-01 after a four-month gap) | v1.4.0 raises the minimum Python to 3.11 and requires Pydantic v2, which can break older model scripts | v1.4.1 is a breaking release for some models: threat conditions using unsupported names now fail at load time and models referencing SetOfProcesses must drop it | pytmGPT is a thin OpenAI wrapper | GitHub Releases page did not surface the 1.4.x tags at fetch time; PyPI is the reliable version record",
       "pricing_model": "Free",
       "indicative_cost_usd": "$0",
       "pricing_confidence": "High",
       "best_fit_for": "Platform and DevSecOps teams that want threat models versioned next to code in CI",
-      "last_verified": "2026-10-26",
-      "sources": "https://github.com/OWASP/pytm | https://versprite.com/threat-modeling-tools/threat-modeling-tools-compared/ | https://cybersectools.com/categories/threat-modeling"
+      "last_verified": "2026-11-09",
+      "sources": "https://github.com/OWASP/pytm | https://versprite.com/threat-modeling-tools/threat-modeling-tools-compared/ | https://cybersectools.com/categories/threat-modeling",
+      "recent_updates": [
+        {
+          "date": "2026-11-01",
+          "type": "Release",
+          "summary": "pytm 1.4.1 was published to PyPI on 1 November 2026, the first release since 1.4.0 in July 2026. It validates threat conditions at load time against a fixed set of 362 allowed names (conditions with unsupported names now fail at load rather than raising NameError at evaluation), makes the LLM element usable in threat conditions, removes the unused SetOfProcesses element, raises ValueError on cyclic boundary parents, fixes JSON dumps/loads round trips, finding inheritance for out-of-scope elements, Graphviz label escaping and UTF-8 template reading, adds a README section on tm_skills, and moves releases to a tag-triggered GitHub Actions workflow with PyPI Trusted Publishing. Two of the changes are breaking for existing models.",
+          "source": "https://pypi.org/project/pytm/"
+        }
+      ]
     },
     {
       "tool": "Threagile",
@@ -244,7 +264,7 @@
       "indicative_cost_usd": "$0",
       "pricing_confidence": "High",
       "best_fit_for": "DevSecOps teams wanting version-controlled, pipeline-executed threat models with PDF evidence",
-      "last_verified": "2026-10-26",
+      "last_verified": "2026-11-09",
       "sources": "https://github.com/Threagile/threagile | https://versprite.com/threat-modeling-tools/threat-modeling-tools-compared/ | https://plurilock.com/glossary/threat-modeling-as-code/"
     },
     {
@@ -267,7 +287,7 @@
       "indicative_cost_usd": "$0 plus LLM tokens",
       "pricing_confidence": "High",
       "best_fit_for": "AppSec teams prototyping AI-assisted STRIDE, or as a reference implementation for an internal BYO-LLM tool",
-      "last_verified": "2026-11-02",
+      "last_verified": "2026-11-09",
       "sources": "https://github.com/mrwadams/stride-gpt | https://github.com/mrwadams/stride-gpt/releases | https://github.com/mrwadams/mcp-stride-gpt | https://pypi.org/project/stride-gpt/",
       "recent_updates": [
         {
@@ -358,7 +378,7 @@
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "Azure-heavy shops wanting compliance-mapped automated models with CSPM in one console; evaluate carefully",
-      "last_verified": "2026-10-19",
+      "last_verified": "2026-11-09",
       "sources": "https://www.aristiun.com/automated-threat-modeling-using-ai | https://github.com/marketplace/aristiun-aribot | https://github.com/aristiun/aribot-mcp | https://mcpservers.org/tr/servers/aristiun/aribot-mcp | https://www.gartner.com/reviews/market/threat-modeling-automation",
       "recent_updates": []
     },
@@ -497,7 +517,7 @@
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "Mapping threat models to ATT&CK-based detection coverage; adjacent, not core",
-      "last_verified": "2026-11-02",
+      "last_verified": "2026-11-09",
       "sources": "https://www.tidalcyber.com/"
     },
     {
@@ -543,7 +563,7 @@
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "Engineering orgs adopting AI coding agents that want design-time guardrails and PR enforcement",
-      "last_verified": "2026-11-02",
+      "last_verified": "2026-11-09",
       "sources": "https://www.devarmor.com/ | https://cybersectools.com/categories/threat-modeling",
       "recent_updates": [
         {
@@ -705,7 +725,7 @@
       "indicative_cost_usd": "Free to several thousand USD per training seat (unverified)",
       "pricing_confidence": "Low",
       "best_fit_for": "Building the human practice and culture before or alongside tooling",
-      "last_verified": "2026-11-02",
+      "last_verified": "2026-11-09",
       "sources": "https://shostack.org/resources/threat-modeling | https://shostack.org/blog | https://owasp.org/www-project-cumulus/ | https://owasp.org/www-project-cornucopia/",
       "recent_updates": [
         {
@@ -929,7 +949,7 @@
       "indicative_cost_usd": "Free; self-hosting infrastructure and LLM token costs only",
       "pricing_confidence": "High",
       "best_fit_for": "Teams wanting a free, self-hosted, AI-assisted successor to Threat Dragon with TM-BOM portability; pilots and internal accelerators; not yet for regulated client delivery",
-      "last_verified": "2026-10-26",
+      "last_verified": "2026-11-09",
       "sources": "https://www.precogly.org/ | https://github.com/precogly/precogly | https://github.com/OWASP/Precogly | https://precogly.github.io/precogly/concepts/threat-model-as-code/",
       "recent_updates": [
         {
