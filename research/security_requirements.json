@@ -9,28 +9,34 @@
       "type": "Commercial",
       "deployment": "Hybrid (SaaS standard; on-site/on-prem deployment offered for US and Canadian federal editions)",
       "languages_coverage": "8,000+ requirements mapped to 100+ frameworks: PCI DSS, NIST 800-53, ISO 27001, SOC 2, HIPAA, NIST SSDF, NIST CSF 2.0 (compliance reports added Aug 2026), OWASP ASVS 5.0 (content for all three levels added in release 2026.8.2, 29 Aug 2026), OWASP Top 10 (2025), CWE, GDPR, EU CRA (countermeasures and weaknesses expanded in 2026.8.2), ANSI/ISA 62443 (four regulations added Aug 2026), NIST SP 800-218A and OWASP Agentic Skills Top 10 (AI content), MITRE EMB3D (threat library), Australian ISM, BSI, FDA, HDS, SAP security baseline (ABAP, Java, HANA, BTP). Tech stacks: survey-driven profiles covering web, mobile, cloud (AWS/Azure/GCP), containers, APIs, embedded, hardware/firmware, SaaS/COTS, AI/ML systems",
-      "key_features": "Survey/questionnaire-driven requirement generation from application profile and architecture|Deterministic requirements engine with 8,000+ requirements and fortnightly content updates|Traceability: push requirements as tasks to Jira (incl. OAuth and comment sync), Azure DevOps (OAuth 2.0 via Microsoft Entra ID since 2026.11.1, 7 Nov 2026; custom application and project property placeholders in field mappings), GitHub, GitLab with status sync|Verification mapping: SAST/DAST validation incl. ZeroPath AI SAST and CI hooks (Jenkins, GitHub Actions, GitLab CI); scan report uploads accept listed file types up to a 16 MB default limit (documented in 2026.10.1, 10 Oct 2026)|Agentic AI Workflow: MCP tools and workflow prompts (survey, generate, apply, verify staged handoff; skill-file generation; Devici threat model sync) enabled by default since 2026.8.2|MCP server OAuth sign-in: SaaS administrators can enable OAuth for the MCP server and users connect Claude Code, GitHub Copilot in VS Code and ChatGPT Codex with OAuth (release 2026.10.1, 10 Oct 2026)|Import of Devici threat models as project-specific countermeasures (since 2026.6.1)|Compliance reporting and audit-ready evidence (vendor claims 50-70% audit-prep reduction)|Just-in-Time Training (JITT) attached to requirements",
+      "key_features": "Survey/questionnaire-driven requirement generation from application profile and architecture|Deterministic requirements engine with 8,000+ requirements and fortnightly content updates|Traceability: push requirements as tasks to Jira (incl. OAuth and comment sync), Azure DevOps (OAuth 2.0 via Microsoft Entra ID, documented in 2026.11.1/2026.11.2, Nov 2026; custom application and project property placeholders in field mappings), GitHub, GitLab with status sync|Verification mapping: SAST/DAST validation incl. ZeroPath AI SAST (ZeroPath integration documented as beta with a '/zp-code-scan-verification-validation' workflow prompt in 2026.11.2) and CI hooks (Jenkins, GitHub Actions, GitLab CI); scan report uploads accept listed file types up to a 16 MB default limit (documented in 2026.10.1, 10 Oct 2026)|Agentic AI Workflow: MCP tools and workflow prompts (survey, generate, apply, verify staged handoff; skill-file generation; Devici threat model sync) enabled by default since 2026.8.2; dedicated Workflow Prompts documentation on managing, creating and securing prompts (2026.11.2)|MCP server OAuth sign-in: SaaS administrators can enable OAuth for the MCP server and users connect Claude Code, GitHub Copilot in VS Code, GitHub Copilot CLI (2026.11.2) and ChatGPT Codex with OAuth (release 2026.10.1, 10 Oct 2026)|Import of Devici threat models as project-specific countermeasures (since 2026.6.1)|Compliance reporting and audit-ready evidence (vendor claims 50-70% audit-prep reduction); Executive Overview Dashboards export the global activity log as CSV with a content column (2026.11.2)|Activity log records note and comment text for Countermeasure Details, Verification Notes and Project Settings, with a prefix marking agent-written entries (2026.11.2)|Just-in-Time Training (JITT) attached to requirements",
       "ai_capabilities": {
         "ai_generated_requirements": "Requirements are deterministic (library-driven), not LLM-generated; architecture-to-requirements via survey and via Devici OTM import; agentic workflow can drive the survey and apply countermeasures through MCP",
         "ai_assistant_over_standards": "Navigator: built-in AI assistant answering security/regulatory questions in context of a requirement (beta July 2024; Navigator v7 model default since 2026.6.3; disabled by default on AI Services deployments with a disclaimer since 2026.2.1)",
-        "ai_mapping_findings_to_requirements": "Automated validation of requirements against SAST results (ZeroPath integration); 'scan-for-verification-validation' workflow prompt uses LLM scans to post verification notes against countermeasures (2026.5.2); '/verify-with-scanner' available by default since 2026.8.2",
+        "ai_mapping_findings_to_requirements": "Automated validation of requirements against SAST results (ZeroPath integration; documented as beta with dedicated integration, setup and troubleshooting pages and a '/zp-code-scan-verification-validation' workflow prompt in 2026.11.2, Nov 2026); 'scan-for-verification-validation' workflow prompt uses LLM scans to post verification notes against countermeasures (2026.5.2); '/verify-with-scanner' available by default since 2026.8.2",
         "automated_design_review": "Via Devici (sister product) threat modelling; '/sync-devici-threat-model' workflow prompt exports Open Threat Models from Devici into SD Elements (2026.9.1, 12 Sept 2026); not native LLM design review",
-        "agent_mcp_integration": "MCP server with integration tools and workflow prompts enabled by default (no feature flag) since 2026.8.2; OAuth sign-in to the MCP server for Claude Code, GitHub Copilot in VS Code and ChatGPT Codex, enabled per SaaS tenant by administrators (release 2026.10.1, 10 Oct 2026); pre-built countermeasure skill files for OWASP Top 10 Web/API, Docker, and OWASP Top 10 for Web in Rust and Go (added in 2026.9.1, 12 Sept 2026); delivers requirements to GitHub Copilot, Cursor, Claude and generic LLM agents; 'SD Elements for Agentic AI Workflow' announced 20 Feb 2026 (paid upgrade)",
+        "agent_mcp_integration": "MCP server with integration tools and workflow prompts enabled by default (no feature flag) since 2026.8.2; OAuth sign-in to the MCP server for Claude Code, GitHub Copilot in VS Code and ChatGPT Codex, enabled per SaaS tenant by administrators (release 2026.10.1, 10 Oct 2026); GitHub Copilot CLI setup steps and a 'Mismatching redirect URI' OAuth troubleshooting entry added in 2026.11.2 (Nov 2026); Workflow Prompts documentation now covers managing, creating and securing prompts, and agent-written notes and comments are prefixed in the activity log (2026.11.2); pre-built countermeasure skill files for OWASP Top 10 Web/API, Docker, and OWASP Top 10 for Web in Rust and Go (added in 2026.9.1, 12 Sept 2026); delivers requirements to GitHub Copilot, Cursor, Claude and generic LLM agents; 'SD Elements for Agentic AI Workflow' announced 20 Feb 2026 (paid upgrade)",
         "model_used": "Not publicly disclosed; no BYO-LLM statement found"
       },
       "ai_maturity": "GA (Agentic AI Workflow / MCP announced Feb 2026 as released; Navigator model and data handling not disclosed)",
-      "ai_verified_source": "https://docs.sdelements.com/master/guide/docs/release_notes/",
-      "integrations": "Jira, Azure DevOps (OAuth 2.0 with Microsoft Entra ID since 2026.11.1, 7 Nov 2026), GitHub, GitLab, ServiceNow, Jenkins, GitHub Actions, GitLab CI, REST API, MCP server (Claude Code, GitHub Copilot, ChatGPT Codex, Cursor; OAuth sign-in since 2026.10.1, 10 Oct 2026), ZeroPath and other SAST, Devici threat modelling (OTM; Devici 2.31.0 of 27 Oct 2026 syncs SD Elements custom attributes into the Devici Codex)",
+      "ai_verified_source": "https://docs.sdelements.com/release/latest/guide/docs/whatsnew.html",
+      "integrations": "Jira, Azure DevOps (OAuth 2.0 with Microsoft Entra ID, documented in 2026.11.1/2026.11.2, Nov 2026), GitHub, GitLab, ServiceNow, Jenkins, GitHub Actions, GitLab CI, REST API, MCP server (Claude Code, GitHub Copilot in VS Code, GitHub Copilot CLI since 2026.11.2, ChatGPT Codex, Cursor; OAuth sign-in since 2026.10.1, 10 Oct 2026), ZeroPath (integration labelled beta in 2026.11.2 documentation) and other SAST, Devici threat modelling (OTM; Devici 2.31.0 of 27 Oct 2026 syncs SD Elements custom attributes into the Devici Codex)",
       "sectors_reference_customers": "Financial services (top-3 North American bank case study: 51% fewer findings in new apps), US and Canadian federal government (dedicated editions), regulated enterprises; 'hundreds of development teams'",
       "analyst_position": "De facto category leader for security requirements management; no dedicated Gartner MQ for this category. Listed as Gartner Peer Insights reviewed; analyst rankings for this niche not available",
-      "cons_known_gaps": "Enterprise-only pricing (from ~$75K/yr) excludes small teams|Survey overhead and content tuning effort; requirement volume can overwhelm developers without careful profile scoping|Navigator model, hosting and data-retention details not public; BYO-LLM not documented|Agentic AI Workflow is a paid add-on; MCP tools now on by default so admins must govern agent access|On-prem outside federal editions is by request",
+      "cons_known_gaps": "Enterprise-only pricing (from ~$75K/yr) excludes small teams|Survey overhead and content tuning effort; requirement volume can overwhelm developers without careful profile scoping|Navigator model, hosting and data-retention details not public; BYO-LLM not documented|Agentic AI Workflow is a paid add-on; MCP tools now on by default so admins must govern agent access|On-prem outside federal editions is by request|ZeroPath SAST verification integration is still labelled beta in the 2026.11.2 documentation|Release notes index and 'What's new' page disagree on which 2026.11 release carries the Azure DevOps OAuth change, and the 'What's new' page shows no dates",
       "pricing_model": "Annual subscription per organization, volume discounts; add-ons for Agentic AI Workflow, JITT, Premium Support",
       "indicative_cost_usd": "Enterprise 'starting at $75K annually' (vendor pricing page, North America); federal editions custom",
       "pricing_confidence": "High",
       "best_fit_for": "Large regulated enterprises needing auditable, deterministic requirements pushed into Jira/ADO with compliance evidence; organizations governing AI coding agents with a policy layer",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-11-23",
       "sources": "https://www.securitycompass.com/sdelements/|https://www.securitycompass.com/sdelements/pricing/|https://docs.sdelements.com/master/guide/docs/whatsnew.html|https://www.helpnetsecurity.com/2026/02/20/security-compass-sd-elements-for-agentic-ai-workflow/|https://www.businesswire.com/news/home/20240710201204/en/Security-Compass-Expands-Industry-Leading-AI-Security-Content-and-Introduces-AI-Powered-Navigator-Beta|https://www.securitycompass.com/sdelements/navigator/",
       "recent_updates": [
+        {
+          "date": "2026-11-23",
+          "type": "Release",
+          "summary": "SD Elements 2026.11.2 appears as the newest entry on the 'What's new' page (release date not shown on that page; verified 23 Nov 2026; the fortnightly cadence after 2026.11.1 on 7 Nov implies approx. 21 Nov 2026). It documents a ZeroPath integration labelled beta (integration, setup and troubleshooting pages plus a '/zp-code-scan-verification-validation' workflow prompt), GitHub Copilot CLI setup steps for connecting AI clients to the MCP server with a new 'Mismatching redirect URI' OAuth troubleshooting entry, a dedicated Workflow Prompts section on managing, creating and securing prompts, Azure DevOps (TFS) OAuth 2.0 via Microsoft Entra ID with a common-errors page, CSV export of the global activity log from Executive Overview Dashboards, and activity-log capture of note and comment text with a prefix marking agent-written entries. No pricing, AI model or content-library changes are stated.",
+          "source": "https://docs.sdelements.com/release/latest/guide/docs/whatsnew.html"
+        },
         {
           "date": "2026-11-07",
           "type": "Release",
@@ -66,7 +72,7 @@
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "SD Elements customers wanting a developer-friendly threat model that auto-derives requirements",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-11-23",
       "sources": "https://www.securitycompass.com/devici/|https://www.securitycompass.com/sdelements/|https://www.securitycompass.com/agentic-ai/",
       "recent_updates": [
         {
@@ -99,12 +105,12 @@
       "integrations": "Jira, Azure DevOps, ServiceNow, CI/CD, issue trackers, scanners, OTM import/export, MCP",
       "sectors_reference_customers": "Financial services, healthcare, government (per vendor marketing); named references not verified this session",
       "analyst_position": "Leading threat-modelling automation vendor (Gartner Peer Insights category 'Threat Modeling Automation'); strong on countermeasure libraries; combined with ThreatModeler since Jan 2026 to form the largest dedicated threat-modelling vendor",
-      "cons_known_gaps": "Requirements arrive as countermeasures tied to a model; no standalone questionnaire-only requirements mode comparable to SD Elements|Pricing not public; enterprise tiers opaque|Jeff availability on-prem case by case; model/data residency undisclosed|Content tuning of rules and libraries requires skilled admins|Acquired by ThreatModeler Jan 2026: product consolidation with ThreatModeler Nexus and long-term roadmap for the IriusRisk platform not yet stated publicly",
+      "cons_known_gaps": "Requirements arrive as countermeasures tied to a model; no standalone questionnaire-only requirements mode comparable to SD Elements|Pricing not public; enterprise tiers opaque|Jeff availability on-prem case by case; model/data residency undisclosed|Content tuning of rules and libraries requires skilled admins|Acquired by ThreatModeler Jan 2026: product consolidation with ThreatModeler Nexus and long-term roadmap for the IriusRisk platform not yet stated publicly|IriusRisk product release blog has published nothing since Product Release 4.54 (23 Apr 2026, 'Faster Triage, Scalable Access'); no IriusRisk-branded release communication found between May and Nov 2026, and the ThreatModeler site does not mention IriusRisk, so release cadence and roadmap visibility for the IriusRisk platform are reduced (verified 23 Nov 2026)",
       "pricing_model": "Free Community Edition; Enterprise subscription (per-tenant/model volume)",
       "indicative_cost_usd": "Not publicly disclosed; AWS Marketplace listing exists (private offers)",
       "pricing_confidence": "Low",
       "best_fit_for": "Teams that want requirements derived from an architecture-level threat model with strong Jira/ADO round-trip",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-11-23",
       "sources": "https://www.iriusrisk.com/threat-modeling-platform|https://www.iriusrisk.com/documentation/use-our-ai-assistant-jeff|https://www.iriusrisk.com/documentation/countermeasures|https://aws.amazon.com/marketplace/pp/prodview-lw45ujzidwkf2"
     },
     {
@@ -134,7 +140,7 @@
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "Enterprises with cloud/OT/product-security scope wanting requirements bound to a governed design graph",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-11-23",
       "sources": "https://www.threatmodeler.ai/platform|https://www.helpnetsecurity.com/2026/06/26/threatmodeler-introduces-nexus-to-automate-threat-modeling-with-ai-governance/|https://www.threatmodeler.ai/resources/white-paper/2026-buyers-guide",
       "recent_updates": [
         {
@@ -218,7 +224,7 @@
       "is_new_entrant": false,
       "type": "Commercial (free tier)",
       "deployment": "Hybrid (SaaS; dedicated/on-prem at Enterprise tier)",
-      "languages_coverage": "Maturity: OWASP SAMM, DSOMM, NIST SSDF, NIST CSF 2.0, BSIMM 15, ISO 27001:2022, IEC 62443-4-1, EU CRA, NIS2, PCI DSS v4.0.1, CMMC, AIMA. Controls: OWASP ASVS, NIST 800-53, NIST 800-171, ISO 27002, CCM, CIS Controls, Secure Controls Framework",
+      "languages_coverage": "Maturity: OWASP SAMM, DSOMM, NIST SSDF, NIST CSF 2.0, BSIMM 15, ISO 27001:2022, IEC 62443-4-1, EU CRA, NIS2, Belgian CyberFundamentals (CyFun), PCI DSS v4.0.1, CMMC, OWASP AIMA (AI Maturity Assessment). Controls: OWASP ASVS, NIST 800-53, NIST 800-171, ISO 27002, CCM, CIS Controls, Secure Controls Framework; OpenCRE mappings in all tiers; custom frameworks supported",
       "key_features": "Multi-framework maturity assessments and SMART roadmaps|Control-framework management (ASVS, 800-53) with mappings|Product risk / threat modelling module|Supply-chain and CRA compliance tracking|Jira integration and API (Premium+)|Group reporting and benchmarks",
       "ai_capabilities": {
         "ai_generated_requirements": "No",
@@ -232,13 +238,13 @@
       "ai_verified_source": "https://sammy.codific.com/",
       "integrations": "Jira, API, MCP",
       "sectors_reference_customers": "4,000+ organizations, 10,000+ users (vendor claim); OWASP SAMM sponsor",
-      "analyst_position": "Recognised by OWASP SAMM project as third-party assessment tool; niche program-management tool",
+      "analyst_position": "Recognised by OWASP SAMM project as third-party assessment tool; niche program-management tool; vendor now positions SAMMY as a 'PRC' (product risk and compliance) management tool connecting maturity, control and compliance frameworks, and states that SAMMY's predecessor was donated to OWASP as the community project Open SAMMY (vendor page last modified 1 Sep 2026, verified 23 Nov 2026)",
       "cons_known_gaps": "Not a per-application requirements generator; ASVS handled as control checklist|Free tier limited to 3 users/1 product|No scanner/verification integration|Jira only at paid tiers",
       "pricing_model": "Per user per month; Free/Premium/Pro/Enterprise",
       "indicative_cost_usd": "Free; Premium $25/user/mo; Pro from $65/user/mo (annual); Enterprise from $95/user/mo (min 5 users)",
       "pricing_confidence": "High",
       "best_fit_for": "AppSec program owners running SAMM/DSOMM/CRA maturity and tracking control-framework coverage cheaply",
-      "last_verified": "2026-09-28",
+      "last_verified": "2026-11-23",
       "sources": "https://sammy.codific.com/|https://sammy.codific.com/pricing|https://owaspsamm.org/docs/tools/assessment-tools/"
     },
     {
@@ -268,7 +274,7 @@
       "indicative_cost_usd": "$0 plus hosting",
       "pricing_confidence": "High",
       "best_fit_for": "Teams needing a free ASVS-to-Jira requirement generator and willing to maintain it themselves",
-      "last_verified": "2026-11-02",
+      "last_verified": "2026-11-23",
       "sources": "https://github.com/SecurityRAT|https://github.com/SecurityRAT/SecurityRAT|https://devguide.owasp.org/en/03-requirements/04-security-rat/"
     },
     {
@@ -298,7 +304,7 @@
       "indicative_cost_usd": "$0",
       "pricing_confidence": "High",
       "best_fit_for": "Baseline requirement corpus for every engagement; grounding data for LLM prompts",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-11-23",
       "sources": "https://github.com/OWASP/ASVS|https://github.com/OWASP/ASVS/blob/master/5.0/en/0x03-What-is-the-ASVS.md|https://www.securecodinghub.com/blog/owasp-asvs-4-vs-5-changes-developers|https://www.cyberchief.ai/2025/10/owasp-asvs-v5-raising-bar-for.html"
     },
     {
@@ -312,7 +318,7 @@
       "key_features": "Security Requirements practice maturity levels 1-3|Assessment toolbox (Excel/Google) and SAMMwise self-hosted web tool|Benchmark data upload and annual Benchmark Report (first May 2025)|Agile implementation guides and questionnaires (v2.1)|Skills framework (Feb 2025)",
       "ai_capabilities": {
         "ai_generated_requirements": "No",
-        "ai_assistant_over_standards": "No official; SAMM podcast on AI (Jan 2026)",
+        "ai_assistant_over_standards": "No official AI tooling; SAMM project blog posts on AI: 'Navigating the AI Frontier' (20 Jan 2026) and 'OWASP SAMM in the Age of AI and Software Development' (14 Oct 2026)",
         "ai_mapping_findings_to_requirements": "No",
         "automated_design_review": "No",
         "agent_mcp_integration": "No official",
@@ -328,7 +334,7 @@
       "indicative_cost_usd": "$0",
       "pricing_confidence": "High",
       "best_fit_for": "Measuring and roadmapping the client's Security Requirements practice maturity",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-11-23",
       "sources": "https://owaspsamm.org/model/|https://github.com/owaspsamm/core/releases/tag/v2.1.0|https://github.com/owaspsamm/core/releases/tag/v2.2.0|https://owaspsamm.org/docs/tools/assessment-tools/"
     },
     {
@@ -338,8 +344,8 @@
       "is_new_entrant": false,
       "type": "Standard or framework",
       "deployment": "N/A",
-      "languages_coverage": "MASVS 2.1.0 (18 Jan 2024): 8 control groups (STORAGE, CRYPTO, AUTH, NETWORK, PLATFORM, CODE, RESILIENCE, PRIVACY), 28 controls; MASTG v2.0.0 (30 June 2026, first stable release of the v2 refactor, with tests, demos, techniques and best practices cross-linked to MASVS and MASWE) and MASWE weaknesses; profiles L1/L2/R/P; Android and iOS",
-      "key_features": "Requirement-level controls for mobile|MASTG test cases per control (verification mapping)|MAS Checklist spreadsheet for traceability|MASWE weakness catalogue|CycloneDX support",
+      "languages_coverage": "MASVS 2.1.0 (18 Jan 2024): 8 control groups (STORAGE, CRYPTO, AUTH, NETWORK, PLATFORM, CODE, RESILIENCE, PRIVACY), 28 controls; MASTG v2.0.0 (30 June 2026, first stable release of the v2 refactor, with tests, demos, techniques and best practices cross-linked to MASVS and MASWE); MASWE v1.0.0 weakness catalogue released 17 Aug 2026 (MAS news); profiles L1/L2/R/P; Android and iOS",
+      "key_features": "Requirement-level controls for mobile|MASTG test cases per control (verification mapping)|MAS Checklist spreadsheets were removed with MASTG v2.0.0 (MAS news post 'MASTG v2.0.0 Removes MAS Checklists', 14 Jul 2026); traceability now relies on MASTG tests and profiles published on mas.owasp.org (replacement mechanism to be re-verified)|MASWE weakness catalogue (v1.0.0, 17 Aug 2026)|CycloneDX support",
       "ai_capabilities": {
         "ai_generated_requirements": "No",
         "ai_assistant_over_standards": "No official",
@@ -353,12 +359,12 @@
       "integrations": "Spreadsheet/YAML; vendor libraries (IriusRisk, SD Elements) reference MASVS",
       "sectors_reference_customers": "Referenced by Google App Defense Alliance / CASA",
       "analyst_position": "Reference standard for mobile security requirements",
-      "cons_known_gaps": "MASTG v2 refactor reached its first stable release (v2.0.0) only on 30 June 2026|Only 28 controls; detail lives in MASTG tests|No official tooling beyond checklist",
+      "cons_known_gaps": "MASTG v2 refactor reached its first stable release (v2.0.0) only on 30 June 2026|Only 28 controls; detail lives in MASTG tests|MAS Checklist spreadsheets removed in MASTG v2.0.0 (July 2026), so organisations that used the checklist for traceability need a new export or mapping approach|No official tooling beyond the website and GitHub data",
       "pricing_model": "Free",
       "indicative_cost_usd": "$0",
       "pricing_confidence": "High",
       "best_fit_for": "Mobile app requirement baselines and pentest scoping",
-      "last_verified": "2026-11-02",
+      "last_verified": "2026-11-23",
       "sources": "https://mas.owasp.org/|https://github.com/OWASP/owasp-masvs/releases"
     },
     {
@@ -429,26 +435,26 @@
       "type": "Open source",
       "deployment": "SaaS (hosted) / self-host",
       "languages_coverage": "Links ASVS, CWE, CAPEC, NIST 800-53, NIST SSDF, ISO 27001, PCI DSS, Cheat Sheets, Proactive Controls, SAMM, Top 10 via Common Requirement Enumeration",
-      "key_features": "Cross-standard requirement mapping graph|Search by standard ID to find equivalents in other standards|OpenCRE Chat: AI answers grounded in linked standards|Open data for import into requirement tools",
+      "key_features": "Cross-standard requirement mapping graph|Search by standard ID to find equivalents in other standards|OpenCRE Chat: AI answers grounded in linked standards|Open data for import into requirement tools|Local stdio MCP server over public REST reads (docs/api/mcp.md; shipped in OpenCRE PR #1013, date not shown, verified 23 Nov 2026)|MyOpenCRE: self-hosted instance mode with per-user resources behind CRE_ENABLE_LOGIN and CRE_ENABLE_MYOPENCRE feature flags|Optional LiteLLM backend for self-hosted chat and embedding models",
       "ai_capabilities": {
         "ai_generated_requirements": "No",
         "ai_assistant_over_standards": "Yes, OpenCRE Chat (LLM over CRE graph)",
         "ai_mapping_findings_to_requirements": "Mapping is via CRE graph (CWE to ASVS to 800-53)",
         "automated_design_review": "No",
-        "agent_mcp_integration": "No official MCP found",
-        "model_used": "Not publicly disclosed"
+        "agent_mcp_integration": "Official local stdio MCP server exposing the public REST read API shipped (OpenCRE PR #1013, documented in docs/api/mcp.md; maintainer closed issue #1003 as completed for v1; date not shown, verified 23 Nov 2026); authenticated MCP surfaces (MyOpenCRE, chat completion, admin routes with identical REST authorisation) deferred to issue #1108; a separate OWASP Nest issue (#5549) proposes an MCP server for OpenCRE agent integration",
+        "model_used": "Hosted opencre.org model not publicly disclosed; self-hosted builds support an optional LiteLLM backend (README example configures gemini/gemini-2.5-flash for chat and alignment and gemini/gemini-embedding-001 for embeddings; example, not a stated default)"
       },
       "ai_maturity": "Beta or Preview",
-      "ai_verified_source": "https://www.opencre.org/",
-      "integrations": "Web, API, data export",
+      "ai_verified_source": "https://github.com/OWASP/OpenCRE",
+      "integrations": "Web, API, data export, MCP (local stdio server over public REST reads)",
       "sectors_reference_customers": "Used by OWASP AI Exchange for standards liaison",
       "analyst_position": "OWASP project; best free cross-walk engine",
-      "cons_known_gaps": "Mapping coverage uneven|Chat quality undocumented|No workflow or Jira features",
+      "cons_known_gaps": "Mapping coverage uneven|Chat quality undocumented|No workflow or Jira features|MCP server is local stdio only and covers public reads; authenticated MyOpenCRE and chat access via MCP not yet shipped (issue #1108)|No GitHub releases published; version and release dates must be inferred from commits",
       "pricing_model": "Free",
       "indicative_cost_usd": "$0",
       "pricing_confidence": "High",
       "best_fit_for": "Building crosswalks (ASVS 5.0 to 800-53/PCI/CRA) for a requirements library",
-      "last_verified": "2026-11-02",
+      "last_verified": "2026-11-23",
       "sources": "https://www.opencre.org/|https://owaspai.org/docs/ai_security_overview/"
     },
     {
@@ -522,7 +528,7 @@
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "Verification side of a requirements program in air-gapped settings",
-      "last_verified": "2026-11-02",
+      "last_verified": "2026-11-23",
       "sources": "https://www.aptori.com/|https://www.helpnetsecurity.com/2026/04/27/aptori-autonomous-offensive-testing-capabilities/|https://www.prnewswire.com/news-releases/aptori-launches-autonomous-offensive-testing-to-eliminate-the-ai-driven-security-backlog-302753412.html"
     },
     {
@@ -639,26 +645,26 @@
       "type": "Commercial",
       "deployment": "Hybrid (SaaS; self-hosted option)",
       "languages_coverage": "Requirements management with templates for ISO 21434, IEC 62443, ISO 26262, DO-178C, FDA; no AppSec-specific library (ASVS must be imported)",
-      "key_features": "Live traceability requirements-tests-risks|Review Center workflows|Cybersecurity/TARA templates for automotive and medical|Jama Connect Advisor (requirement-quality AI)|Jira/Azure DevOps sync",
+      "key_features": "Live traceability requirements-tests-risks|Review Center workflows; approval reviews with group participants and sequential stages, Restricted Access Mode, reviews started from a baseline (9.41.1 Customer-Validated Cloud, 23 Oct 2026)|Cybersecurity/TARA templates for automotive and medical|Jama Connect Advisor (requirement-quality AI: EARS/INCOSE Quality Analysis, one-click Requirement Refinement, Relationship Discovery; PDF parsing in preview)|Jama Intelligence (launched in 9.41 Cloud, 16 Oct 2026): conversational assistant that searches and summarises project data, finds traceability gaps and proposes items, relationships and baselines with user confirmation; admin AI consumption dashboard with annual credits, overage usage and a monthly overage cap; vendor states it will replace Advisor over time|Live Compliance: configurable checklists grouped into reusable frameworks with a compliance dashboard and permissions (9.41)|Real-time HTTPS webhooks for items, reviews, relationships, baselines and test data (9.41.1)|Trace View Canvas interactive relationship graph (beta) and customisable Live Trace Explorer diagrams (9.41.1)|Jira/Azure DevOps sync",
       "ai_capabilities": {
-        "ai_generated_requirements": "Jama Connect Advisor evaluates requirement quality (EARS/INCOSE); generative features marketed 2025 (details not verified this session)",
+        "ai_generated_requirements": "Jama Connect Advisor evaluates requirement quality (EARS/INCOSE) and, since 9.41.1 (23 Oct 2026), applies suggested Requirement Refinement rewrites with one click and suggests candidate relationships (Relationship Discovery); Jama Intelligence Assistant (9.41 Cloud, 16 Oct 2026) can suggest and add items, relationships and baselines, with proposed changes requiring user confirmation; credit-based consumption; no security-specific requirement generation documented",
         "ai_assistant_over_standards": "No",
         "ai_mapping_findings_to_requirements": "No",
         "automated_design_review": "No",
-        "agent_mcp_integration": "Not verified",
+        "agent_mcp_integration": "Yes: Jama Connect MCP server (search_jama_entities tool referenced in 9.41 resolved issues; approval reviews can be created through MCP and image retrieval is supported in 9.41.1); custom MCP setup available in Root Admin using Jama's OAuth service or the organisation's identity provider (release notes 9.41 Cloud, 16 Oct 2026, and 9.41.1 Customer-Validated Cloud, 23 Oct 2026)",
         "model_used": "Not publicly disclosed"
       },
-      "ai_maturity": "GA (Advisor); other AI unverified",
-      "ai_verified_source": "https://www.jamasoftware.com/platform/jama-connect/",
+      "ai_maturity": "GA (Advisor; Jama Intelligence launched in 9.41 Cloud, 16 Oct 2026, credit-based, vendor warns output can be inaccurate); MCP server available",
+      "ai_verified_source": "https://support.jamasoftware.com/hc/en-us/articles/49399270304013-Version-9-41-Cloud",
       "integrations": "Jira, Azure DevOps, TestRail, Xray, LDRA, Polarion via ReqIF",
       "sectors_reference_customers": "Automotive, medical devices, aerospace, semiconductor",
       "analyst_position": "Leader in engineering requirements management (not AppSec)",
-      "cons_known_gaps": "No AppSec content; vendor site could not be fetched this session (403), details from general knowledge|Per-user cost high for dev teams|Overkill for web/API AppSec",
+      "cons_known_gaps": "No AppSec content; release notes fetched 23 Nov 2026 from the vendor support site, but product and pricing pages still not fetched|Per-user cost high for dev teams|Overkill for web/API AppSec|Jama Intelligence is credit-metered with overage charges; credit pricing not public|Vendor release notes state AI output can be inaccurate and all Assistant changes need user confirmation",
       "pricing_model": "Per user subscription",
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "Product-security (automotive/medical) clients already regulated by ISO 21434/IEC 62443",
-      "last_verified": "2026-09-26",
+      "last_verified": "2026-11-23",
       "sources": "https://www.jamasoftware.com/platform/jama-connect/|https://www.jamasoftware.com/"
     },
     {
@@ -713,12 +719,12 @@
       "integrations": "Native Jira/ADO ecosystems",
       "sectors_reference_customers": "Universal",
       "analyst_position": "Commodity backbone; not a security requirements product",
-      "cons_known_gaps": "No security content or updates|Traceability must be built manually|Marketplace version history fetched 26 Oct 2026 but it shows no pricing, so pricing remains unverified|Requirement Yogi Data Center line receives security-only updates (4.6.2, 12 Oct 2026); Xray release notes not checked this run",
+      "cons_known_gaps": "No security content or updates|Traceability must be built manually|Marketplace version history fetched 23 Nov 2026 but it shows no pricing, so pricing remains unverified|Requirement Yogi Data Center line receives security-only or maintenance updates (4.6.2 and 4.6.2-c10, 12 Oct 2026, 'important security update'; 4.7.1 for Jira Data Center 11.3, 1 Nov 2026, 'Security update', no functional notes); the Data Center version history page lists no Cloud versions|Xray release notes not checked this run",
       "pricing_model": "Per user per month marketplace pricing",
       "indicative_cost_usd": "Requirement Yogi and Xray: low single-digit USD per user/month at scale (unverified this session)",
       "pricing_confidence": "Low",
       "best_fit_for": "Clients that refuse a new tool and will import ASVS as Jira requirement sets",
-      "last_verified": "2026-10-26",
+      "last_verified": "2026-11-23",
       "sources": "https://marketplace.atlassian.com/apps/1212220/requirement-yogi-for-jira|https://www.getxray.app/",
       "recent_updates": [
         {

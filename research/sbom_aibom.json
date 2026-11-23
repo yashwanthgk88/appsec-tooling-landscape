@@ -59,7 +59,7 @@
       "type": "Open source",
       "deployment": "Self-hosted (Docker/Kubernetes); v5.x microservice architecture (Kafka-based) and v4.14.x monolith maintenance line",
       "languages_coverage": "Any ecosystem represented in an ingested CycloneDX SBOM (source, containers, services); ML-BOM components ingested as CycloneDX component types; no native generation",
-      "key_features": "Ingests CycloneDX SBOM/VEX/VDR (v4.14.4 and 5.x accept CycloneDX 1.7); SPDX not ingested natively (convert first) | Continuous vulnerability analysis: NVD, OSV, GitHub Advisories, Sonatype OSS Index, Snyk, Trivy, Checkmarx SCA (5.x), JVN (5.x); CISA KEV (5.1), EPSS, CVSSv4 | VEX import/export (CycloneDX VEX), policy engine (licence, security, operational), audit workflow | v4.14.0 (Mar 2026): ecosystem-aware and distro-aware version matching | Notifications: Slack, Teams, Jira, DefectDojo, webhooks; OIDC, RBAC, REST API | Regulatory: supports NTIA/CISA element tracking via BOM metadata; no built-in CRA/PCI report mapping",
+      "key_features": "Ingests CycloneDX SBOM/VEX/VDR (v4.14.4 and 5.x accept CycloneDX 1.7); SPDX not ingested natively (convert first) | Continuous vulnerability analysis: NVD, OSV, GitHub Advisories, Sonatype OSS Index, Snyk, Trivy, Checkmarx SCA (5.x), JVN (5.x); CISA KEV (5.1), EPSS, CVSSv4 | VEX import/export (CycloneDX VEX), policy engine (licence, security, operational), audit workflow | v4.14.0 (Mar 2026): ecosystem-aware and distro-aware version matching; v4.14.7 (18 Nov 2026) adds Red Hat to distro-aware matching | Notifications: Slack, Teams, Jira, DefectDojo, webhooks; OIDC, RBAC, REST API | Regulatory: supports NTIA/CISA element tracking via BOM metadata; no built-in CRA/PCI report mapping",
       "ai_capabilities": "AI BOM / ML-BOM generation: no (ingests ML-BOM components produced elsewhere) | AI model file scanning: no | AI license/provenance analysis: licence policy applies to model components if licence data present | AI-assisted enrichment/VEX: no | Natural-language query: no | MCP/agent integration: none official (community MCP servers exist, unverified)",
       "ai_maturity": "None",
       "ai_verified_source": "https://docs.dependencytrack.org/changelog/",
@@ -78,8 +78,14 @@
       "pricing_confidence": "High",
       "best_fit_for": "Best OSS SBOM management platform for organisations willing to self-host and pair with cdxgen/Syft",
       "sources": "https://github.com/DependencyTrack/dependency-track/releases/latest|https://docs.dependencytrack.org/changelog/|https://owasp.org/www-project-dependency-track/|https://dependencytrack.org/",
-      "last_verified": "2026-10-26",
+      "last_verified": "2026-11-23",
       "recent_updates": [
+        {
+          "date": "2026-11-18",
+          "type": "Release",
+          "summary": "Dependency-Track v4.14.7 (maintenance line) adds Red Hat support to distro-aware version matching, fixes false positives from Red Hat package versions compared in the wrong format and from RHEL components matching Red Hat Hummingbird advisories, corrects the sortOrder values in the OpenAPI spec, mitigates CVE-2026-114938 by disabling HotSpot base64 intrinsics in the container images, and bumps dependencies and base images for various CVEs. No CycloneDX, VEX or AI changes. Earlier maintenance releases v4.14.5 (5 Oct 2026) and v4.14.6 (25 Oct 2026: CDATA BOM validation fix, suppression audit trail fix, eMudhra root CA removed from the image trust store) fall before this window and were not recorded in the previous run.",
+          "source": "https://docs.dependencytrack.org/2026/11/18/v4.14.7/"
+        },
         {
           "date": "2026-09-20",
           "type": "Release",
@@ -121,8 +127,14 @@
       "pricing_confidence": "High",
       "best_fit_for": "Container-heavy pipelines needing a fast, scriptable SBOM and vulnerability pair with attestation support",
       "sources": "https://github.com/anchore/syft/releases|https://github.com/anchore/grype|https://anchore.com/blog/|https://docs.github.com/en/code-security/supply-chain-security/understanding-your-software-supply-chain/exporting-a-software-bill-of-materials-for-your-repository",
-      "last_verified": "2026-10-26",
+      "last_verified": "2026-11-23",
       "recent_updates": [
+        {
+          "date": "2026-11-16",
+          "type": "Release",
+          "summary": "Syft v1.57.2 was published on 16 Nov 2026 per pkg.go.dev, following v1.57.0 and v1.57.1 (dates not retrieved) and v1.56.0 after the last recorded v1.55.0 (19 Oct 2026). Release notes could not be read in this run: the GitHub releases page returned a stale copy ending at v1.55.0, so the changes in v1.56.x and v1.57.x are unverified. pkg.go.dev also flagged v1.57.2 as not the latest module version, so a newer tag may already exist. No Grype release after v0.121.0 (19 Oct 2026) was visible on the Grype releases page, which may also be stale.",
+          "source": "https://pkg.go.dev/github.com/anchore/syft@v1.57.2"
+        },
         {
           "date": "2026-10-19",
           "type": "Release",
@@ -270,7 +282,7 @@
       "type": "Open source",
       "deployment": "Libraries, CLI, hosted Online Tools (tools.spdx.org)",
       "languages_coverage": "Format libraries are ecosystem-agnostic; spdx-sbom-generator (archived Jan 2025) covered Go, Cargo, Composer, .NET, Maven, npm/yarn, pip/pipenv, gems, Swift",
-      "key_features": "tools-python: parse/validate/convert SPDX 2.2/2.3 (tag-value, RDF, JSON, YAML, XML); SPDX 3.0 write-only experimental | tools-java and Online Tools: validation, conversion, comparison | SPDX 3.0.1 spec includes AI, Dataset, Security (VEX-like), Build, Licensing profiles | ISO/IEC 5962 update for SPDX 3.0 at DIS stage (voting closed Jun 2026) | spdx-sbom-generator deprecated; SPDX community recommends Syft/Trivy for generation",
+      "key_features": "tools-python: parse/validate/convert SPDX 2.2/2.3 (tag-value, RDF, JSON, YAML, XML); SPDX 3.0 write-only experimental | tools-java and Online Tools: validation, conversion, comparison | SPDX 3.0.1 spec includes AI, Dataset, Security (VEX-like), Build, Licensing profiles; SPDX 3.1 ontology and schema published for community review (26 Jan 2026, spdx.dev news) | ISO/IEC 5962 update for SPDX 3.0 at DIS stage (voting closed Jun 2026) | spdx-sbom-generator deprecated; SPDX community recommends Syft/Trivy for generation | SPDX Tools page added five third-party tools in Sep to Oct 2026 (spdx.dev news 5 and 12 Oct 2026): SBOMlyze (SBOM change comparison), sbomqs (quality and compliance), lynkctl (SPDX 3.0.1 for C/C++ and embedded firmware) and Pitloom (SPDX 3 SBOMs for Python applications and AI models from build-backend metadata and common model formats)",
       "ai_capabilities": "AI BOM / ML-BOM: the SPDX 3.0.1 AI and Dataset profiles define AIPackage and DatasetPackage classes (hyperparameters, energy consumption, safety risk assessment, sensitive PI, dataset provenance); tooling to author them is thin | AI model file scanning: no | AI license/provenance: licence expressions for models/datasets | AI-assisted: no | MCP/agent: no",
       "ai_maturity": "Beta or Preview (spec GA, tooling experimental)",
       "ai_verified_source": "https://spdx.github.io/spdx-spec/v3.0.1/model/AI/AI/",
@@ -278,10 +290,10 @@
       "sectors_reference_customers": "Linux Foundation members; SPDX 2.x is ISO/IEC 5962:2021",
       "analyst_position": "not rated",
       "cons_known_gaps": [
-        "No maintained first-party SBOM generator after spdx-sbom-generator archive",
+        "No maintained first-party SBOM generator after spdx-sbom-generator archive; SPDX 3 generation relies on third-party tools listed on spdx.dev (Pitloom, lynkctl, Microsoft sbom-tool, cdxgen conversion)",
         "SPDX 3.0 read support absent in tools-python; ecosystem adoption of 3.x still low in 2026",
         "No management platform",
-        "AI/Dataset profiles lack generator tooling and vendor adoption",
+        "AI/Dataset profiles lack generator tooling and vendor adoption (Pitloom, Oct 2026, is the first SPDX-listed tool targeting AI models)",
         "Online Tools limited to small files"
       ],
       "pricing_model": "Free",
@@ -289,7 +301,7 @@
       "pricing_confidence": "High",
       "best_fit_for": "Organisations mandated to exchange SPDX (ISO/IEC 5962) and needing validation/conversion libraries",
       "sources": "https://github.com/spdx/tools-python|https://github.com/opensbom-generator/spdx-sbom-generator|https://spdx.github.io/spdx-spec/v3.0.1/|https://www.iso.org/standard/93810.html",
-      "last_verified": "2026-10-19"
+      "last_verified": "2026-11-23"
     },
     {
       "tool": "FOSSA",
@@ -298,8 +310,8 @@
       "is_new_entrant": false,
       "type": "Commercial",
       "deployment": "SaaS; on-premises option available",
-      "languages_coverage": "30+ language ecosystems via fossa-cli, containers, binaries (limited), vendored code snippet scanning; no firmware; AI model detection not documented",
-      "key_features": "Export CycloneDX and SPDX with custom templates | Import third-party SBOMs; central repository with versioning | Automated VEX attestations | Licence compliance engine with obligation tracking | Regulatory mapping: EU CRA, FDA, PCI DSS, DORA, NTIA minimum elements, SEBI (India) | Snippet and vendored code detection",
+      "languages_coverage": "30+ language ecosystems via fossa-cli, containers; C/C++ via Conan (conanfile.py, conanfile.txt, conan.lock), build-integrated Yocto analysis (Buildroot planned), vendored code fingerprinting (Vendetta) and Snippet Scanning; Binary Composition Analysis for firmware, executables and installers (GA, 19 Nov 2026); no AI model detection documented",
+      "key_features": "Export CycloneDX and SPDX with custom templates | Import third-party SBOMs; central repository with versioning | Automated VEX attestations | Licence compliance engine with obligation tracking | Regulatory mapping: EU CRA, FDA, PCI DSS, DORA, NTIA minimum elements, SEBI (India) | Snippet and vendored code detection (Vendetta scanner in standard scans, Snippet Scanning with noise controls, GA Nov 2026) | Binary Composition Analysis producing SBOMs and attribution notices for firmware and binaries (GA Nov 2026) | Conan and Yocto support with policy-based build failure (GA Nov 2026; Buildroot coming soon) | Automated Malware Detection (Mar 2026) | fossabot dependency upgrade bot on all GitHub and GitLab tiers with Java support (Apr 2026) and Context-Aware Remediation (Oct 2026)",
       "ai_capabilities": "AI BOM / ML-BOM: not documented on product pages (unverified) | AI model file scanning: no | AI license/provenance: licence engine could cover model licences if declared; not marketed | AI-assisted enrichment: Context-Aware Remediation via fossabot (Oct 2026) generates upgrade impact analysis and fix commits from CI failures for JS/TS, Python and Java (add-on subscription; underlying model not disclosed); FOSSA AI triage features claimed in 2025 marketing (unverified) | Natural-language query: unverified | MCP/agent: unverified",
       "ai_maturity": "Marketing claim",
       "ai_verified_source": "https://fossa.com/product/sbom-management/",
@@ -308,7 +320,7 @@
       "analyst_position": "not rated in 2026 SSCS MQ (Gartner Peer Insights listed); Forrester SCA Wave prior participation",
       "cons_known_gaps": [
         "AI BOM and model scanning not evidenced",
-        "Binary and firmware analysis weak",
+        "Binary and firmware analysis newly GA (Nov 2026); depth versus Black Duck or Finite State unverified and export formats for binary-derived SBOMs not stated",
         "Pricing by contributor can escalate",
         "Vulnerability data depth trails dedicated SCA leaders",
         "SPDX 3.0 export unverified"
@@ -318,8 +330,14 @@
       "pricing_confidence": "Low",
       "best_fit_for": "Licence-compliance-driven organisations needing SBOM export plus third-party SBOM intake with regulatory mapping",
       "sources": "https://fossa.com/product/sbom-management/|https://fossa.com/blog/cisa-releases-2026-minimum-sbom-elements/|https://www.gartner.com/reviews/market/software-supply-chain-security",
-      "last_verified": "2026-11-02",
+      "last_verified": "2026-11-23",
       "recent_updates": [
+        {
+          "date": "2026-11-19",
+          "type": "Feature GA",
+          "summary": "FOSSA announced general availability of extended C/C++ security and compliance coverage: the Vendetta vendored-code scanner runs inside a standard scan (fossa analyze --x-vendetta) by matching file fingerprints against FOSSA's knowledge base, Snippet Scanning finds copied open source including AI-assistant output with ranking and auto-reject thresholds, Binary Composition Analysis identifies open source in firmware, executables and installers and produces SBOMs and attribution notices, Conan dependencies are read from conanfile.py or conanfile.txt with conan.lock pinning, and a build-integrated Yocto mode can fail the build on policy violations. Buildroot support is 'coming soon'. Detected components flow into FOSSA SBOMs and vulnerability scanning; export formats and pricing tier not stated.",
+          "source": "https://fossa.com/blog/introducing-extended-c-cpp-security-compliance-management-fossa/"
+        },
         {
           "date": "2026-10-29",
           "type": "Feature launch",
@@ -774,8 +792,8 @@
       "ai_capabilities": "AI BOM / ML-BOM generation: partial (AIBOM ingestion and management; generation unverified) | AI model file scanning: no | AI license/provenance: unverified | AI-assisted enrichment/VEX: Raven AI for triage with business context (GA claim) | NL query: unverified | MCP/agent: unverified",
       "ai_maturity": "GA",
       "ai_verified_source": "https://www.cybeats.com/sbom-studio",
-      "integrations": "CI/CD, Jira, ServiceNow, vulnerability feeds; API",
-      "sectors_reference_customers": "Medical devices, energy/OT, automotive; Cybeats publicly cited Gartner Peer Insights 5.0 rating (7 reviews)",
+      "integrations": "CI/CD, Jira, ServiceNow, vulnerability feeds; API; OEM: Keysight Technologies white-labels SBOM Studio and SBOM Consumer as Keysight SBOM Manager and Cybeats resells Keysight binary analysis tools (partnership announced 24 Feb 2026)",
+      "sectors_reference_customers": "Medical devices, energy/OT, automotive, aerospace and defence via the Keysight OEM channel (Feb 2026); Cybeats publicly cited Gartner Peer Insights 5.0 rating (7 reviews)",
       "analyst_position": "not rated in 2026 SSCS MQ (Peer Insights listed)",
       "cons_known_gaps": [
         "Small vendor scale and viability risk (TSXV-listed microcap)",
@@ -789,7 +807,7 @@
       "pricing_confidence": "None",
       "best_fit_for": "Product security teams managing supplier SBOMs for FDA and CRA obligations",
       "sources": "https://www.cybeats.com/sbom-studio|https://www.gartner.com/reviews/market/software-supply-chain-security",
-      "last_verified": "2026-10-26"
+      "last_verified": "2026-11-23"
     },
     {
       "tool": "Finite State Platform",
@@ -804,7 +822,7 @@
       "ai_maturity": "GA",
       "ai_verified_source": "https://finitestate.io/platform",
       "integrations": "GitHub Actions, GitLab CI, Jenkins, Jira, ServiceNow, Artifactory",
-      "sectors_reference_customers": "Aptiv, Hitachi Energy, Google, Quectel, Hubbell, Johnson Controls (automotive, energy, industrial, medical)",
+      "sectors_reference_customers": "Aptiv, Hitachi Energy, Google, Quectel, Hubbell, Johnson Controls, JET Optoelectronics (automotive, energy, industrial, medical); vendor cites national power grids, a US national security research laboratory, global automakers and medical device makers; $27M Series C (10 Nov 2026)",
       "analyst_position": "not rated in 2026 SSCS MQ",
       "cons_known_gaps": [
         "No AI/ML BOM",
@@ -818,7 +836,15 @@
       "pricing_confidence": "None",
       "best_fit_for": "IoT/OT and medical device manufacturers needing binary-derived SBOMs and CRA/FDA evidence",
       "sources": "https://finitestate.io/platform|https://www.gartner.com/reviews/market/software-supply-chain-security",
-      "last_verified": "2026-11-02"
+      "last_verified": "2026-11-23",
+      "recent_updates": [
+        {
+          "date": "2026-11-10",
+          "type": "Release",
+          "summary": "Funding announcement, not a product release: Finite State raised a $27M Series C led by private funds managed by The O.H.I.O. Fund with CIBC Innovation Banking, Energy Impact Partners, Energize Capital and National Grid Partners, to accelerate the platform's autonomous (AI-driven) capabilities for binary and firmware analysis, SBOM, VEX and signed compliance packages (vendor claims). JET Optoelectronics (Tier 1 automotive electronics supplier) is quoted as a customer; the release also cites a 2026 Inc. 5000 listing. No new features, GA labels or pricing stated.",
+          "source": "https://www.globenewswire.com/news-release/2026/11/10/3399273/0/en/finite-state-raises-27-million-to-help-device-makers-fight-vulnpocalypse-with-ai-powered-product-security.html"
+        }
+      ]
     },
     {
       "tool": "Manifest Platform (SBOM, AIBOM, AI Risk)",
@@ -826,18 +852,18 @@
       "product_url": "https://www.manifestcyber.com/aibom",
       "is_new_entrant": false,
       "type": "Commercial",
-      "deployment": "SaaS; GovCloud/FedRAMP-aligned deployments claimed",
+      "deployment": "SaaS; FedRAMP High authorization claimed (Nov 2026); on-premises and air-gapped deployments with foreign risk and binary analysis (Nov 2026, vendor claim)",
       "languages_coverage": "Ingests any CycloneDX/SPDX; generation via integrations; AIBOM: GenAI models, custom ML models, AI-enabled apps, source-code embedded models, Hugging Face open-weight models",
-      "key_features": "SBOM ingestion, enrichment, sharing and vendor risk workflows | AIBOM engine (Aug 2025, Black Hat) and AI Governance Policy Engine; AI Risk dashboard | Jul 2026: AI-powered exposure analysis, product-level risk, foreign influence detection | Regulatory: EU AI Act, NIST AI RMF, EO 14028, CRA | VEX handling and vulnerability prioritisation | Open community AIBOM wiki (github.com/manifest-cyber/aibom)",
-      "ai_capabilities": "AI BOM / ML-BOM generation: GA (AIBOM engine; format alignment to CycloneDX ML-BOM asserted in community wiki, product output format unverified) | AI model file scanning: model vetting for undocumented training data, licensing, policy (not malware byte scanning; unverified) | AI license/provenance: yes | AI-assisted enrichment: AI-powered exposure analysis (Jul 2026) | NL query: unverified | MCP/agent: unverified",
+      "key_features": "SBOM ingestion, enrichment, sharing and vendor risk workflows | AIBOM engine (Aug 2025, Black Hat) and AI Governance Policy Engine; AI Risk dashboard | Jul 2026: AI-powered exposure analysis, product-level risk, foreign influence detection | Supplier Risk (Aug 2026): live vendor view from supplier SBOMs, with binary-analysis SBOM generation when a vendor provides none | Nov 2026 (Q3 update): MCP server for querying the software inventory from AI assistants, transitive dependency visibility, foreign risk and binary analysis in on-premises and air-gapped deployments, foreign risk analysis of AI models, SBOM comparison across versions (vendor claims, availability labels not stated) | Regulatory: EU AI Act, NIST AI RMF, EO 14028, CRA; FedRAMP High authorization claimed (Nov 2026) | VEX handling and vulnerability prioritisation | Open community AIBOM wiki (github.com/manifest-cyber/aibom)",
+      "ai_capabilities": "AI BOM / ML-BOM generation: GA (AIBOM engine; format alignment to CycloneDX ML-BOM asserted in community wiki, product output format unverified) | AI model file scanning: model vetting for undocumented training data, licensing, policy (not malware byte scanning; unverified) | AI license/provenance: yes; foreign risk analysis of AI model origin and builder (Nov 2026, vendor claim) | AI-assisted enrichment: AI-powered exposure analysis (Jul 2026) | NL query: via the Manifest MCP server for AI assistants (Nov 2026, vendor claim, availability label not stated) | MCP/agent: MCP server for software inventory queries (Nov 2026); MCP server discovery as an AIBOM component unverified",
       "ai_maturity": "GA",
       "ai_verified_source": "https://www.manifestcyber.com/press/first-ai-risk-transparency-solution",
-      "integrations": "GitHub, GitLab, Jenkins, Artifactory, Jira, ServiceNow, Syft/Trivy/cdxgen as generators",
-      "sectors_reference_customers": "Fortune 500 and US federal/defence; design partners in automotive, healthcare, aerospace; $15M Series A (Apr 2025)",
+      "integrations": "GitHub, GitLab, Jenkins, Artifactory, Jira, ServiceNow, Syft/Trivy/cdxgen as generators; MCP server for AI assistants (Nov 2026); channel partners GuidePoint Security and Optiv (Nov 2026)",
+      "sectors_reference_customers": "Fortune 500 and US federal/defence; healthcare, aerospace and defence, financial services and government enterprise wins cited for Q3 2026; seven new Fortune 500 and US government customers over two quarters and 246 percent customer revenue growth through Q3 2026 (vendor claims, 10 Nov 2026); design partners in automotive, healthcare, aerospace; $15M Series A (Apr 2025)",
       "analyst_position": "not rated in 2026 SSCS MQ",
       "cons_known_gaps": [
-        "Relies on third-party generators for SBOM creation",
-        "AIBOM output standard and MCP/agent coverage not documented",
+        "Relies on third-party generators for SBOM creation, except binary-analysis SBOM generation for suppliers (Aug 2026, depth unverified)",
+        "AIBOM output standard not documented; MCP server announced Nov 2026 without availability label or documentation",
         "US federal focus; limited presence in India/APAC",
         "Model malware scanning not evidenced",
         "Pricing opaque"
@@ -847,7 +873,15 @@
       "pricing_confidence": "None",
       "best_fit_for": "Organisations needing an SBOM plus AIBOM system of record with governance workflows, especially in US-regulated sectors",
       "sources": "https://www.manifestcyber.com/aibom|https://www.manifestcyber.com/press/first-ai-risk-transparency-solution|https://www.finsmes.com/2025/04/manifest-raises-15m-in-series-a-funding.html|https://github.com/manifest-cyber/aibom",
-      "last_verified": "2026-10-19"
+      "last_verified": "2026-11-23",
+      "recent_updates": [
+        {
+          "date": "2026-11-10",
+          "type": "Feature launch",
+          "summary": "Manifest Cyber's Q3 2026 business update (Business Wire, 10 Nov 2026) bundles several product changes with no availability labels stated: Product Security gains an MCP server for working with the software inventory from AI assistants, transitive dependency visibility, and foreign risk and binary analysis for on-premises and air-gapped deployments; Supplier Risk (launched Aug 2026) builds a live vendor view from supplier SBOMs and generates an SBOM through binary analysis when a vendor supplies none; AI Risk extends foreign risk analysis to AI models (origin and builder); all modules gain SBOM comparison between software versions. Vendor also claims FedRAMP High authorization, 246 percent customer revenue growth over three quarters, seven new Fortune 500 and US government customers in two quarters, Athena coalition (Chainguard) membership and GuidePoint Security and Optiv as channel partners.",
+          "source": "https://techintelpro.com/Cybersecurity/AI/manifest-cyber-marks-third-straight-record-quarter"
+        }
+      ]
     },
     {
       "tool": "Lineaje (SBOM360, xBOM Manager, UnifAI)",
@@ -913,7 +947,7 @@
       "pricing_confidence": "Low",
       "best_fit_for": "Teams that want graph-based supply chain analysis and attestation verification on top of OSS GUAC",
       "sources": "https://www.kusari.dev/|https://github.com/guacsec/guac",
-      "last_verified": "2026-09-27",
+      "last_verified": "2026-11-23",
       "recent_updates": [
         {
           "date": "2026-09-18",
@@ -968,8 +1002,8 @@
       "type": "Commercial (Valint CLI free)",
       "deployment": "SaaS; on-prem/air-gapped options",
       "languages_coverage": "Source, CI builds, containers via Valint (built on Syft lineage); third-party SBOM ingestion",
-      "key_features": "Signed SBOM and attestation generation (in-toto, Sigstore or own PKI) | Evidence collection across SDLC; policy-as-code guardrails | SLSA and SSDF compliance reporting; CRA positioning | VEX advisories and SBOM sharing portal | Continuous assurance of artefact integrity",
-      "ai_capabilities": "AI BOM: unverified (Scribe blogs discuss AI supply chain; product feature not evidenced) | Model scanning: no | AI license: no | AI-assisted: Scribe AI assistant claims (unverified) | NL query: unverified | MCP/agent: unverified",
+      "key_features": "Signed SBOM and attestation generation (in-toto, Sigstore or own PKI) | Evidence collection across SDLC; policy-as-code guardrails | SLSA and SSDF compliance reporting; CRA positioning | VEX advisories and SBOM sharing portal | Continuous assurance of artefact integrity | Agentic AppSec workflows (announced 8 Oct 2025, availability label not stated): named AI agents Heyman (conversational triage), Remus (secure pull requests), Docktor (Dockerfile hardening), Compy (evidence mapping to SLSA, SSDF, FedRAMP, PCI, CRA) and Eva (continuous assurance), over an encrypted knowledge graph of artefacts, policies, identities and actions",
+      "ai_capabilities": "AI BOM: unverified (Scribe blogs discuss AI supply chain; product feature not evidenced) | Model scanning: no | AI license: no | AI-assisted enrichment/VEX: Agentic AppSec workflows with named agents for triage (Heyman), remediation PRs (Remus), Dockerfile hardening (Docktor) and compliance evidence mapping (Compy), announced Oct 2025 as a vendor press release with no GA or beta label and no pricing | NL query: conversational triage agent Heyman (vendor claim) | MCP/agent: unverified",
       "ai_maturity": "Marketing claim",
       "ai_verified_source": "https://scribesecurity.com/",
       "integrations": "GitHub, GitLab, Jenkins, Azure DevOps, Artifactory, Kubernetes admission",
@@ -987,7 +1021,7 @@
       "pricing_confidence": "None",
       "best_fit_for": "Teams prioritising signed attestations and SSDF/SLSA evidence over SCA depth",
       "sources": "https://scribesecurity.com/|https://github.com/scribe-security/valint",
-      "last_verified": "2026-09-26"
+      "last_verified": "2026-11-23"
     },
     {
       "tool": "Endor Labs (SBOM Hub, VEX, AI Code Governance)",
@@ -1092,6 +1126,7 @@
       "analyst_position": "not rated",
       "cons_known_gaps": [
         "Experimental; no stable release guarantees",
+        "No tagged release since v0.4.3 (21 Apr 2025) per pkg.go.dev and Homebrew as of 23 Nov 2026; check project activity before adopting",
         "CycloneDX 1.7 support unverified",
         "No UI or management",
         "Small maintainer base"
@@ -1101,7 +1136,7 @@
       "pricing_confidence": "High",
       "best_fit_for": "Scripting SBOM transport and merging across registries in CI",
       "sources": "https://github.com/bomctl/bomctl|https://openssf.org/projects/",
-      "last_verified": "2026-10-19"
+      "last_verified": "2026-11-23"
     },
     {
       "tool": "sbom-scorecard",
@@ -1139,10 +1174,10 @@
       "type": "Open source (Apache-2.0)",
       "deployment": "Hosted web app, CLI, API; self-hostable",
       "languages_coverage": "Hugging Face model repositories (model cards, config, licence); no source-code or dataset scanning beyond model metadata",
-      "key_features": "Generates CycloneDX 1.6 JSON AIBOM from Hugging Face model metadata | Completeness scoring with improvement recommendations | Compatible with SPDX AI profile mapping | Listed in CycloneDX Tool Center | Moved under OWASP GenAI Security Project in 2025-2026",
+      "key_features": "Generates CycloneDX 1.6 JSON AIBOM from Hugging Face model metadata (model cards, configuration and repository files) using cyclonedx-python-lib | Completeness scoring with improvement recommendations | Compatible with SPDX AI profile mapping | Hosted tool at owasp-genai-aibom.org, local web app, CLI (name, version, manufacturer, inference and summarisation options) and API; pip or uv install | Listed in CycloneDX Tool Center | Moved under OWASP GenAI Security Project (announcement 18 Dec 2025); repository now at github.com/GenAI-Security-Project/aibom-generator (formerly aetheris-ai/aibom-generator)",
       "ai_capabilities": "AI BOM / ML-BOM generation: GA for Hugging Face models | Model file scanning: no | AI license/provenance: extracts licence and provenance metadata | AI-assisted: no | NL query: no | MCP/agent: no",
       "ai_maturity": "GA",
-      "ai_verified_source": "https://github.com/aetheris-ai/aibom-generator",
+      "ai_verified_source": "https://github.com/GenAI-Security-Project/aibom-generator",
       "integrations": "CLI/API for CI; CycloneDX consumers",
       "sectors_reference_customers": "Community use; not disclosed",
       "analyst_position": "not rated",
@@ -1157,7 +1192,7 @@
       "pricing_confidence": "High",
       "best_fit_for": "Producing standards-aligned AIBOMs for third-party models during intake reviews",
       "sources": "https://github.com/aetheris-ai/aibom-generator|https://genai.owasp.org/initiatives/|https://cyclonedx.org/tool-center/",
-      "last_verified": "2026-09-26"
+      "last_verified": "2026-11-23"
     },
     {
       "tool": "agent-bom",
@@ -1215,11 +1250,11 @@
       "type": "Commercial",
       "deployment": "SaaS, self-hosted and air-gapped options",
       "languages_coverage": "ML model files (pickle, PyTorch, TensorFlow/Keras, ONNX, safetensors, GGUF per vendor materials), model registries (Hugging Face, MLflow, SageMaker, Azure ML), agents and tool-using systems",
-      "key_features": "AI Discovery (asset inventory) | AI Supply Chain Security: model scanning for malware, backdoors, integrity before deployment | AI Attack Simulation (red teaming) | AI Runtime Security | Agentic and MCP protections | SIEM/SOAR, MLOps, CI/CD integrations",
+      "key_features": "AI Discovery (asset inventory) | AI Supply Chain Security: model scanning for malware, backdoors, integrity before deployment | AI Attack Simulation (red teaming) | AI Runtime Security; Agentic Runtime Security capabilities (press release 23 Mar 2026) | Agent Harness Security for AI-powered software development at runtime (press release 3 Aug 2026, availability label not stated) | Agentic and MCP protections | SIEM/SOAR, MLOps, CI/CD integrations | 2026 AI Threat Landscape Report (Mar 2026) | US federal: CDAO Tradewinds Solutions Marketplace Awardable (Jun 2026), Missile Defense Agency SHIELD IDIQ awardee (Jan 2026), DOE Prometheus initiative (Aug 2026)",
       "ai_capabilities": "AI BOM / ML-BOM generation: partial (AI asset discovery inventory; CycloneDX ML-BOM export unverified) | AI model file scanning: GA, core strength | AI license/provenance: partial | AI-assisted: yes (detection models) | NL query: unverified | MCP/agent: agentic security module GA claim",
       "ai_maturity": "GA",
       "ai_verified_source": "https://hiddenlayer.com/",
-      "integrations": "Hugging Face, MLflow, AWS SageMaker, Azure ML, Databricks, GitHub, Splunk, SIEM/SOAR",
+      "integrations": "Hugging Face, MLflow, AWS SageMaker, Azure ML, Databricks (Unity AI Gateway ecosystem member, Jun 2026), Cohere (collaboration, Jun 2026), AWS Bedrock and AgentCore (Dec 2025), GitHub, Splunk, SIEM/SOAR",
       "sectors_reference_customers": "FS, tech, healthcare, US federal; $100M Series B",
       "analyst_position": "not rated in SSCS MQ; Gartner AI security market coverage (Emerging Market Quadrant for AI App Security 2026, position unverified)",
       "cons_known_gaps": [
@@ -1233,7 +1268,7 @@
       "pricing_confidence": "None",
       "best_fit_for": "Organisations consuming many third-party models needing deep model file scanning and MLOps integration",
       "sources": "https://hiddenlayer.com/|https://www.gartner.com/reviews/market/software-supply-chain-security",
-      "last_verified": "2026-11-02"
+      "last_verified": "2026-11-23"
     },
     {
       "tool": "Palo Alto Networks Prisma AIRS (ex-Protect AI Guardian, Radar, Recon; ModelScan OSS)",
@@ -1307,7 +1342,7 @@
       "type": "Commercial",
       "deployment": "SaaS",
       "languages_coverage": "SCM/CI/CD environments; detects AI models, code assistants, MCP servers and AI-generated code in developer environments; SBOM generation for repos",
-      "key_features": "AI Visibility and AI-BOM of models, assistants, MCP servers | Reputation scores and approval workflows for AI tools | VibeGuard IDE guardrails (Cursor, Copilot) | ASPM correlation and remediation; Agentic Remediation opens verified fix pull requests for code and, from Sep 2026, open-source dependencies (release status not stated) | SBOM generation for compliance",
+      "key_features": "AI Visibility and AI-BOM of models, assistants, MCP servers | Reputation scores and approval workflows for AI tools | VibeGuard IDE guardrails (Cursor, Copilot); VibeGuard 2.0 for secure coding agents at the developer endpoint (press release 30 Jul 2026) | ASPM correlation and remediation; Autonomous Remediation Agents (press release 5 Jun 2026); Agentic Remediation opens verified fix pull requests for code and, from Sep 2026, open-source dependencies (release status not stated) | SBOM generation for compliance | Named a Sample Vendor in the Gartner Hype Cycle for Secure Software Engineering 2026 (Jun 2026, vendor claim) | Research: Nov 2026 survey of VS Code Marketplace extensions shipping Claude Code settings files (not a product feature)",
       "ai_capabilities": "AI BOM / ML-BOM generation: GA (AI-BOM; standards export format unverified) | Model file scanning: no | AI license/provenance: partial (reputation scoring) | AI-assisted: yes | NL query: unverified | MCP/agent: MCP server discovery GA",
       "ai_maturity": "GA",
       "ai_verified_source": "https://www.legitsecurity.com/",
@@ -1325,7 +1360,7 @@
       "pricing_confidence": "None",
       "best_fit_for": "ASPM buyers wanting AI tool and MCP discovery across developer environments",
       "sources": "https://www.legitsecurity.com/",
-      "last_verified": "2026-10-05",
+      "last_verified": "2026-11-23",
       "recent_updates": [
         {
           "date": "2026-09-30",
@@ -1347,9 +1382,9 @@
       "ai_capabilities": "AI BOM / ML-BOM generation: GA inventory (standards export unverified) | Model file scanning: supply chain scanning of models and notebooks (vendor claim) | AI license/provenance: partial | AI-assisted: yes | NL query: unverified | MCP/agent: core (endpoint inventory of agents, MCP servers and skills with Governed Registry, announced Sep 2026 per vendor, GA status not stated)",
       "ai_maturity": "GA",
       "ai_verified_source": "https://noma.security/",
-      "integrations": "AWS, Azure, GCP, Databricks, Snowflake, Hugging Face, SaaS agents, EDR/MDM tools, IdP users and groups, coding agents (Claude Code, Cursor, Codex, Windsurf, Kiro, Antigravity)",
-      "sectors_reference_customers": "UiPath, Kantar, Endor Labs, Best Buy, Nielsen",
-      "analyst_position": "Gartner 2026 Emerging Market Quadrant for AI Application Security: Market Shaper (per vendor); not in SSCS MQ",
+      "integrations": "AWS (incl. Bedrock), Azure (incl. Azure AI Foundry), GCP, Databricks, Snowflake, Hugging Face, SaaS agent platforms (Microsoft Copilot Studio, Salesforce Agentforce), EDR/MDM tools, IdP users and groups, coding agents (Claude Code, Cursor, GitHub Copilot, Codex, Windsurf, Kiro, Antigravity)",
+      "sectors_reference_customers": "UiPath, Kantar, Endor Labs, Best Buy, Nielsen; vendor claims wide Fortune 500 adoption (Oct 2026); CFO Bobby Shoker and CCO Alberto Rodrigues appointed 26 Oct 2026",
+      "analyst_position": "Gartner 2026 Emerging Market Quadrant for AI Application Security: Market Shaper (per vendor); vendor press release of 26 Oct 2026 states Gartner recognised Noma as a leader in AI TRiSM (report not verified); not in SSCS MQ",
       "cons_known_gaps": [
         "Not an SBOM platform",
         "Standards-based AIBOM export unverified",
@@ -1361,7 +1396,7 @@
       "pricing_confidence": "None",
       "best_fit_for": "Enterprises needing runtime discovery and control of agents/MCPs beyond code scanning",
       "sources": "https://noma.security/|https://www.securityweek.com/noma-security-raises-100-million-for-ai-security-platform/",
-      "last_verified": "2026-11-02",
+      "last_verified": "2026-11-23",
       "recent_updates": [
         {
           "date": "2026-09-28",
@@ -1460,7 +1495,7 @@
       "pricing_confidence": "None",
       "best_fit_for": "Watchlist: agent add-on and MCP vetting for regulated enterprises",
       "sources": "https://techcrunch.com/2026/09/01/air-raises-50m-to-help-companies-vet-the-skills-and-add-ons-ai-agents-use/|https://www.pymnts.com/news/investment-tracker/2026/ai-agent-security-startup-air-raises-50-million-to-guard-enterprise-supply-chains/",
-      "last_verified": "2026-09-26"
+      "last_verified": "2026-11-23"
     },
     {
       "tool": "ZeroPath AI-BOM",
@@ -1469,8 +1504,8 @@
       "is_new_entrant": true,
       "type": "Commercial",
       "deployment": "SaaS (repo scanning)",
-      "languages_coverage": "Source repositories: models (provider/type), datasets bundled in code, AI SDKs, agent frameworks, MCP servers agents connect to",
-      "key_features": "CycloneDX ML-BOM (1.6) output from AI Inventory scanning | Compatible with SPDX and VEX workflows | Built for EU AI Act and NIST AI RMF audit requests | Part of ZeroPath AI-native AppSec platform",
+      "languages_coverage": "Source repositories: AI and ML dependencies (LLM SDKs, agent and ML frameworks, ML runtimes, vector databases, guardrails, observability libraries, speech and audio libraries, tokenizers), model files (GGUF, ONNX, safetensors), local model configurations and datasets, MCP server packages and configurations, agent configurations, instruction files, skills and prompt templates; detections classified as Runtime, Dev Tooling or Ambiguous (per AI Inventory docs, undated)",
+      "key_features": "CycloneDX 1.6 JSON ML-BOM export per repository from the AI Inventory (Export ML-BOM, then Generate SBOM; requires a completed full scan on the branch) | Search API endpoints for repositories, components and providers scoped by branch | Compatible with SPDX and VEX workflows; reachability-aware SBOM and VEX export described in an Aug 2026 blog post | Built for EU AI Act and NIST AI RMF audit requests | Part of ZeroPath AI-native AppSec platform; SCA and AI Inventory modules enabled by default for full scans",
       "ai_capabilities": "AI BOM / ML-BOM generation: GA (CycloneDX ML-BOM) | Model file scanning: no | AI license/provenance: partial | AI-assisted: platform is LLM-driven SAST | NL query: unverified | MCP/agent: MCP server discovery in code",
       "ai_maturity": "GA",
       "ai_verified_source": "https://zeropath.com/products/aibom",
@@ -1488,7 +1523,7 @@
       "pricing_confidence": "None",
       "best_fit_for": "Teams wanting a standards-based ML-BOM as a by-product of repo scanning",
       "sources": "https://zeropath.com/products/aibom|https://safeguard.sh/resources/blog/best-aibom-tools-2026",
-      "last_verified": "2026-09-26"
+      "last_verified": "2026-11-23"
     },
     {
       "tool": "Safeguard",
@@ -1696,6 +1731,43 @@
           "type": "Feature launch",
           "summary": "AppScan on Cloud 25 Oct 2026 deployment adds an interactive SCA dependency graph showing open-source libraries and their dependencies, single-configuration SAST plus SCA scanning of the same repository, Azure DevOps repository support through AppScan Presence, RapidFix recommendation filters, and new compliance reports (OWASP ASVS 5.0, CWE SANS 2025, DISA STIG V6R4, OWASP MCP Top 10 2025). CWE Top 25 2021 and 2023 reports are planned for removal in November 2026.",
           "source": "https://help.hcl-software.com/appscan/ASoC/appseccloud_whats_new_cm.html"
+        }
+      ]
+    },
+    {
+      "tool": "Bay Agentic Endpoint Security",
+      "vendor": "Bay (bay.security; Tel Aviv, founded Jan 2026)",
+      "product_url": "https://aws.amazon.com/marketplace/pp/prodview-2sqtxuxrvfows",
+      "is_new_entrant": true,
+      "type": "Commercial",
+      "deployment": "SaaS control plane on AWS; agentless endpoint coverage deployed through existing MDM or EDR tooling on Windows, macOS and Linux; policies compiled centrally and enforced at the edge (endpoint, browser, cloud workspace, integrations)",
+      "languages_coverage": "AI agents, coding assistants, MCP servers, browser and IDE extensions, packages, skills and local models on endpoints and cloud workloads; users, permissions and credentials mapped into an entity graph; no source-code or container SBOM",
+      "key_features": "Discovery and inventory of agents, coding assistants, MCP servers, extensions, packages, skills and local models across the fleet, with a graph of how they connect including risky tool combinations | Supply chain scanning of agent components for malicious indicators, typosquats, CVEs and risky permissions with central approve and block controls | Real-time monitoring of agent actions with the prompt-to-action chain | Lighthouse AI policy agent builds session-aware policies from organisational activity history, with templates and IdP-mapped group policies | Enforcer returns Allow, Ask or Deny on agentic tool calls at the endpoint (vendor claims under 4 ms) | MCP/API interface for querying findings and managing policies | Emerged from stealth 10 to 11 Nov 2026 with $50M ($37M Series A led by Battery Ventures plus $13M seed led by YL Ventures and Striker)",
+      "ai_capabilities": "AI BOM / ML-BOM generation: partial (fleet inventory of agents, MCP servers, skills, extensions and local models; no standards-format BOM export evidenced) | AI model file scanning: no (component risk scanning for malicious indicators, typosquats and CVEs, not model byte scanning) | AI license/provenance: unverified | AI-assisted enrichment/VEX: Lighthouse AI policy agent (vendor claim) | NL query: MCP/API interface for findings and policies (vendor claim) | MCP/agent integration: core purpose (MCP server inventory and tool-call enforcement)",
+      "ai_maturity": "GA",
+      "ai_verified_source": "https://aws.amazon.com/marketplace/pp/prodview-2sqtxuxrvfows",
+      "integrations": "MDM and EDR tools for deployment, identity providers for group policy, browsers, cloud workspaces, SaaS applications; MCP/API interface; specific vendor integrations not named",
+      "sectors_reference_customers": "Micron (150,000-endpoint deployment cited to press, 10 Nov 2026); other customers not disclosed",
+      "analyst_position": "not rated",
+      "cons_known_gaps": [
+        "Very young vendor (founded Jan 2026, out of stealth Nov 2026); no independent product reviews",
+        "No standards-based AI BOM or SBOM export evidenced; inventory is an endpoint control plane, not a composition record",
+        "Vendor website (bay.security) not fetched in this run; feature details rest on the AWS Marketplace listing and press coverage",
+        "Availability label (GA, early access) not stated by vendor; GA inferred from public AWS Marketplace listing with list pricing",
+        "Overlaps with AIR, Noma endpoint agent security and SentinelOne Singularity ADR"
+      ],
+      "pricing_model": "Annual subscription via AWS Marketplace (12-month contract): Bay Endpoint, Bay Cloud Workloads, Bay Browser add-on; no refunds",
+      "indicative_cost_usd": "AWS Marketplace list: $24,000 per 100 endpoints per year (Bay Endpoint); $12,000 per 100 cloud workloads per year; $8,000 per 100 browser licences per year (add-on)",
+      "pricing_confidence": "Medium",
+      "best_fit_for": "Watchlist: enterprises wanting fleet-wide discovery and real-time control of coding agents, MCP servers and agent skills on endpoints, alongside a standards-based AIBOM tool",
+      "last_verified": "2026-11-23",
+      "sources": "https://aws.amazon.com/marketplace/pp/prodview-2sqtxuxrvfows|https://www.securityweek.com/bay-raises-50-million-to-control-what-enterprise-ai-agents-can-do/|https://www.govinfosecurity.com/bay-security-raises-50m-to-stop-rogue-ai-agent-actions-a-33343|https://venturebeat.com/business/bay-emerges-from-stealth-with-50m-after-fortune-100-companies-used-its-platform-to-triple-autonomous-ai-agent-use|https://siliconangle.com/?p=853606",
+      "recent_updates": [
+        {
+          "date": "2026-11-11",
+          "type": "New entrant",
+          "summary": "Bay emerged from stealth with $50M ($37M Series A led by Battery Ventures plus a $13M seed led by YL Ventures and Striker Venture Partners) and an Agentic Endpoint Security product that inventories AI agents, coding assistants, MCP servers, extensions, skills and local models across endpoints, scans those components for malicious indicators, typosquats, CVEs and risky permissions, and enforces Allow, Ask or Deny decisions on agent tool calls at the endpoint via an AI-built policy (Lighthouse). Listed on AWS Marketplace with public list pricing ($24,000 per 100 endpoints per year); press cites a 150,000-endpoint Micron deployment (vendor claim). SecurityWeek coverage dated 11 Nov 2026, Information Security Media Group coverage dated 10 Nov 2026.",
+          "source": "https://www.securityweek.com/bay-raises-50-million-to-control-what-enterprise-ai-agents-can-do/"
         }
       ]
     }
