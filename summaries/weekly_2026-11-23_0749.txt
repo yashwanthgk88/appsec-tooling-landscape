@@ -1,0 +1,56 @@
+Subject: AppSec tooling landscape weekly update 2026-11-23: 1 new tool, 103 updates
+Run: weekly sweep, window 2026-11-09 to 2026-11-23, run started 2026-11-23 07:49 IST
+Headline: 242 tools tracked, 1 new tool, 86 tool rows updated (103 dated updates on 58 rows, plus 28 rows with data corrections only), 155 unchanged (30 checked with no change, 9 could not be verified, 116 not reached this run).
+
+New tools added:
+Bay Agentic Endpoint Security, SBOM and AI BOM: inventories AI agents, coding assistants, MCP servers, skills and local models across a fleet, scans them for malicious or risky components and blocks or allows agent tool calls at the endpoint; out of stealth 10 to 11 Nov 2026 with $50M, public AWS Marketplace list price $24,000 per 100 endpoints per year. https://aws.amazon.com/marketplace/pp/prodview-2sqtxuxrvfows
+Note: placed in the SBOM and AI BOM tab beside Noma, AIR and Prompt Security because it inventories agents and models, but it produces no standards-format AI BOM; marked Watchlist. Not added: StepSecurity ($20M Series A on 18 Nov and a free Secure Registry tier, but the company dates from 2021, so not a new entrant; worth a regular SCA row). Also absent from the workbook and worth regular rows later: MongoDB Kingfisher, OpenAI Codex Security, Anthropic Claude Code Security, Trent AI, AWS Threat Designer, OWASP AppSec Agent.
+
+AI maturity changes:
+None
+Wording changed, level unchanged, on six rows: Mend (MCP Server now a Claude Connector), OpenText Fortify (Agentic Analyzer recorded as shipped since July 2026), GitHub Secret Protection (Copilot security review secret checks now public preview), Wiz Code (AI Security Agent public preview), Sonatype (Agent P labelled Preview), SD Elements (ZeroPath verification integration beta).
+
+Notable updates:
+Snyk, SAST, SCA, Secret Scanning and Platforms and ASPM, 2026-11-13: Snyk Learn, the free training product, shuts down after 15 Jan 2027. CLI v1.1309.0 (19 Nov) adds agentic fixing for Agentic Security Review, Snyk Studio inside the CLI and MCP support for Google Antigravity.
+GitLab, all categories, 2026-11-19: GitLab 19.6 ships Business Logic Security Analyzer on Self-Managed, Advanced SAST for Rust (beta), automated triage and remediation presets, a malware rule for merge request approvals, Swift auto-remediation and per-tool MCP governance (beta). Dependency Firewall did not ship. Patch 19.5.6 (16 Nov) fixed 37 CVEs.
+GitHub, Secret Scanning and Platforms and ASPM, 2026-11-09 to 2026-11-20: secret scanning of Actions workflow logs (public preview), Copilot security review can run secret scanning on demand (public preview, billed by AI credits), free security risk assessments for Team plans, GHES 3.23 release candidate with on-prem AI secret detection, Dependabot alerts auto-disable on year-inactive repositories from 8 Dec.
+Semgrep, SAST, SCA, Secret Scanning and Platforms and ASPM, weeks of 2 and 9 Nov: hosted MCP server in public beta, Guardian for GitHub Copilot CLI, bring-your-own LLM keys for Agentic Workflows; autotriage price cut from 1 to 0.1 AI credits per finding and self-service seat minimum cut from 10 to 3. Semgrep is a Strong Performer in the Forrester Wave Agentic Development Security Tools Q4 2026.
+Sonatype, SCA and Platforms and ASPM, 2026-11-11 to 2026-11-20: Firewall Enterprise for non-Nexus repository managers and a CLI that blocks bad packages before download (vendor claim); Sonatype AI Developer (Agent P) is labelled Preview; Gartner MQ SSCS 2026 Leader placement (June) now recorded.
+Checkmarx One 3.71, SCA and Secret Scanning, GA items scheduled 22 and 29 Nov: Exploitable Path for transitive dependencies, Post-Scan Risk Detection without rescans, bulk AI triage and remediation, Custom States for Secret Detection. The 29 Nov items are vendor-scheduled and will be confirmed next run.
+Mend, SCA and Platforms and ASPM, 2026-11-15: Mend MCP Server is now a Claude Connector with one-click install, the first verified Mend MCP offering; brand refresh.
+Opengrep, SAST, approx. 2026-11-14: v2.0.0 adds cross-file taint analysis, removes Python from the codebase, adds Scala 3 and TypeScript module files.
+Wiz Code, Platforms and ASPM, 2026-11-16: Wiz AI Security Agent in public preview finds AI apps and agents defined in code.
+FOSSA, SBOM and AI BOM, 2026-11-19: extended C and C++ coverage is GA, including binary composition analysis that produces SBOMs.
+Cycode, SCA, Secret Scanning and Platforms and ASPM, 2026-11-15: included in the Forrester Wave Agentic Development Security Tools Q4 2026 (tier not stated) and claims Overall Leader in the KuppingerCole supply chain security compass (vendor claim). Snyk and Endor Labs Leader placements (4 Nov) are now also on the SAST rows.
+GitGuardian, Secret Scanning, 2026-11-12 to 2026-11-20: kubeconfig honeytokens on developer machines, a revoke API, JFrog Docker scanning, and invalid secrets no longer block scans.
+Black Duck, SAST, SCA, Secret Scanning and Platforms and ASPM, 2026-11-11: Polaris listed on the FedRAMP Marketplace pursuing FedRAMP 20x; November release notes add DAST scheduling and on-prem SCM issue tracking.
+SonarQube Cloud, SAST, 2026-11-16 to 2026-11-20: native GitHub Enterprise Server integration GA, Delphi analysis, Bitbucket Cloud automatic analysis, OIDC analysis without stored tokens.
+Veracode, SAST, Secret Scanning and Platforms and ASPM, 2026-11-09 and 2026-11-18: engine v2026.11 (Scala 3.10, Angular 21, Node.js 24), CLI v2.56.0 with experimental DAST login recording, FedRAMP customers moved to the new UI.
+Also recorded: CodeRabbit MCP server, JetBrains plugin and $100M ARR; TruffleHog November detectors; JFrog Xray 3.159.4; HCL AppScan client 8.0.1761; Aikido iOS agentic pentesting; Endor Labs November notes; Manifest Cyber MCP server; OWASP Dependency-Track 4.14.7; Syft 1.57.2; OSV-Scanner 2.7.1; Finite State $27M Series C; OWASP Securing Agentic Applications V2; AWS Threat Composer 1.0.92; SD Elements 2026.11.2. No acquisitions or company shutdowns found in the window.
+
+Other updates recorded:
+All dated updates per category, including the ones listed above: SAST 27, SCA 26, Secret Scanning 16, SBOM and AI BOM 5 (plus the new entrant), Threat Modeling 3, Security Requirements 1, Platforms and ASPM 25.
+The same news item is counted once on each row it applies to.
+Rows with data corrections only (older or undated facts fixed, no dated entry): SAST 3, SCA 2, Secret Scanning 1, SBOM and AI BOM 9, Threat Modeling 4, Security Requirements 7, Platforms and ASPM 2.
+
+Checked with no change:
+SAST 1, SCA 2, Secret Scanning 4, SBOM and AI BOM 2, Threat Modeling 11, Security Requirements 5, Platforms and ASPM 5
+
+Could not be verified this run:
+9 rows had no dated vendor page that could be read:
+SAST (1): GitHub Advanced Security / CodeQL (changelog list pages unreadable; CodeQL action changelog shows nothing after 4 Nov)
+SCA (1): Socket (blog index undated; an undated banner says Socket joined OpenAI's Trusted Access for Cyber program)
+Secret Scanning (2): Betterleaks, OpenText Fortify credential detection
+SBOM and AI BOM (4): Interlynk, Oligo Security, agent-bom, Lineaje
+Threat Modeling (1): Red Hat agentic-threat-modeling
+A further 116 rows were not reached before the web search allowance ran out:
+SAST 16, SCA 14, Secret Scanning 7, SBOM and AI BOM 22, Threat Modeling 18, Security Requirements 15, Platforms and ASPM 24.
+They keep their old check date and go first next week. Names are in CHANGELOG.md under 2026-11-23.
+Main reasons: each category agent was capped at 20 web searches so the shared allowance would not run out mid-run; the fetch tool only accepts pages that a search returned first, so every vendor changelog costs a search; and GitHub release pages were often served stale, so open-source release checks cost extra calls.
+
+Where to look:
+Sheet tabs changed: Feature Updates (now 520 dated rows), New Entrants (Bay added), SAST, SCA, Secret Scanning, SBOM & AI BOM, Threat Modeling, Security Requirements, Platforms & ASPM, AI Capabilities, Scoring Matrix, Executive Summary (totals moved from 241 to 242 tools; AI maturity GA 163, Beta or Preview 11, Marketing claim 15, None 53)
+Commit: https://github.com/yashwanthgk88/appsec-tooling-landscape/commit/f7c365e4770351911eaadacd1b05e3e96df67aa3
+Workbook: https://github.com/yashwanthgk88/appsec-tooling-landscape/blob/main/AppSec_Tooling_Landscape_2026.xlsx
+
+Email to yashwanth.k@gds.ey.com was not sent: the Gmail connector is installed for this account but is not connected or enabled in this session, and no Outlook tool is available.
