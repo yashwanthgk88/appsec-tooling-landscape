@@ -110,7 +110,7 @@
       "indicative_cost_usd": "Not publicly disclosed; AWS Marketplace listing exists (private offers)",
       "pricing_confidence": "Low",
       "best_fit_for": "Teams that want requirements derived from an architecture-level threat model with strong Jira/ADO round-trip",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://www.iriusrisk.com/threat-modeling-platform|https://www.iriusrisk.com/documentation/use-our-ai-assistant-jeff|https://www.iriusrisk.com/documentation/countermeasures|https://aws.amazon.com/marketplace/pp/prodview-lw45ujzidwkf2"
     },
     {
@@ -159,7 +159,7 @@
     },
     {
       "tool": "Jit (Security Plans)",
-      "vendor": "Jit",
+      "vendor": "Jit (acquired by Torq, announced 19 May 2026)",
       "product_url": "https://www.jit.io/aspm-platform/security-plans",
       "is_new_entrant": false,
       "type": "Commercial (free tier)",
@@ -179,13 +179,21 @@
       "integrations": "GitHub, GitLab, AWS, Jira, Slack, CI",
       "sectors_reference_customers": "Startups and mid-market cloud-native teams; named references not verified",
       "analyst_position": "ASPM/DevSecOps orchestration vendor; 'security plans' are a control-coverage construct rather than requirements management",
-      "cons_known_gaps": "ASVS plan verifies only what scanners can test (a subset of L1); no requirement authoring or traceability to user stories|No on-prem|Pricing page could not be fetched this session|Limited compliance evidence beyond scanner coverage",
+      "cons_known_gaps": "ASVS plan verifies only what scanners can test (a subset of L1); no requirement authoring or traceability to user stories|No on-prem|Pricing page could not be fetched this session|Limited compliance evidence beyond scanner coverage|Acquired by Torq (announced 19 May 2026): Torq frames the deal around Jit's AI Context Graph for its AI SOC platform and neither company has stated the future of the Jit AppSec platform or Security Plans, so product continuity for ASVS-based plans is unverified",
       "pricing_model": "Free tier plus per-developer subscription (third-party listings)",
       "indicative_cost_usd": "Not verified this session (pricing page blocked); third-party sites list per-developer tiers",
       "pricing_confidence": "Low",
       "best_fit_for": "Small cloud-native teams wanting 'ASVS-lite' automated coverage without a requirements program",
-      "last_verified": "2026-10-26",
-      "sources": "https://www.jit.io/aspm-platform/security-plans|https://www.jit.io/jit-pricing|https://appsecsanta.com/jit|https://www.g2.com/products/jit/reviews"
+      "last_verified": "2026-11-30",
+      "sources": "https://www.jit.io/aspm-platform/security-plans|https://www.jit.io/jit-pricing|https://appsecsanta.com/jit|https://www.g2.com/products/jit/reviews|https://torq.io/news/torq-acquires-jit/|https://www.jit.io/blog/jit-joins-torq-to-advance-ai-powered-security-operations",
+      "recent_updates": [
+        {
+          "date": "2026-05-19",
+          "type": "Acquisition",
+          "summary": "Torq announced on 19 May 2026 that it has acquired Jit (Torq press release and Jit blog 'Jit Joins Torq'); terms were not disclosed. Torq positions Jit's AI Context Graph technology as the grounding layer of the Torq AI SOC Platform and says co-founder David Melamed and dozens of Jit staff join Torq. Neither announcement mentions the Jit AppSec platform or Security Plans, and no continuity, pricing or roadmap commitment for the standalone ASPM product is stated; the jit.io homepage now leads with the Torq announcement. Recorded outside the 16 to 30 Nov window because it was missing from the row.",
+          "source": "https://torq.io/news/torq-acquires-jit/"
+        }
+      ]
     },
     {
       "tool": "Secure Code Warrior (Learning, Trust Agent, AI threat modelling in IDE / 'Threat Canvas')",
@@ -195,13 +203,13 @@
       "type": "Commercial",
       "deployment": "SaaS",
       "languages_coverage": "Training mapped to OWASP Top 10 (2025 content published), CWE, PCI DSS, NIST; 60+ languages/frameworks; AI/LLM secure coding; no ASVS requirement library",
-      "key_features": "Just-in-time secure coding training aligned to findings|Trust Agent: commit-level AI-tool usage observability and policy enforcement (Sept 2025; Trust Agent: AI March 2026)|AI Trust Index benchmarking LLM security performance|AI threat modelling from IDE using feature requirements and code (webinar Nov 2025)|Adaptive learning driven by real repo risk",
+      "key_features": "Just-in-time secure coding training aligned to findings|Trust Agent: commit-level AI-tool usage observability and policy enforcement (Sept 2025; Trust Agent: AI March 2026)|AI Trust Index benchmarking LLM security performance|AI threat modelling from IDE using feature requirements and code (webinar Nov 2025)|Adaptive learning driven by real repo risk|Secure coding program accessible from MCP-compatible AI tools: training progress tracking and Quest drafting, included with every plan (vendor blog, 10 Nov 2026)|KnowBe4 strategic partnership distributing 31 SCW learning activities to KnowBe4 Diamond customers (announced 6 May 2026)",
       "ai_capabilities": {
         "ai_generated_requirements": "IDE-based AI threat modelling takes feature requirements and code and produces threats/mitigations in developer language; explicit 'Threat Canvas' product page not found on vendor site this session (unverified naming)",
         "ai_assistant_over_standards": "Not described",
         "ai_mapping_findings_to_requirements": "Trust Agent correlates commit-level vulnerabilities with secure-coding policy/standards",
         "automated_design_review": "Partial (developer-level threat modelling)",
-        "agent_mcp_integration": "Trust Agent: AI discovers MCP servers and tracks which LLMs contributed code",
+        "agent_mcp_integration": "Trust Agent: AI discovers MCP servers and tracks which LLMs contributed code; SCW MCP access lets any MCP-compatible AI tool track training progress and draft Quests, included with every plan (vendor blog, 10 Nov 2026)",
         "model_used": "Not publicly disclosed"
       },
       "ai_maturity": "GA for Trust Agent: AI (announced 17 Mar 2026); threat modelling capability status unverified",
@@ -214,8 +222,22 @@
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "Pairing a requirements tool with JIT training and AI code-provenance governance",
-      "last_verified": "2026-11-09",
-      "sources": "https://www.securecodewarrior.com/|https://www.helpnetsecurity.com/2026/03/17/secure-code-warrior-trust-agent-ai-governance/|https://www.helpnetsecurity.com/2025/09/25/secure-code-warrior-trust-agent-ai/|https://www.securecodewarrior.com/events-webinars/threat-modelling-with-ai-turning-every-developer-into-a-threat-modeler"
+      "last_verified": "2026-11-30",
+      "sources": "https://www.securecodewarrior.com/|https://www.helpnetsecurity.com/2026/03/17/secure-code-warrior-trust-agent-ai-governance/|https://www.helpnetsecurity.com/2025/09/25/secure-code-warrior-trust-agent-ai/|https://www.securecodewarrior.com/events-webinars/threat-modelling-with-ai-turning-every-developer-into-a-threat-modeler|https://www.securecodewarrior.com/community/blog|https://www.securecodewarrior.com/blog/securing-the-future-of-software-why-secure-code-warrior-and-knowbe4-are-joining-forces",
+      "recent_updates": [
+        {
+          "date": "2026-11-10",
+          "type": "Feature launch",
+          "summary": "Secure Code Warrior blog post 'Run your secure coding program from your AI tool' (10 Nov 2026, seen on the vendor blog index) describes running the secure coding program from any MCP-compatible AI tool: tracking training progress and drafting Quests from the AI assistant, stated as included with every SCW plan. Recorded six days before the window because it was missing from the row. The 17 Nov 2026 post on what makes AI-generated code safer reports SCW AI Trust Index research and is not a feature launch. Post URL not captured; source is the blog index.",
+          "source": "https://www.securecodewarrior.com/community/blog"
+        },
+        {
+          "date": "2026-05-06",
+          "type": "Feature launch",
+          "summary": "Secure Code Warrior announced an upcoming strategic partnership with KnowBe4 (vendor blog, 6 May 2026; KnowBe4 press release): 31 interactive SCW learning activities (coding with AI, OWASP Top 10 for LLM Applications, threat modelling, data protection; 10 programming and 8 spoken languages) are bundled for KnowBe4 Diamond customers. Not an acquisition; no financial terms or start date. Recorded outside the window because it was missing from the row.",
+          "source": "https://www.securecodewarrior.com/blog/securing-the-future-of-software-why-secure-code-warrior-and-knowbe4-are-joining-forces"
+        }
+      ]
     },
     {
       "tool": "SAMMY",
@@ -304,7 +326,7 @@
       "indicative_cost_usd": "$0",
       "pricing_confidence": "High",
       "best_fit_for": "Baseline requirement corpus for every engagement; grounding data for LLM prompts",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://github.com/OWASP/ASVS|https://github.com/OWASP/ASVS/blob/master/5.0/en/0x03-What-is-the-ASVS.md|https://www.securecodinghub.com/blog/owasp-asvs-4-vs-5-changes-developers|https://www.cyberchief.ai/2025/10/owasp-asvs-v5-raising-bar-for.html"
     },
     {
@@ -334,7 +356,7 @@
       "indicative_cost_usd": "$0",
       "pricing_confidence": "High",
       "best_fit_for": "Measuring and roadmapping the client's Security Requirements practice maturity",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://owaspsamm.org/model/|https://github.com/owaspsamm/core/releases/tag/v2.1.0|https://github.com/owaspsamm/core/releases/tag/v2.2.0|https://owaspsamm.org/docs/tools/assessment-tools/"
     },
     {
@@ -364,7 +386,7 @@
       "indicative_cost_usd": "$0",
       "pricing_confidence": "High",
       "best_fit_for": "Mobile app requirement baselines and pentest scoping",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://mas.owasp.org/|https://github.com/OWASP/owasp-masvs/releases"
     },
     {
@@ -539,18 +561,18 @@
       "type": "Commercial",
       "deployment": "SaaS",
       "languages_coverage": "Compliance/policy reporting against NIST, PCI DSS, ISO 27001, EU Cyber Resilience Act (dedicated CRA capabilities since June 2026) and others (framework list not itemised); 375+ integrations",
-      "key_features": "Findings correlation and de-duplication|Risk-based prioritisation (EPSS/KEV)|Policy-as-code SLAs and compliance dashboards|Anya agentic AI insights on Context Risk Graph|Anya agents for cloud risk analysis, exploitability, mitigation and patch orchestration via Agentic Control plane (launched Aug 2026 at Black Hat, covered again Sept 2026)|EU Cyber Resilience Act module: product classification, disclosure workflow deadlines, SBOM/VEX management, audit trails (June 2026)|Remediation workflows to owners",
+      "key_features": "Findings correlation and de-duplication|Risk-based prioritisation (EPSS/KEV)|Policy-as-code SLAs and compliance dashboards|Anya agentic AI insights on Context Risk Graph|Anya agents for cloud risk analysis, exploitability, mitigation and patch orchestration via Agentic Control plane (launched Aug 2026 at Black Hat, covered again Sept 2026)|EU Cyber Resilience Act module: product classification, disclosure workflow deadlines, SBOM/VEX management, audit trails (June 2026)|Remediation workflows to owners|Bidirectional integration with OpenAI Daybreak Defense Factory (Codex Security): prioritised findings sent for AI validation and root-cause patch proposals, discovered issues returned to ArmorCode (vendor blog, 12 Nov 2026)",
       "ai_capabilities": {
         "ai_generated_requirements": "No",
         "ai_assistant_over_standards": "Anya conversational assistant",
         "ai_mapping_findings_to_requirements": "AI-contextualised findings mapped to policies/controls; CRA reporting obligations (24h/72h/14d) tracked natively",
         "automated_design_review": "No",
-        "agent_mcp_integration": "Agentic AI (Anya) with an Agentic Control plane and agents for cloud risk, exploitability, mitigation and patch orchestration (launched Aug 2026 at Black Hat, covered again Sept 2026); MCP not verified",
-        "model_used": "Anya agents on general-purpose LLMs (ArmorCode joined Anthropic's Cyber Verification Program, 28 Jul 2026); ArmorCode Forge purpose-built models (Assess, Verify, Decide, Resolve) built on open base models including NVIDIA Nemotron, announced 27 Oct 2026 in early rollout with a design partner program"
+        "agent_mcp_integration": "Agentic AI (Anya) with an Agentic Control plane and agents for cloud risk, exploitability, mitigation and patch orchestration (launched Aug 2026 at Black Hat, covered again Sept 2026); integration with OpenAI Daybreak Defense Factory (Codex Security) for AI validation and patch proposals, findings flowing both ways, fixes governed by enterprise policies and approvals (vendor blog, 12 Nov 2026; availability not stated); MCP not verified",
+        "model_used": "Anya agents on general-purpose LLMs (ArmorCode joined Anthropic's Cyber Verification Program, 28 Jul 2026); ArmorCode Forge purpose-built models (Assess, Verify, Decide, Resolve) built on open base models including NVIDIA Nemotron, announced 27 Oct 2026 in early rollout with a design partner program; OpenAI Codex Security via the Daybreak Defense Factory integration (Nov 2026)"
       },
       "ai_maturity": "GA",
       "ai_verified_source": "https://www.armorcode.com/platform",
-      "integrations": "Jira, Azure DevOps, ServiceNow, WAF and EDR platforms, 375+ scanners/cloud",
+      "integrations": "Jira, Azure DevOps, ServiceNow, WAF and EDR platforms, 375+ scanners/cloud, OpenAI Daybreak Defense Factory / Codex (Nov 2026)",
       "sectors_reference_customers": "Visa, PayPal, Discover, Johnson Controls, Fortinet",
       "analyst_position": "Leading ASPM vendor (Gartner ASPM coverage)",
       "cons_known_gaps": "No requirement generation or user-story traceability|Compliance mapping is finding-centric|Pricing undisclosed|SaaS only",
@@ -558,9 +580,15 @@
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "Closing the loop from requirements to verified findings at enterprise scale",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-11-30",
       "sources": "https://www.armorcode.com/platform",
       "recent_updates": [
+        {
+          "date": "2026-11-12",
+          "type": "Feature launch",
+          "summary": "ArmorCode announced an integration with OpenAI Daybreak Defense Factory (vendor blog dated 12 Nov 2026, page last modified 25 Nov 2026). Prioritised application security findings flow from ArmorCode into the Defense Factory, which is built on Codex Security, builds a threat model of the codebase, checks whether the vulnerability is real and proposes a root-cause patch for human review; findings the Defense Factory discovers flow back to ArmorCode, which stays the system of record for risk, SLAs and audit trail, and fixes from the Anya code fix agent arrive under enterprise-set policies and approvals. Availability (GA or early access) and pricing are not stated. Recorded outside the 16 to 30 Nov window because it was missing from the row.",
+          "source": "https://www.armorcode.com/blog/armorcode-and-openai-daybreak-defense-factory"
+        },
         {
           "date": "2026-10-27",
           "type": "Feature launch",
@@ -694,7 +722,7 @@
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "Safety-critical clients where security requirements must live beside safety requirements",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-11-30",
       "sources": "https://www.ibm.com/products/requirements-management|https://www.sw.siemens.com/en-US/technology/application-lifecycle-management-alm/"
     },
     {
@@ -719,14 +747,20 @@
       "integrations": "Native Jira/ADO ecosystems",
       "sectors_reference_customers": "Universal",
       "analyst_position": "Commodity backbone; not a security requirements product",
-      "cons_known_gaps": "No security content or updates|Traceability must be built manually|Marketplace version history fetched 23 Nov 2026 but it shows no pricing, so pricing remains unverified|Requirement Yogi Data Center line receives security-only or maintenance updates (4.6.2 and 4.6.2-c10, 12 Oct 2026, 'important security update'; 4.7.1 for Jira Data Center 11.3, 1 Nov 2026, 'Security update', no functional notes); the Data Center version history page lists no Cloud versions|Xray release notes not checked this run",
+      "cons_known_gaps": "No security content or updates|Traceability must be built manually|Marketplace version history fetched 23 Nov 2026 but it shows no pricing, so pricing remains unverified|Requirement Yogi Data Center line receives security-only or maintenance updates (4.6.2 and 4.6.2-c10, 12 Oct 2026, 'important security update'; 4.7.1 for Jira Data Center 11.3, 1 Nov 2026, 'Security update'; 4.7.2 and 4.6.4, 26 Nov 2026, 'Security update', no functional notes); the Data Center version history page lists no Cloud versions|Xray release notes not checked this run",
       "pricing_model": "Per user per month marketplace pricing",
       "indicative_cost_usd": "Requirement Yogi and Xray: low single-digit USD per user/month at scale (unverified this session)",
       "pricing_confidence": "Low",
       "best_fit_for": "Clients that refuse a new tool and will import ASVS as Jira requirement sets",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://marketplace.atlassian.com/apps/1212220/requirement-yogi-for-jira|https://www.getxray.app/",
       "recent_updates": [
+        {
+          "date": "2026-11-26",
+          "type": "Release",
+          "summary": "Requirement Yogi for Jira Data Center 4.7.2 (Jira DC 11.3.3 to 11.3.14) and 4.6.4 (Jira DC 10.3.15 to 10.3.28) shipped on 26 Nov 2026, both labelled 'Security update' in the Atlassian Marketplace version history with no functional release notes. The version history page continues to list Data Center versions only; Cloud release notes and Xray were not checked this run.",
+          "source": "https://marketplace.atlassian.com/apps/1214094/requirement-yogi-requirements-management-for-jira/version-history"
+        },
         {
           "date": "2026-10-12",
           "type": "Release",
@@ -743,13 +777,13 @@
       "type": "Open-core (GitLab) / Commercial with free tier (Snyk Learn)",
       "deployment": "SaaS / On-prem (GitLab self-managed, Dedicated)",
       "languages_coverage": "GitLab: scan execution and merge request approval policies (policy-as-code), compliance frameworks; Snyk Learn: lessons aligned to NIST NICE, CWE-based topics, product training",
-      "key_features": "Policy-as-code enforcement of scanners in pipelines|Compliance frameworks and pipelines (Ultimate); compliance framework requirements with five controls can be edited (19.5)|Vulnerability management in MR; MR security report comparison covers up to 1,000 findings per severity (19.5)|GitLab Duo vulnerability explanation/resolution; AI flows run on tracked non-default branches (19.5)|Automated triage and remediation profiles applied across groups and projects, bulk due-date API and group-level scanner coverage inventory (19.4, Sep 2026)|Vulnerability tracking on up to three non-default branches or tags, GA (19.5, Oct 2026)|Customisable SAST and Secret Detection configuration profiles in the UI (19.5)|Business Logic Security Analyzer for authorization flaws, closed beta on GitLab.com (19.5)|GitLab Secrets Manager GA, OpenBao-based (19.5)|Vulnerability tools exposed through the GitLab MCP Server for agents (19.4); MCP Server GA with toolset selection (19.5)|Snyk Learn just-in-time lessons tied to Snyk findings",
+      "key_features": "Policy-as-code enforcement of scanners in pipelines|Compliance frameworks and pipelines (Ultimate); compliance framework requirements with five controls can be edited (19.5)|Vulnerability management in MR; MR security report comparison covers up to 1,000 findings per severity (19.5)|GitLab Duo vulnerability explanation/resolution; AI flows run on tracked non-default branches (19.5)|Automated triage and remediation profiles applied across groups and projects, bulk due-date API and group-level scanner coverage inventory (19.4, Sep 2026)|Vulnerability tracking on up to three non-default branches or tags, GA (19.5, Oct 2026)|Customisable SAST and Secret Detection configuration profiles in the UI (19.5)|Business Logic Security Analyzer for authorization flaws, closed beta on GitLab.com (19.5); available on Self-Managed and Dedicated (19.6)|GitLab Secrets Manager GA, OpenBao-based (19.5)|Vulnerability tools exposed through the GitLab MCP Server for agents (19.4); MCP Server GA with toolset selection (19.5)|Malware rule in merge request approval policies for dependencies listed in GitLab malware advisories (19.6, Nov 2026)|Tool governance for AI agents: per-tool allow/ask/deny on the GitLab MCP server, beta, with MCP audit events (19.6)|Mean time to resolve chart, security attribute filters, vulnerability due dates with overdue labels and automatic SAST false positive detection on new Critical/High findings (19.6)|Snyk Learn just-in-time lessons tied to Snyk findings",
       "ai_capabilities": {
         "ai_generated_requirements": "No",
         "ai_assistant_over_standards": "GitLab Duo chat (general)",
         "ai_mapping_findings_to_requirements": "No",
         "automated_design_review": "No",
-        "agent_mcp_integration": "GitLab MCP Server GA on all tiers (19.5, 15 Oct 2026) with admin and user toolset selection; GitLab Orbit context graph GA 29 Oct 2026 for Premium and Ultimate, queryable by Duo agents, MCP-compatible tools (e.g. Claude Code), GitLab CLI and REST, including vulnerability blast-radius queries; Orbit sold as pooled query packs ($30 in GitLab Credits per user per month per 1,000 queries)",
+        "agent_mcp_integration": "GitLab MCP Server GA on all tiers (19.5, 15 Oct 2026) with admin and user toolset selection; GitLab Orbit context graph GA 29 Oct 2026 for Premium and Ultimate, queryable by Duo agents, MCP-compatible tools (e.g. Claude Code), GitLab CLI and REST, including vulnerability blast-radius queries; Orbit sold as pooled query packs ($30 in GitLab Credits per user per month per 1,000 queries); 19.6 (19 Nov 2026) adds beta per-tool governance (always deny / always ask / always allow) for the GitLab MCP server, MCP audit events under AI Governance, an Orbit toolset reachable through the MCP server, and beta scheduled automations and code review approvals for Duo agents",
         "model_used": "GitLab: Anthropic/Google models (per GitLab docs, unverified this session)"
       },
       "ai_maturity": "GA (Duo); not security-requirements AI",
@@ -762,9 +796,15 @@
       "indicative_cost_usd": "GitLab Ultimate list ~$99/user/month (unverified this session); Snyk Learn $0",
       "pricing_confidence": "Low",
       "best_fit_for": "Enforcing verification of requirements in CI and training developers",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-11-30",
       "sources": "https://docs.gitlab.com/user/application_security/|https://learn.snyk.io/",
       "recent_updates": [
+        {
+          "date": "2026-11-19",
+          "type": "Release",
+          "summary": "GitLab 19.6 (released 19 Nov 2026) adds a malware rule to merge request approval policies so any dependency listed in GitLab's malware advisories forces approval regardless of severity (npm, PyPI, Maven, Go, NuGet, Cargo, RubyGems; needs dependency scanning with SBOM), and beta tool governance for AI agents letting top-level group owners set each GitLab MCP server tool to always deny, always ask or always allow, with MCP actions logged as audit events. Vulnerability management gains a mean time to resolve chart, security attribute filters on group reports, due dates with overdue labels, automatic SAST false positive detection on new Critical and High findings, and a beta rotate-leaked-token flow on GitLab.com. Duo Agent Platform adds GA workspace subagents, beta scheduled automations and beta code review approvals; the Business Logic Security Analyzer reaches Self-Managed and Dedicated. No security-requirements or compliance-framework feature is included.",
+          "source": "https://docs.gitlab.com/ja-jp/releases/19/gitlab-19-6-released/"
+        },
         {
           "date": "2026-10-29",
           "type": "Feature GA",
@@ -872,7 +912,7 @@
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "Low",
       "best_fit_for": "Watchlist; evaluate alongside Seezo",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-11-30",
       "sources": "https://www.primesecurity.ai/|https://news.crunchbase.com/cybersecurity/solid-startup-venture-funding-growth-h1-2026/|https://www.upstartsmedia.com/p/rising-in-cyber-2026-breakdown",
       "recent_updates": [
         {

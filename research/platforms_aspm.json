@@ -23,7 +23,7 @@
       "indicative_cost_usd": "Not publicly disclosed; market anecdotes put full-platform enterprise deals in the low-to-mid six figures per year for 500+ developers (unverified)",
       "pricing_confidence": "Low",
       "best_fit_for": "Enterprises wanting one vendor for native scanners plus governance, with strong SAST accuracy requirements and public-sector/FedRAMP needs",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://checkmarx.com/product/checkmarx-one/ | https://checkmarx.com/product/developer-assist/ | https://checkmarx.com/press-releases/ | https://checkmarx.com/press-releases/checkmarx-joins-the-claude-marketplace/ | https://checkmarx.com/blog/checkmarx-named-a-leader-for-the-7th-time-in-the-2025-gartner-magic-quadrant-for-application-security-testing/ | https://checkmarx.com/checkmarx-named-a-leader-in-the-2026-gartner-magic-quadrant-for-software-supply-chain-security/",
       "recent_updates": [
         {
@@ -145,7 +145,7 @@
       "indicative_cost_usd": "Not publicly disclosed; market anecdotes: mid-to-high five figures per year for mid-size estates, six figures for large programmes (unverified)",
       "pricing_confidence": "Low",
       "best_fit_for": "Compliance-driven enterprises and regulated industries that value policy governance and audit-grade reporting over bleeding-edge agentic features",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://www.veracode.com/products/ | https://www.veracode.com/products/risk-manager/ | https://www.veracode.com/blog/leader-in-sast-forrester-wave-2025/ | https://www.veracode.com/resources/analyst-reports/magic-quadrant-leader-application-security-testing/",
       "recent_updates": [
         {
@@ -212,7 +212,7 @@
       "indicative_cost_usd": "Not publicly disclosed; historically six figures for enterprise Coverity + Black Duck SCA (unverified)",
       "pricing_confidence": "Low",
       "best_fit_for": "Regulated, air-gapped or SBOM-mandated organisations (embedded, medical, defence) needing on-prem ASPM plus best-in-class binary SCA",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://www.blackduck.com/ | https://www.blackduck.com/software-risk-manager.html | https://www.prnewswire.com/news-releases/black-duck-named-a-leader-in-the-inaugural-2026-gartner-magic-quadrant-for-software-supply-chain-security-302806514.html | https://www.blackduck.com/resources/analyst-reports/gartner-magic-quadrant-appsec.html",
       "recent_updates": [
         {
@@ -286,9 +286,9 @@
       "type": "Commercial",
       "deployment": "Hybrid: AppScan 360 (cloud-native, self-managed on Kubernetes, on-prem and air-gap supported), AppScan on Cloud (SaaS), AppScan Enterprise/Source/Standard (classic on-prem)",
       "languages_coverage": "Modules: SAST (30+ languages), DAST (incremental scanning, test optimisation), IAST (auto-issue correlation, API discovery), SCA (open source, containers, supply chain), API security (discovery, testing, posture), SBOM, ASPM-lite (unified dashboards, correlation across own engines), autofix (AppScan RapidFix). Language breadth: 30+ languages SAST",
-      "key_features": "One of few vendors with SAST+DAST+IAST+SCA+API natively and deployable air-gapped on Kubernetes | Intelligent Finding Analytics (ML triage, mature) | AppScan RapidFix agentic triage and fix recommendations, with org and asset-group admin controls (Sept 2026) | AI SAST business-logic flaw detection (ASoC, Sept 2026) | AppScan MCP server for natural-language access to findings | Auto-correlation of SAST/DAST/IAST findings | Multi-application consolidated reporting and DAST issue retest (Sept 2026) | Marketplace subscription model with published promotions | IAST Python agent adds FastAPI support and generative AI monitoring for OpenAI Python library usage (ASoC, Sept 2026) | Oct 25, 2026 ASoC update: unified repository configuration runs SAST and SCA from one setup, interactive SCA dependency graph, RapidFix results view with autofix and triage recommendations filterable by type, new compliance reports and policies (OWASP ASVS 5.0, CWE SANS 2025, DISA STIG V6R4, OWASP MCP Top 10 2025) | AI SAST can be enabled from the CLI via '-aisast' on 'appscan queue_analysis' (Oct 29, 2026) | SCA metadata scanner for Java archives and C#/C++ binaries (Nov 3, 2026) | IAST generative AI monitoring now covers the OpenAI and Ollama Python libraries (Nov 2026)",
+      "key_features": "One of few vendors with SAST+DAST+IAST+SCA+API natively and deployable air-gapped on Kubernetes | Intelligent Finding Analytics (ML triage, mature) | AppScan RapidFix agentic triage and fix recommendations, with org and asset-group admin controls (Sept 2026) | AI SAST business-logic flaw detection (ASoC, Sept 2026) | AppScan MCP server for natural-language access to findings | Auto-correlation of SAST/DAST/IAST findings | Multi-application consolidated reporting and DAST issue retest (Sept 2026) | Marketplace subscription model with published promotions | IAST Python agent adds FastAPI support and generative AI monitoring for OpenAI Python library usage (ASoC, Sept 2026) | Oct 25, 2026 ASoC update: unified repository configuration runs SAST and SCA from one setup, interactive SCA dependency graph, RapidFix results view with autofix and triage recommendations filterable by type, new compliance reports and policies (OWASP ASVS 5.0, CWE SANS 2025, DISA STIG V6R4, OWASP MCP Top 10 2025) | AI SAST can be enabled from the CLI via '-aisast' on 'appscan queue_analysis' (Oct 29, 2026) | SCA metadata scanner for Java archives and C#/C++ binaries (Nov 3, 2026) | IAST generative AI monitoring now covers the OpenAI and Ollama Python libraries (Nov 2026) | AI DAST without a customer-supplied AI provider, RapidFix for DAST with source ZIP matching and RapidFix on all issues at rescan (ASoC, Nov 29, 2026) | DAST engine 10.13.0: automatic MCP server scanning, AI-driven automatic login, TLS 1.3 post-quantum readiness checks (Nov 24, 2026) | SBOM scanning accepts SPDX 2.3 files (Nov 29, 2026)",
       "ai_capabilities": "AI triage: Intelligent Finding Analytics (ML noise reduction, long-standing; DAST IFA) plus RapidFix agentic triage. AI autofix: RapidFix 'trusted fix recommendations' (suggested; auto-PR not verified). AI SAST: LLM-assisted detection of business-logic flaws configurable per scan (ASoC Sept 2026). AI agents: RapidFix described as agentic-AI driven; AI Assistant; no broader named agent family. MCP / IDE-agent: AppScan MCP server (GA per vendor page) enabling AI assistants to query findings; specific IDE-agent list not verified. AI governance: admins can enable/disable AI Assistant, RapidFix, AI SAST and DAST IFA individually with asset-group restrictions (Sept 2026). AI code governance: not verified. AI-SPM: none. NL query: yes via MCP server. Model: vendor-hosted; on-prem AI option not documented. Update Oct to Nov 2026: AI SAST testing can be switched on per scan from the CLI ('-aisast' flag, SAST client 8.0.1757, Oct 29, 2026); RapidFix autofix and triage recommendations are surfaced in an updated results view with filters and suggested severity/status changes (Oct 25, 2026); IAST Python agent 1.0.5 adds generative AI monitoring for the Ollama Python library alongside the existing OpenAI library coverage (Nov 4, 2026). No new MCP server entries in this period; the OWASP MCP Top 10 2025 item is a compliance report, not an MCP feature.",
-      "ai_maturity": "GA (IFA, RapidFix, MCP server, AI SAST business-logic detection on ASoC per Sept 2026 what's-new)",
+      "ai_maturity": "GA (IFA, RapidFix, MCP server, AI SAST business-logic detection on ASoC per Sept 2026 what's-new); AI DAST on ASoC usable without a customer AI provider endpoint and RapidFix for DAST with source matching (Nov 29, 2026 what's-new, no GA label); DAST engine 10.13.0 AI-driven automatic login and automatic MCP server scanning (Nov 24, 2026, no label)",
       "ai_verified_source": "https://help.hcl-software.com/appscan/ASoC/appseccloud_whats_new_cm.html",
       "integrations": "GitHub, GitLab, Azure DevOps, Jenkins, Bamboo, Jira, ServiceNow, IDEs (VS Code, IntelliJ, Eclipse, Visual Studio), API gateways, CI/CD plugins, Azure DevOps repositories via AppScan Presence (Oct 2026)",
       "sectors_reference_customers": "Banking, insurance, public sector, APAC/EMEA enterprises with on-prem mandates; logos not verified",
@@ -298,9 +298,27 @@
       "indicative_cost_usd": "Marketplace pricing published per plan; promotions advertised; enterprise custom (exact figures not captured)",
       "pricing_confidence": "Medium",
       "best_fit_for": "Regulated enterprises needing air-gapped SAST/DAST/IAST/SCA in one self-managed stack at a lower price point than Fortify/Black Duck",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://www.hcl-software.com/appscan | https://www.forrester.com/blogs/announcing-the-forrester-wave-static-application-security-testing-solutions-and-buyers-guide-ai-brings-opportunity-to-sast-solutions/",
       "recent_updates": [
+        {
+          "date": "2026-11-29",
+          "type": "Feature launch",
+          "summary": "AppScan on Cloud Nov 29 update: AI DAST no longer requires the customer's own AI provider endpoint or credentials, RapidFix for DAST can match findings to source code uploaded as a ZIP, RapidFix for SAST can analyze all issues on a rescan rather than only new ones, and AI SAST is selected by default in the UI where enabled. SBOM scanning accepts SPDX 2.3 (JSON or tag-value), lists can be sorted by custom text or date fields, scans take execution comments and scan-failure notifications show on any page. CWE Top 25 2021 and 2023 reports and policies are retired and affected applications move to the 2025 policy. No GA or beta labels are used.",
+          "source": "https://help.hcl-software.com/appscan/ASoC/appseccloud_whats_new_cm.html"
+        },
+        {
+          "date": "2026-11-24",
+          "type": "Release",
+          "summary": "DAST engine 10.13.0 on AppScan on Cloud adds automatic MCP server scanning with an informational issue when an MCP server is found, AI-driven automatic login, expanded post-quantum readiness checks for TLS 1.3, and a separate invasive PHP2Shell test. Availability labels are not stated on the what's-new page.",
+          "source": "https://help.hcl-software.com/appscan/ASoC/appseccloud_whats_new_cm.html"
+        },
+        {
+          "date": "2026-11-23",
+          "type": "Release",
+          "summary": "AppScan on Cloud IAST Java agent 1.23.5 adds detection of Java4Shell (CVE-2026-114938), per the ASoC what's-new page.",
+          "source": "https://help.hcl-software.com/appscan/ASoC/appseccloud_whats_new_cm.html"
+        },
         {
           "date": "2026-11-19",
           "type": "Release",
@@ -347,11 +365,11 @@
       "type": "Commercial (CodeQL free for public repos)",
       "deployment": "SaaS (GitHub.com, Enterprise Cloud incl. data residency) / On-prem via GitHub Enterprise Server (Copilot Autofix and some AI features limited or unavailable on GHES; GHES 3.23 release candidate of Nov 20, 2026 adds CPU-only AI-based secret detection with no outbound connection, GA date not stated)",
       "languages_coverage": "Modules: SAST (CodeQL), SCA (Dependabot, dependency review), secrets (push protection, AI-detected generic secrets), SBOM (dependency graph export), IaC/container (via third-party actions and SARIF upload only), DAST (none native), API (none), ASPM (security overview dashboards, campaigns; org-level only), autofix (Copilot Autofix). Language breadth: CodeQL supports ~12 core languages (C/C++, C#, Go, Java/Kotlin, JS/TS, Python, Ruby, Swift, Rust, GitHub Actions)",
-      "key_features": "Split into two standalone products (April 2025): Secret Protection $19 and Code Security $30 per active committer per month | Copilot Autofix for CodeQL and third-party SARIF alerts | Agentic autofix GA on Enterprise Cloud (Oct 15, 2026): codebase-wide fix, CodeQL re-validation, draft PR, batch assignment, billed in AI Credits | AI Scan for pull requests GA (Oct 15, 2026) with enablement status and metrics in security overview | Security campaigns for backlog burn-down | Push protection with bypass workflow; Anthropic keys blocked by default (Oct 2026) | SARIF ingestion lets any scanner surface alerts in PRs | Open source license compliance GA (Oct 16, 2026) | Security overview and enterprise-level risk/coverage dashboards | GitHub package firewall (public preview, Oct 20, 2026): install-time gate for npm packages on Enterprise Cloud with cooldown, advisory and attestation-downgrade checks, metered billing at GA | Secret scanning public monitoring with triage, validity checks, API and webhooks (Oct 23, 2026) and data-residency support (public preview, Oct 22, 2026)",
+      "key_features": "Split into two standalone products (April 2025): Secret Protection $19 and Code Security $30 per active committer per month | Copilot Autofix for CodeQL and third-party SARIF alerts | Agentic autofix GA on Enterprise Cloud (Oct 15, 2026): codebase-wide fix, CodeQL re-validation, draft PR, batch assignment, billed in AI Credits | AI Scan for pull requests GA (Oct 15, 2026) with enablement status and metrics in security overview | Security campaigns for backlog burn-down | Push protection with bypass workflow; Anthropic keys blocked by default (Oct 2026) | SARIF ingestion lets any scanner surface alerts in PRs | Open source license compliance GA (Oct 16, 2026) | Security overview and enterprise-level risk/coverage dashboards | GitHub package firewall (public preview, Oct 20, 2026): install-time gate for npm packages on Enterprise Cloud with cooldown, advisory and attestation-downgrade checks, metered billing at GA | Secret scanning public monitoring with triage, validity checks, API and webhooks (Oct 23, 2026) and data-residency support (public preview, Oct 22, 2026) | Secret scanning on demand for developers and agents via the Copilot security-review specialist (public preview, Nov 17, 2026) | Bulk start of AI Scan for up to 20 repositories at once (public preview, Nov 16, 2026)",
       "ai_capabilities": "AI triage: Copilot-based alert explanations; AI-powered generic secret detection, now with a purpose-built model for leaked secret detection (Oct 7, 2026); AI Scan for pull requests GA (Oct 15, 2026) with enablement status and metrics in security overview. AI autofix: Copilot Autofix generates fixes for CodeQL alerts and third-party SARIF alerts (suggested in PR); agentic autofix GA on GitHub Enterprise Cloud (Oct 15, 2026): explores the codebase, proposes a fix, reruns CodeQL to validate and opens a draft PR, assignable per alert, in batches of up to 25 or via REST API, default-branch alerts only, opt-in via enterprise policy plus org/repo setting, billed in AI Credits from the Code Security budget plus Actions minutes; it also remediates Code Quality findings (Sept 2026) and, when Copilot Memory is enabled, reuses and stores repository-specific fix patterns (Sept 25, 2026). AI agents: Copilot coding agent can be assigned security issues; 'Assign to Copilot' replaces the free 'Generate Fix' button when agentic autofix is enabled; no dedicated 'security agent' name verified. MCP / IDE-agent: GitHub MCP server exposes code scanning, secret scanning and Dependabot alerts to Copilot, Claude Code, Cursor and other MCP clients. AI code governance: Copilot usage metrics; AI-generated code labelling not verified; Copilot agent activity can be streamed into Microsoft Agent 365 (Nov 17, 2026). AI-SPM: none. NL query: via Copilot Chat. Model: OpenAI/Anthropic models via Copilot; BYO-LLM none. On-prem AI: GHES 3.23 release candidate (Nov 20, 2026) adds CPU-only AI-based secret detection that needs no GPU or outbound connection; Autofix parity on GHES still lacking and agentic autofix GA is Enterprise Cloud only. Update Nov 2026: Copilot code review flags exposed secrets before merge (public preview, Nov 17, 2026) using regex for 500+ formats plus LLMs and the purpose-built secret model; free security risk assessments run automatically for GitHub Team organizations (Nov 18, 2026).",
-      "ai_maturity": "GA (Copilot Autofix, agentic autofix for code scanning alerts on Enterprise Cloud from Oct 15, 2026, AI Scan for pull requests, AI-detected secrets, GitHub MCP server, open source license compliance); Beta or Preview (AI Scan for repositories, code scanning for AI applications, AI classifier in push protection, github-security plugin for the Copilot app, package firewall, all public preview Oct 2026; Copilot Memory integration for autofix, public preview; secret detection in Copilot code review, public preview Nov 17, 2026; AI-based secret detection on GHES 3.23, release candidate Nov 20, 2026)",
+      "ai_maturity": "GA (Copilot Autofix, agentic autofix for code scanning alerts on Enterprise Cloud from Oct 15, 2026, AI Scan for pull requests, AI-detected secrets, GitHub MCP server, open source license compliance); Beta or Preview (AI Scan for repositories, code scanning for AI applications, AI classifier in push protection, github-security plugin for the Copilot app, package firewall, all public preview Oct 2026; Copilot Memory integration for autofix, public preview; secret detection in Copilot code review, public preview Nov 17, 2026; AI-based secret detection on GHES 3.23, release candidate Nov 20, 2026; secret scanning on demand inside Copilot security review for CLI, app, SDK agents and code review, public preview Nov 17, 2026, metered in AI credits; bulk start of AI Scan for repositories, public preview Nov 16, 2026)",
       "ai_verified_source": "https://github.blog/changelog/2026-11-17-copilot-code-review-adaptive-effort-secret-detection-and-more",
-      "integrations": "Native to GitHub; SARIF upload from any scanner; Jira/Azure Boards via apps; Microsoft Defender for Cloud (code-to-cloud), Copilot, third-party ASPM tools ingest GHAS alerts",
+      "integrations": "Native to GitHub; SARIF upload from any scanner; Jira/Azure Boards via apps; Microsoft Defender for Cloud (code-to-cloud), Copilot, third-party ASPM tools ingest GHAS alerts, Copilot CLI, Copilot app and Copilot SDK agents (secret scanning on demand, public preview Nov 2026)",
       "sectors_reference_customers": "Ubiquitous across sectors for GitHub-hosted code; logos not verified",
       "analyst_position": "Gartner MQ AST Oct 2025: evaluated (placement not verified; historically Visionary) | Forrester Wave SAST Q3 2025: evaluated (placement not verified) | Gartner MQ SSCS June 2026: not verified | ASPM radars: generally not rated as ASPM",
       "cons_known_gaps": "Only useful for code hosted on GitHub; multi-SCM clients need another layer | No native DAST, IaC, or container scanning; relies on SARIF from other tools | Package firewall is npm-only, Enterprise Cloud-only and in public preview with metered pricing still undefined (Oct 2026) | ASPM correlation is shallow (no cross-tool dedup, weak business context) | GHES feature lag for AI capabilities; agentic autofix GA is Enterprise Cloud only (GHES 3.23 RC of Nov 2026 starts closing the gap with on-box AI secret detection) | Agentic autofix is metered in AI Credits plus Actions minutes on top of the per-committer fee, so remediation cost is variable | Per-active-committer pricing is predictable but adds up fast on large monorepos",
@@ -359,9 +377,15 @@
       "indicative_cost_usd": "$228 to $588 per active committer per year; e.g., 1,000 committers on both products approx $588k/yr list",
       "pricing_confidence": "High",
       "best_fit_for": "GitHub-standardised organisations wanting frictionless CodeQL/secrets/Dependabot coverage inside the PR, typically paired with a separate ASPM",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://github.com/security/advanced-security | https://www.forrester.com/blogs/announcing-the-forrester-wave-static-application-security-testing-solutions-and-buyers-guide-ai-brings-opportunity-to-sast-solutions/",
       "recent_updates": [
+        {
+          "date": "2026-11-23",
+          "type": "Release",
+          "summary": "Secret scanning reduces false positives for Slack credentials (improvement entry on the GitHub changelog; no GA or preview label). A same-day entry tagged application security flags invalid code coverage report formats on upload.",
+          "source": "https://github.blog/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack"
+        },
         {
           "date": "2026-11-20",
           "type": "Release",
@@ -387,6 +411,18 @@
           "source": "https://github.blog/changelog/2026-11-17-copilot-code-review-adaptive-effort-secret-detection-and-more"
         },
         {
+          "date": "2026-11-17",
+          "type": "Feature launch",
+          "summary": "Secret scanning on demand for developers and agents (public preview): Copilot's security-review specialist now also runs GitHub's secret detectors so secrets in code changes are caught before merge. It works in Copilot CLI and the Copilot app through the security-review specialist, in Copilot SDK integrations that let agents request a review, and in Copilot code review on pull requests. Scans consume AI credits under the Secret Protection AI Credit SKU; no extra plan is required for the listed Copilot experiences.",
+          "source": "https://github.blog/changelog/2026-11-17-secret-scanning-on-demand-for-developers-and-agents/"
+        },
+        {
+          "date": "2026-11-16",
+          "type": "Feature launch",
+          "summary": "Bulk start of AI Scan for repositories (public preview): users can start AI Scans for up to 20 repositories at once from the organization-level setting or the code scanning organization alerts page. AI Scan finds vulnerabilities on default branches, including in languages CodeQL does not support. No Copilot licence is required; available on github.com and GitHub Enterprise Cloud with data residency.",
+          "source": "https://github.blog/changelog/2026-11-16-bulk-start-ai-scan-for-repositories/"
+        },
+        {
           "date": "2026-10-28",
           "type": "Feature launch",
           "summary": "GitHub Universe changelog: AI Scan for repositories entered public preview, an agentic whole-repository AI scan (separate from AI Scan for pull requests) that covers languages CodeQL does not support and skips issues CodeQL already reports; findings land in the code scanning alert list. Available on github.com and GHEC with data residency for public repos and, with Code Security or GHAS, private/internal org repos; no Copilot licence needed; scans consume Code Security AI credits with SKU-level budgets, each scan analysing only the latest default-branch commit within a fixed time budget. The same day GitHub put code scanning for AI applications into public preview (detection of vulnerabilities in LLM/agent-based apps).",
@@ -403,24 +439,6 @@
           "type": "Feature launch",
           "summary": "Push protection beyond predefined secret patterns (public preview): a classifier developed with Microsoft Applied Sciences examines how a candidate secret is used in surrounding code and blocks pushes, UI commits and file uploads containing generic secrets. Off by default; requires AI-detected secrets scanning and push protection enabled; available to GHSP and GHAS orgs on github.com. AI detection in push protection consumes AI credits once enabled, while post-push AI-detected secret alerts stay included at no extra charge. GitHub reports the classifier more than doubled pushes where a secret was caught (vendor claim).",
           "source": "https://github.blog/changelog/2026-10-28-push-protection-beyond-predefined-secret-patterns/"
-        },
-        {
-          "date": "2026-10-23",
-          "type": "Feature launch",
-          "summary": "Secret scanning public monitoring gained triage, automatic validity checks, a REST API and webhooks for managing alerts on leaked secrets found outside the organisation's repositories; a companion entry on Oct 22 made public monitoring available in public preview for GitHub Enterprise Cloud with data residency, and an Oct 20 'Updates to GitHub secret scanning' entry bundled fixes and announced an audit-log field change for Nov 12, 2026 (titles and previews read from the October 2026 changelog listing).",
-          "source": "https://github.blog/changelog/month/10-2026/"
-        },
-        {
-          "date": "2026-10-20",
-          "type": "Feature launch",
-          "summary": "GitHub package firewall entered public preview for GitHub Enterprise Cloud (including data residency): an install-time policy gate between developers, CI runners or coding agents and upstream registries that enforces a configurable cooldown period, checks the GitHub Advisory Database for malware and vulnerability advisories, runs supply-chain checks such as attestation downgrades, and offers a GHAS-style exception workflow. npm only for now; free during the preview and to be billed on metered usage (like Actions) at GA.",
-          "source": "https://github.blog/changelog/2026-10-20-github-package-firewall-in-public-preview/"
-        },
-        {
-          "date": "2026-10-16",
-          "type": "Feature GA",
-          "summary": "Open source license compliance (supply chain security) is generally available; Dependabot also gained anonymous organization-level registries (Oct 12) and improved detection of withdrawn alerts (Oct 13).",
-          "source": "https://github.blog/changelog/2026-10-16-open-source-license-compliance-generally-available"
         }
       ]
     },
@@ -609,7 +627,7 @@
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "Large enterprises wanting deep code-to-runtime risk context, design-time threat modelling and governance over AI coding agents",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://apiiro.com/ | https://guptadeepak.com/tools/top-5-aspm-platforms-2026/ | https://appsecsanta.com/aspm-tools",
       "recent_updates": [
         {
@@ -634,7 +652,7 @@
       "type": "Commercial",
       "deployment": "SaaS; broker/connector for on-prem SCM; on-prem platform not documented",
       "languages_coverage": "Modules: SAST (native, enterprise-grade per vendor), SCA (native), secrets (detection and prevention incl. IDE), IaC, SBOM, CI/CD and SDLC posture (pipelines, build systems), ASPM correlation (120+ integrations), autofix (agentic remediation), AI code discovery. DAST/container: via ingestion. Language breadth: native SAST mainstream languages (list not verified)",
-      "key_features": "Maps entire SDLC (repos, pipelines, build servers, artifacts) for supply chain posture | Agentic AppSec: autonomous prioritisation and remediation, extended to dependency (SCA) fixes with verified PRs (Sept 2026, per vendor) | VibeGuard: blocks vulnerabilities in IDE at the moment AI code is generated (Cursor, Copilot) | Legit MCP server for AI-native security intelligence | Native SAST/SCA/secrets alongside third-party ingestion | 120+ integrations, Fortune 500 pipeline scale",
+      "key_features": "Maps entire SDLC (repos, pipelines, build servers, artifacts) for supply chain posture | Agentic AppSec: autonomous prioritisation and remediation, extended to dependency (SCA) fixes with verified PRs (Sept 2026, per vendor) | VibeGuard: blocks vulnerabilities in IDE at the moment AI code is generated (Cursor, Copilot) | Legit MCP server for AI-native security intelligence | Native SAST/SCA/secrets alongside third-party ingestion | 120+ integrations, Fortune 500 pipeline scale | VibeGuard 2.0 (Aug 2026): endpoint-based discovery of coding agents, real-time guardrails (skill discovery and protection, dangerous operation blocking, granular MCP security), command monitoring and enforcement, anti-tampering; covers Claude Code, Cursor and GitHub Copilot",
       "ai_capabilities": "AI triage: autonomous prioritisation. AI autofix: agentic remediation (suggested and PR-based; scope across third-party scanners unverified); since Sept 2026 also dependency vulnerabilities: minimal safe version bump, lockfile regeneration, before and after rescan, PR opened only when verified (per vendor; ecosystems and GA status not stated). AI agents: 'Agentic AppSec' (no individually named agents verified). MCP / IDE-agent: Legit MCP server; VibeGuard integrates with Cursor, GitHub Copilot and other assistants. AI code governance: AI code discovery and governance (detects AI-generated code and AI usage in SDLC). AI-SPM: partial. NL query: via MCP. Model: vendor-hosted; BYO not documented. On-prem AI: none.",
       "ai_maturity": "GA (VibeGuard, MCP server, agentic remediation marketed GA)",
       "ai_verified_source": "https://www.legitsecurity.com/",
@@ -646,7 +664,7 @@
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "Enterprises focused on SDLC/supply chain posture and governance of AI-assisted development across many pipelines",
-      "last_verified": "2026-11-02",
+      "last_verified": "2026-11-30",
       "sources": "https://www.legitsecurity.com/ | https://appsecsanta.com/aspm-tools",
       "recent_updates": [
         {
@@ -660,6 +678,12 @@
           "type": "Feature launch",
           "summary": "Legit extended Agentic Remediation from first-party code findings to open-source dependencies: the agent locates the vulnerable package in the dependency tree, picks the minimal safe version bump, updates manifests and lockfiles, rescans before and after, and opens a pull request only when the vulnerability is resolved and no new issue is introduced. Major-version upgrades get AI-assisted code adaptation proposals marked separately from verified fixes. Vendor claim; supported ecosystems and GA or beta status not stated.",
           "source": "https://www.legitsecurity.com/blog/agentic-remediation-just-got-bigger-now-fixing-vulnerabilities-in-your-dependencies-not-just-your-code"
+        },
+        {
+          "date": "2026-08-03",
+          "type": "Feature launch",
+          "summary": "Legit Security launched VibeGuard 2.0 (press release dated Aug 3, 2026; page publish date Jul 30, 2026): endpoint-based security that discovers and integrates with coding agents, real-time guardrails including skill discovery and protection, dangerous operation blocking and granular MCP security, command monitoring and enforcement under custom or built-in policies, and anti-tampering so agents or users cannot disable protections. Named agents are Claude Code, Cursor and GitHub Copilot. No GA or preview label and no pricing stated (vendor claims). Pre-window item recorded because it was missing.",
+          "source": "https://www.legitsecurity.com/press-releases/legit-security-launches-vibeguard-2.0"
         }
       ]
     },
@@ -671,9 +695,9 @@
       "type": "Commercial",
       "deployment": "SaaS; on-prem not documented",
       "languages_coverage": "Modules: SAST, SCA, DAST, container, secrets/PII, IaC, SBOM and PBOM (Pipeline Bill of Materials), API exposure, ASPM correlation, autofix, agentic pentesting, OX Cloud runtime for AI agents. Language breadth: mainstream languages (list not verified)",
-      "key_features": "Evidence-based prioritisation: aggregation plus business context reduces alerts to ~3% requiring action (vendor example) | PBOM for pipeline supply chain | OX VibeSec: governance for AI-generated code inside AI editors/IDEs, incl. vetting of dependencies installed by agents | OX Agentic Pentester | OX Cloud (GA Sept 2026): CSPM, KSPM, DSPM, attack-path mapping, runtime vulnerabilities, AI Detection and Response (AIDR) and Agentic Attack Surface Management for AI agents, models and MCP servers | Third-party ingestion from SCM, CI/CD, cloud and ticketing",
+      "key_features": "Evidence-based prioritisation: aggregation plus business context reduces alerts to ~3% requiring action (vendor example) | PBOM for pipeline supply chain | OX VibeSec: governance for AI-generated code inside AI editors/IDEs, incl. vetting of dependencies installed by agents | OX Agentic Pentester | OX Cloud (GA Sept 2026): CSPM, KSPM, DSPM, attack-path mapping, runtime vulnerabilities, AI Detection and Response (AIDR) and Agentic Attack Surface Management for AI agents, models and MCP servers | Third-party ingestion from SCM, CI/CD, cloud and ticketing | OX Radar threat feed and Response Center: environment-specific exposure checks for new vulnerabilities, tainted dependencies and exploited threats, with AI-generated exploit checks plus KEV, EPSS and VEX data, ticket or fix-PR creation and response records; public Radar feed covers npm, PyPI, AI skills and MCP servers (Nov 18, 2026)",
       "ai_capabilities": "AI triage: contextual, evidence-based prioritisation with reachability across code and cloud. AI autofix: PR-based fixes (scope unverified). AI agents: OX Agentic Pentester; OX Cloud AIDR runtime detection and response for AI agents. MCP / IDE-agent: VibeSec embeds into AI editors; OX Cloud discovers and maps MCP servers; OX published research on 15,400+ MCP servers; own MCP server not verified. AI code governance: yes (VibeSec 'vibe coding governance', agent dependency vetting). AI-SPM: yes, OX Cloud Agentic Attack Surface Management inventories AI agents, models and MCP servers with runtime monitoring (GA Sept 2026). NL query: not verified. Model: vendor-hosted; BYO not documented. On-prem AI: none.",
-      "ai_maturity": "GA (VibeSec, Agentic Pentester, OX Cloud AIDR/AASM GA Sept 2026)",
+      "ai_maturity": "GA (VibeSec, Agentic Pentester, OX Cloud AIDR/AASM GA Sept 2026); OX Radar and Response Center with AI-generated exploit checks: offered to customers, no GA or preview label (Nov 18, 2026)",
       "ai_verified_source": "https://www.ox.security/blog/ox-security-launches-ox-cloud-ai-agent-security/",
       "integrations": "GitHub, GitLab, Bitbucket, Azure DevOps, Jenkins, Jira, Slack, AWS/Azure/GCP, container registries, Kubernetes",
       "sectors_reference_customers": "eToro, SoFi, IBM, Microsoft, Intel, Swisscom (vendor site); fintech, technology, telco",
@@ -683,9 +707,15 @@
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "Teams drowning in scanner noise that want exploitability-first prioritisation plus supply chain/pipeline visibility in one SaaS",
-      "last_verified": "2026-11-02",
+      "last_verified": "2026-11-30",
       "sources": "https://www.ox.security/ | https://guptadeepak.com/tools/top-5-aspm-platforms-2026/ | https://appsecsanta.com/aspm-tools",
       "recent_updates": [
+        {
+          "date": "2026-11-18",
+          "type": "Feature launch",
+          "summary": "OX Security launched OX Radar and Response Center. OX Radar watches for new vulnerabilities, tainted dependencies and actively exploited threats, and the Response Center checks them against the customer's environment to find affected assets, rank by severity and reachability, open tickets or fix pull requests and keep response records. OX's AI-generated exploit checks work alongside CISA and ENISA KEV data, EPSS, VEX status and runtime visibility; both are offered to customers as part of the AINAPP platform, with a separate public OX Radar feed covering npm and PyPI packages, AI skills and MCP servers. No GA or preview label and no pricing stated (vendor press release via CyberNewswire).",
+          "source": "https://devops.com/ox-security-launches-ox-radar-and-response-center-to-show-companies-which-cyber-threats-actually-affect-them"
+        },
         {
           "date": "2026-09-16",
           "type": "Feature GA",
@@ -714,7 +744,7 @@
       "indicative_cost_usd": "Not publicly disclosed; typically six to seven figures per year for large cloud estates (unverified)",
       "pricing_confidence": "Low",
       "best_fit_for": "Cloud-native enterprises already on Wiz that want code findings correlated to live cloud exposure and auto-PR remediation",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://www.wiz.io/ | https://www.wiz.io/blog | https://appsecsanta.com/aspm-tools",
       "recent_updates": [
         {
@@ -829,7 +859,7 @@
       "indicative_cost_usd": "$3,600 to $7,200+ per year for teams of 10-50; Enterprise custom",
       "pricing_confidence": "High",
       "best_fit_for": "Mid-market and scale-up clients wanting broad coverage fast at predictable cost, or as a low-cost baseline for smaller client engagements",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://www.aikido.dev/pricing | https://appsecsanta.com/aspm-tools",
       "recent_updates": [
         {
@@ -1039,7 +1069,7 @@
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "Engineering-led organisations prioritising SCA accuracy, AI-generated code review and governance of coding agents",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://www.endorlabs.com/ | https://www.endorlabs.com/learn | https://www.endorlabs.com/learn/byok-for-endor-labs | https://www.reversinglabs.com/blog/5-takeaways-2026-gartner-magic-quadrant-sscs",
       "recent_updates": [
         {
@@ -1082,11 +1112,11 @@
       "type": "Open-core (Semgrep Community Edition LGPL; Pro engine and platform commercial)",
       "deployment": "SaaS; scans run in customer CI (code never leaves by default); self-hosted/on-prem scanning agents; full on-prem platform not standard",
       "languages_coverage": "Modules: SAST (Semgrep Code, 30+ languages, cross-file/cross-function in Pro), SCA (Supply Chain with reachability, malware blocking), secrets (semantic validation), IaC (via rules), SBOM (Supply Chain), ASPM-lite (findings management, policies; limited third-party ingestion), autofix (Assistant autofix suggestions and PRs). DAST/container: none native. Language breadth: 30+ languages",
-      "key_features": "Fast, rule-transparent SAST with custom rules as code | Semgrep Assistant: hybrid deterministic + LLM triage (3.5x more true positives than AI alone, vendor) | Semgrep Memories learns team triage decisions, now incl. SSRF-specific memories (Nov 2026) | Agentic Workflows to combine static analysis with AI at scale | Semgrep Guardian real-time security inside AI coding agents, with status reporting (Sept 2026) | Supply Chain malware detection and response automation GA (Sept 2026); malware firewall in private beta; 'Needs review' findings for unpinned Python dependencies (Nov 2026) | Hosted MCP server for Cursor, Replit and any MCP client, with tag filtering, project editing, Teams management and MCP audit logs (Nov 2026) | Project archiving (public beta, Nov 2026) | PR checks across GitHub, GitLab, Bitbucket, Azure",
+      "key_features": "Fast, rule-transparent SAST with custom rules as code | Semgrep Assistant: hybrid deterministic + LLM triage (3.5x more true positives than AI alone, vendor) | Semgrep Memories learns team triage decisions, now incl. SSRF-specific memories (Nov 2026) | Agentic Workflows to combine static analysis with AI at scale | Semgrep Guardian real-time security inside AI coding agents, with status reporting (Sept 2026) | Supply Chain malware detection and response automation GA (Sept 2026); malware firewall in private beta; 'Needs review' findings for unpinned Python dependencies (Nov 2026) | Hosted MCP server for Cursor, Replit and any MCP client, with tag filtering, project editing, Teams management and MCP audit logs (Nov 2026) | Project archiving (public beta, Nov 2026) | PR checks across GitHub, GitLab, Bitbucket, Azure | Guardian reporting page showing coding-agent adoption and findings found and fixed (public beta, Nov 2026) | Semgrep plugin for ChatGPT and Codex connecting to the hosted MCP server (Nov 2026) | Supply Chain advisories grouped by threat (Nov 2026)",
       "ai_capabilities": "AI triage: Semgrep Assistant (GA) with Memories. AI autofix: Assistant autofix (suggested fixes in PR comments; auto-PR optional); Autofix supports AWS Bedrock via Semgrep Multimodal settings. AI agents: Semgrep Agentic Workflows (security pipelines with AI; CSV export and run banners Sept 2026); Semgrep Guardian runs inside AI coding agents and now reports scan status there; Guardian added Codex support (week of Oct 5, 2026) with the same capabilities as Claude Code, using a Semgrep-hosted server, no CLI needed, fixed 'guardian-default' ruleset. Agentic Workflows runs can take up to five hours and schedules are admin-only via API (Oct 2026). MCP / IDE-agent: Semgrep hosted MCP server (Cursor, Replit verified; Claude Code/Copilot supported via MCP); week of Nov 9, 2026 adds tag filtering, project editing, Teams management, consolidated tools, semgrep_run_job for any MCP client and audit-log entries for MCP actions (tool name and client, arguments not recorded). AI code governance: rules for AI-generated code patterns; Guardian for AI-written code; no dedicated governance module. AI-SPM: none. Supply chain: AI-assisted, expert-verified malware rules with automated response (GA Sept 2026). NL query: Assistant. Model: OpenAI/Anthropic hosted via Semgrep; Semgrep Multimodal AI provider settings offer Automatic (default; Amazon Bedrock, Cloudflare Workers AI, OpenAI) and Manual modes; bring-your-own-key for xAI, OpenAI, Google Gemini or Azure OpenAI is limited to Semgrep Enterprise and existing users (Oct 2026). On-prem AI: none. Update Oct to Nov 2026: Guardian Policies and local developer rules are GA (up to 1,000 organisation rules and 50 local rules per scan), Guardian is self-serve with a 30-day trial, supports Codex and has a GitHub Copilot version in early access; Guardian also warns on the compromised Claude Code for VS Code extension 2.1.313; scheduled Agentic Workflows (daily/weekly/monthly, requires Unified Policies) are in public beta and a Detect-2Shell workflow ships; Agentic Workflows API now returns issueUrl per issue (vendor release notes and Nov 3, 2026 blog); Memories gain SSRF triage targeting on paid plans and trials (week of Nov 9, 2026).",
-      "ai_maturity": "GA (Assistant, Memories, MCP, Guardian Policies and local developer rules per week-of-Oct-26-2026 release notes); Agentic Workflows: scheduled workflows Beta or Preview (public beta, Nov 2026 vendor post), base Agentic Workflows availability label not stated; Guardian for GitHub Copilot: Beta or Preview (early access, Nov 2026)",
+      "ai_maturity": "GA (Assistant, Memories, MCP, Guardian Policies and local developer rules per week-of-Oct-26-2026 release notes); Agentic Workflows: scheduled workflows Beta or Preview (public beta, Nov 2026 vendor post), base Agentic Workflows availability label not stated; Guardian for GitHub Copilot: Beta or Preview (early access, Nov 2026); Guardian reporting: Beta or Preview (public beta, week of Nov 16, 2026); Semgrep plugin for ChatGPT and Codex: availability label not stated (Nov 2026)",
       "ai_verified_source": "https://semgrep.dev/",
-      "integrations": "GitHub, GitLab, Bitbucket, Azure DevOps, Jenkins, CircleCI, Jira, Slack, webhooks, VS Code, JetBrains, Cursor via MCP, Semgrep Guardian for Claude Code and Codex (Oct 2026), Cursor Origin repositories (read-only workflows), SCIM provisioning via Okta and Microsoft Entra ID (public beta, Sept 2026)",
+      "integrations": "GitHub, GitLab, Bitbucket, Azure DevOps, Jenkins, CircleCI, Jira, Slack, webhooks, VS Code, JetBrains, Cursor via MCP, Semgrep Guardian for Claude Code and Codex (Oct 2026), Cursor Origin repositories (read-only workflows), SCIM provisioning via Okta and Microsoft Entra ID (public beta, Sept 2026), Semgrep plugin for ChatGPT and Codex via the hosted MCP server (Nov 2026, not for single-tenant), npm private registries for Supply Chain Autofix (Nov 2026)",
       "sectors_reference_customers": "Technology, fintech, SaaS; widely used by security engineering teams; logos not verified",
       "analyst_position": "Forrester Wave SAST Q3 2025: not among the 10 evaluated | Gartner MQ AST Oct 2025: placement not verified (historically Niche/Visionary or not included) | Not rated as ASPM | Forrester Wave Agentic Development Security Tools Q4 2026 (Nov 2026): Strong Performer (per Semgrep blog post dated Nov 5, 2026; criteria scores and vendor count not stated on the page)",
       "cons_known_gaps": "Not an ASPM: minimal third-party ingestion, no DAST/container | Per-contributor pricing scales steeply for large orgs | Open-source engine limits (no cross-file) push clients to Pro | SaaS control plane required | Enterprise reporting/compliance features lighter than Checkmarx/Veracode",
@@ -1094,9 +1124,15 @@
       "indicative_cost_usd": "Team tier historically around $40 per contributor per month per product; Enterprise custom (verify current pricing page)",
       "pricing_confidence": "Medium",
       "best_fit_for": "Security engineering teams wanting customisable, fast SAST with strong AI triage, typically fed into a separate ASPM",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://semgrep.dev/",
       "recent_updates": [
+        {
+          "date": "2026-11-16",
+          "type": "Feature launch",
+          "summary": "Week of Nov 16, 2026 release notes: Semgrep Guardian reporting (public beta) shows Guardian adoption across the organization and the findings it found and fixed over time; a Semgrep plugin for ChatGPT and Codex connects those clients to the hosted MCP server for Semgrep AppSec Platform (not available for single-tenant deployments, no GA or beta label); the Advisories page can group Supply Chain advisories by threat and sort by date or finding count; every organization can add an npm private registry for Supply Chain Autofix and upgrade guidance. No pricing changes mentioned.",
+          "source": "https://docs.semgrep.dev/whats-new"
+        },
         {
           "date": "2026-11-09",
           "type": "Release",
@@ -1143,11 +1179,11 @@
       "type": "Commercial (Renovate open source)",
       "deployment": "SaaS; on-prem/self-hosted option for SCA and SAST agents historically available; hybrid",
       "languages_coverage": "Modules: SCA (with reachability, EPSS, CVSS 4.0), SAST (AI-assisted), container, DAST, API security, EOL package support, Renovate (automated dependency updates with Smart Merge Control), SBOM/AI-BOM, Mend AI (AI red teaming, prompt hardening, runtime guardrails, model discovery), ASPM-lite (own findings). Third-party ingestion: limited. Language breadth: SCA 200+ package managers; SAST mainstream languages",
-      "key_features": "Renovate automated remediation at scale | Reachability-based SCA prioritisation | Mend AI: AI-BOM, model discovery, red teaming, runtime guardrails for LLM apps; AI Inventory report now covers models, system prompts, agents, agent configurations, tools and MCP servers with organization-scope reporting (Nov 3, 2026) and AI scan history (Nov 15, 2026) | Native SCM integrations (GitHub, GitLab, Bitbucket, Azure) | EOL support patches | DAST/API added for broader coverage | Aggregated application and multi-project SBOM export (CycloneDX/SPDX) and GA Custom Roles (Platform 26.9.3, Oct 2026) | Mend Intelligent Agent in-platform AI assistant (open beta, Platform 26.10.1, Nov 2026) | Granular include/exclude of low-probability SAST scan categories in Scan Profiles (Nov 2026) | Mend MCP Server available as a Claude Connector with one-click install (Platform 26.10.2, Nov 15, 2026) | Guided SAST onboarding wizard (26.10.2)",
+      "key_features": "Renovate automated remediation at scale | Reachability-based SCA prioritisation | Mend AI: AI-BOM, model discovery, red teaming, runtime guardrails for LLM apps; AI Inventory report now covers models, system prompts, agents, agent configurations, tools and MCP servers with organization-scope reporting (Nov 3, 2026) and AI scan history (Nov 15, 2026) | Native SCM integrations (GitHub, GitLab, Bitbucket, Azure) | EOL support patches | DAST/API added for broader coverage | Aggregated application and multi-project SBOM export (CycloneDX/SPDX) and GA Custom Roles (Platform 26.9.3, Oct 2026) | Mend Intelligent Agent in-platform AI assistant (open beta, Platform 26.10.1, Nov 2026) | Granular include/exclude of low-probability SAST scan categories in Scan Profiles (Nov 2026) | Mend MCP Server available as a Claude Connector with one-click install (Platform 26.10.2, Nov 15, 2026) | Guided SAST onboarding wizard (26.10.2) | HeroDevs NES integration: fixes for CVEs with no upstream patch shown in Mend SCA and applied through Renovate pull requests for npm and Maven (Nov 17, 2026)",
       "ai_capabilities": "AI triage: AI-assisted SAST classification and reachability. AI autofix: Renovate auto-PRs for dependencies; SAST fix suggestions. AI agents: Mend Intelligent Agent (open beta, Nov 2026) is an in-platform assistant for natural-language questions, navigation and executive risk summaries across applications and projects, enabled by default only for organisations with signed AI consent; no autonomous remediation agent verified. MCP / IDE-agent: Mend MCP Server, available as a Claude Connector with one-click installation inside Claude (Platform 26.10.2, Nov 15, 2026; availability label not stated); other MCP clients and IDE-agent coverage not verified. AI code governance: partial (AI-BOM; AI Inventory report of models, system prompts, agents, agent configurations, tools and MCP servers, Nov 3, 2026). AI-SPM: yes (Mend AI: model discovery, red teaming, guardrails, Conversational System Prompts report, AI scan history Nov 15, 2026). NL query: yes via Mend Intelligent Agent (open beta, Nov 2026) and via MCP clients. Model: vendor-hosted; BYO none. On-prem AI: none documented.",
       "ai_maturity": "GA (Mend AI, Renovate); Mend MCP Server as Claude Connector: available (Platform 26.10.2, Nov 15, 2026; no GA or beta label stated); Mend Intelligent Agent: Beta or Preview (open beta, Platform 26.10.1, Nov 1, 2026, requires signed AI consent); agentic remediation: not verified",
       "ai_verified_source": "https://docs.mend.io/platform/latest/mend-platform-release-notes",
-      "integrations": "GitHub, GitLab, Bitbucket, Azure DevOps, Jenkins, Jira, ServiceNow, Artifactory, IDEs, Claude (Mend MCP Server as a Claude Connector, Nov 2026)",
+      "integrations": "GitHub, GitLab, Bitbucket, Azure DevOps, Jenkins, Jira, ServiceNow, Artifactory, IDEs, Claude (Mend MCP Server as a Claude Connector, Nov 2026), HeroDevs Never-Ending Support (NES fixes surfaced in Mend SCA and applied by Renovate PRs for npm and Maven, Nov 17, 2026)",
       "sectors_reference_customers": "Enterprise software, financial services; logos not verified",
       "analyst_position": "Forrester Wave SAST Q3 2025: evaluated (placement not verified) | Gartner MQ AST Oct 2025: placement not verified | Gartner MQ SSCS June 2026: placement not verified",
       "cons_known_gaps": "Not an aggregator ASPM | SAST accuracy trails leaders | Product breadth expansion (DAST, API, AI) is recent and uneven | Pricing not transparent | Mid-tier vendor with acquisition risk",
@@ -1155,7 +1191,7 @@
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "Organisations prioritising dependency hygiene automation (Renovate) and LLM application security alongside SCA",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://www.mend.io/ | https://www.mend.io/blog/ | https://www.forrester.com/blogs/announcing-the-forrester-wave-static-application-security-testing-solutions-and-buyers-guide-ai-brings-opportunity-to-sast-solutions/",
       "recent_updates": [
         {
@@ -1163,6 +1199,12 @@
           "type": "Release",
           "summary": "Mend Platform hotfix of Nov 19, 2026: security fix for CVE-2026-114938 (Java4Shell) in the platform. No feature changes.",
           "source": "https://docs.mend.io/platform/latest/mend-platform-release-notes"
+        },
+        {
+          "date": "2026-11-17",
+          "type": "Feature launch",
+          "summary": "Mend.io and HeroDevs integrated HeroDevs Never-Ending Support (NES) into Mend SCA and Mend Renovate to fix open source CVEs that have no upstream patch. Mend SCA shows the NES fix next to each finding and Renovate opens a pull request that swaps the vulnerable package for its NES equivalent, which then runs through normal CI and review. Available now to Mend AppSec Platform customers with npm and Maven applications; an NES subscription comes from HeroDevs and pricing is not stated (vendor press release).",
+          "source": "https://www.herodevs.com/press-releases/mend-io-and-herodevs-answer-the-ai-driven-cve-surge-with-fixes-for-cves-that-have-no-upstream-patch"
         },
         {
           "date": "2026-11-15",
@@ -1216,7 +1258,7 @@
       "indicative_cost_usd": "Published entry tiers start in low hundreds USD/month for SaaS; Enterprise+ with security add-ons custom (typically six figures)",
       "pricing_confidence": "Medium",
       "best_fit_for": "Enterprises standardised on Artifactory needing supply chain gating, SBOM/AI-BOM governance and air-gapped deployment",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://jfrog.com/platform/ | https://jfrog.com/gartner-magic-quadrant/",
       "recent_updates": [
         {
@@ -1259,7 +1301,7 @@
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "Organisations standardised on Nexus needing OSS malware blocking and SBOM governance, paired with a separate AST/ASPM platform",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://www.sonatype.com/ | https://www.sonatype.com/press-releases | https://www.sonatype.com/press-releases/sonatype-unveils-nexus-repository-pro-plus | https://www.reversinglabs.com/blog/5-takeaways-2026-gartner-magic-quadrant-sscs",
       "recent_updates": [
         {
@@ -1278,20 +1320,34 @@
       "type": "Commercial",
       "deployment": "SaaS with in-app agents; on-prem (self-hosted) available for Contrast platform",
       "languages_coverage": "Modules: IAST (Assess), runtime protection/ADR (Application Detection and Response), SCA (runtime-aware), SAST (Contrast Scan, pipeline-native), API security testing, SBOM, ASPM-lite (Northstar / unified vulnerability view; third-party ingestion limited). DAST: none. Autofix: AI fix guidance (SmartFix). Language breadth: agents for Java, .NET, Node.js, Python, Ruby, Go, PHP, Kotlin (IAST)",
-      "key_features": "Runtime-first: IAST and ADR observe real application behaviour | Contrast One bundles platform with managed expert services (daily triage, policy, reporting) | Northstar unified dashboard | Runtime-aware SCA (which libraries are actually loaded) | ADR blocks attacks in production | Good fit for organisations lacking AppSec headcount",
+      "key_features": "Runtime-first: IAST and ADR observe real application behaviour | Contrast One bundles platform with managed expert services (daily triage, policy, reporting) | Northstar unified dashboard | Runtime-aware SCA (which libraries are actually loaded) | ADR blocks attacks in production | Good fit for organisations lacking AppSec headcount | Contrast CVE Shield (launched Jul 29, 2026; details not verified this run)",
       "ai_capabilities": "AI triage: runtime confirmation reduces FPs; AI-assisted triage in managed service. AI autofix: SmartFix suggested fixes (unverified current name). AI agents: none named verified. MCP / IDE-agent: Contrast MCP server reported (unverified). AI code governance: none. AI-SPM: none. NL query: not verified. Model: vendor-hosted. On-prem AI: none.",
       "ai_maturity": "Marketing claim / unverified (page fetched lists no AI specifics)",
       "ai_verified_source": "https://www.contrastsecurity.com/contrast-one",
       "integrations": "Jira, ServiceNow, Slack, GitHub, GitLab, Jenkins, Azure DevOps, SIEM (Splunk), IDEs",
       "sectors_reference_customers": "Financial services, insurance, healthcare with Java/.NET estates; logos not verified",
-      "analyst_position": "Gartner MQ AST Oct 2025: placement not verified (historically Visionary/Niche) | Not rated as ASPM",
+      "analyst_position": "Gartner MQ AST Oct 2025: placement not verified (historically Visionary/Niche) | Not rated as ASPM | IDC MarketScape Worldwide DAST 2026: Leader (per Contrast press release dated Oct 7, 2026)",
       "cons_known_gaps": "Agent-based IAST requires instrumentation and runtime environments; coverage gaps for languages without agents | Not an aggregator; limited third-party ingestion | Managed service model may conflict with a consulting firm's own delivery | Slower AI/agentic narrative than peers | Pricing opaque",
       "pricing_model": "Per application/server subscription; Contrast One as managed bundle",
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "Organisations wanting runtime-verified vulnerabilities and production protection, especially with limited internal AppSec staff",
-      "last_verified": "2026-09-26",
-      "sources": "https://www.contrastsecurity.com/contrast-one"
+      "last_verified": "2026-11-30",
+      "sources": "https://www.contrastsecurity.com/contrast-one",
+      "recent_updates": [
+        {
+          "date": "2026-10-07",
+          "type": "Release",
+          "summary": "Analyst placement: Contrast Security was named a Leader in the IDC MarketScape: Worldwide Dynamic Application Security Testing 2026 Vendor Assessment (vendor press release). Recorded under type Release because the schema has no analyst type. The newsroom shows no releases dated Nov 2026.",
+          "source": "https://www.contrastsecurity.com/press-idc-marketscape-worldwide-dast-2026-leader"
+        },
+        {
+          "date": "2026-07-29",
+          "type": "Feature launch",
+          "summary": "Contrast Security launched Contrast CVE Shield (per the Contrast newsroom listing dated 07/29/2026 and a syndicated Business Wire release). The launch release itself was not fetched this run, so capabilities are not detailed here. Pre-window item recorded because the row had no recent_updates.",
+          "source": "https://lasvegassun.com/news/2026/jul/29/contrast-security-launches-cve-shield-as-ai-accele/"
+        }
+      ]
     },
     {
       "tool": "Escape (agentic DAST / API and business-logic security testing)",
@@ -1324,11 +1380,11 @@
       "type": "Open source (BSD-3-Clause) with commercial Pro (Open-core)",
       "deployment": "Self-hosted (Docker Compose, Kubernetes; air-gap feasible) / Pro as SaaS or self-hosted",
       "languages_coverage": "Modules: ASPM correlation / vulnerability management aggregator (200+ scanner parsers), dedup, SLA tracking, reporting; no native scanners; SBOM ingestion (CycloneDX); Pro adds Universal Importer/Parser, API connectors (ServiceNow, GitHub, GitLab, Azure DevOps), risk-based prioritisation, data enrichment. Autofix: none. Language breadth: n/a",
-      "key_features": "De facto OSS standard for scanner aggregation, dedup and SLA tracking | 200+ parsers, REST API, Jira integration | Pro: new UI, connectors, automatic enrichment, prioritisation, Dedupe Pools, root-cause analysis, PSIRT 2.0 advisory feeds, scale | Pro adds Dynamic Scanning (DAST), Sensei AI Agent Red Teaming and compliance packs (PCI DSS, FDA, CRA Art. 14) in v3.3.200 (Sept 2026) | Latest Community release 3.2.400 (31 Aug 2026); Pro on 3.3.x train | Pro from $100/month | Widely embedded in consulting and MSSP toolchains",
+      "key_features": "De facto OSS standard for scanner aggregation, dedup and SLA tracking | 200+ parsers, REST API, Jira integration | Pro: new UI, connectors, automatic enrichment, prioritisation, Dedupe Pools, root-cause analysis, PSIRT 2.0 advisory feeds, scale | Pro adds Dynamic Scanning (DAST), Sensei AI Agent Red Teaming and compliance packs (PCI DSS, FDA, CRA Art. 14) in v3.3.200 (Sept 2026) | Latest Community release 3.2.400 (31 Aug 2026); Pro on 3.3.x train | Pro from $100/month | Widely embedded in consulting and MSSP toolchains | Pro 3.5.x train (Nov 2026): Prioritization Engine custom-field factors and Asset risk column, CPE Locations and SBOM widget, EU CRA dashboard and report templates, KEV and EPSS threat intel for self-hosted, Sensei AI threat modeling from PDF design documents, AI Guardrails hooks for Gemini CLI, Windsurf and Kiro, 3D Asset Map and redesigned navigation (beta flags, v3.5.300, Nov 24, 2026)",
       "ai_capabilities": "AI triage: Ask Sensei assistant in DefectDojo Pro (fix ranking by root cause, Oct 2026); Triage Engine rules (deterministic) with On Dedupe Match trigger. AI autofix: not a core capability (Sensei suggests fixes). AI agents: none shipped as autonomous agents. MCP / IDE-agent: AI Guardrails for Claude Code in Pro (v3.4.302, Oct 28, 2026, feature-flagged) checks prompts and tool calls against policy, blocks personal data, redacts secrets and gates risky commands. AI code governance: AI Guardrails policy. AI-SPM: none. NL query: Ask Sensei. Model: Sensei runs on Anthropic Claude models; Sensei spend priced at list rates for current Claude models (Oct 2026 release notes); BYO-LLM not documented. On-prem AI: not publicly documented. Community Edition has no Sensei.",
-      "ai_maturity": "Beta or Preview (Pro Sensei AI features listed in changelog, depth unverified); Community: None",
-      "ai_verified_source": "https://github.com/DefectDojo/django-DefectDojo",
-      "integrations": "200+ scanner formats, Jira, Slack, GitHub/GitLab/Azure DevOps (Pro), ServiceNow (Pro), Palo Alto Cortex XDR/XSIAM/XSOAR/Cloud connectors (Pro, Sept 2026), Prowler and cloud keyless auth (Pro), webhooks, REST API",
+      "ai_maturity": "Beta or Preview (Pro Sensei AI features listed in changelog, depth unverified; Sensei AI threat modeling reads PDF design documents per Pro v3.5.201, Nov 18, 2026; AI Guardrails hooks extended to Gemini CLI, Windsurf and Kiro per Pro v3.5.103, Nov 13, 2026; no GA or beta labels stated); Community: None",
+      "ai_verified_source": "https://docs.defectdojo.com/releases/pro/changelog/",
+      "integrations": "200+ scanner formats, Jira, Slack, GitHub/GitLab/Azure DevOps (Pro), ServiceNow (Pro), Palo Alto Cortex XDR/XSIAM/XSOAR/Cloud connectors (Pro, Sept 2026), Prowler and cloud keyless auth (Pro), webhooks, REST API, Wiz resource tag sync, Trivy/Grype/Syft PURL and CPE capture, ServiceDesk Plus, Security Hub, Coverity, Rapid7, Jira epic per Engagement (Pro, Nov 2026), AI Guardrails hooks for Gemini CLI, Windsurf and Kiro (Pro, Nov 13, 2026)",
       "sectors_reference_customers": "Consultancies, MSSPs, government, universities; widely deployed; logos not verified",
       "analyst_position": "Not rated (open source); referenced in Gartner ASPM guides as OSS option (unverified)",
       "cons_known_gaps": "No native scanning; no code-to-cloud graph or reachability | Dedup quality depends on parser tuning; UX dated in Community | Scale and RBAC needs push to Pro | Self-hosting operational burden | Pro AI features unverified",
@@ -1336,9 +1392,39 @@
       "indicative_cost_usd": "$0 (Community); Pro from $1,200/year upward",
       "pricing_confidence": "High (entry price), Low (enterprise)",
       "best_fit_for": "Consulting delivery teams needing a vendor-neutral, client-deployable aggregation layer, and clients with budget or sovereignty constraints",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-11-30",
       "sources": "https://github.com/DefectDojo/django-DefectDojo | https://github.com/DefectDojo/django-DefectDojo/releases | https://appsecsanta.com/aspm-tools",
       "recent_updates": [
+        {
+          "date": "2026-11-24",
+          "type": "Release",
+          "summary": "DefectDojo Pro v3.5.300: redesigned shorter navigation menu (beta flag), a 3D Asset Map (beta flag), tags and filters for Risk Acceptances, Triage Engine rules firing on Risk Acceptance changes, one Jira epic per Engagement and passwordless Redis sign-in for self-hosted instances. Newest Pro changelog entry as of Nov 30, 2026; Community release notes stay on GitHub.",
+          "source": "https://docs.defectdojo.com/releases/pro/changelog/"
+        },
+        {
+          "date": "2026-11-20",
+          "type": "Release",
+          "summary": "DefectDojo Pro v3.5.202: two built-in EU Cyber Resilience Act report templates and a backfill for Root Cause Correlation, plus bug fixes and security updates including Sensei PR scan and dynamic scan fixes.",
+          "source": "https://docs.defectdojo.com/releases/pro/changelog/"
+        },
+        {
+          "date": "2026-11-18",
+          "type": "Release",
+          "summary": "DefectDojo Pro v3.5.201: CPE Locations, an SBOMs widget on Asset pages, an EU CRA dashboard layout, a default ticket template for Downstream Connectors, threat intelligence (CISA KEV, EPSS) for self-hosted instances and a bulk-delete API. Sensei AI threat modeling can read PDF design documents. Integration updates cover Jira, ServiceDesk Plus, Security Hub, Wiz, Coverity and Rapid7. No GA or beta labels stated.",
+          "source": "https://docs.defectdojo.com/releases/pro/changelog/"
+        },
+        {
+          "date": "2026-11-16",
+          "type": "Release",
+          "summary": "DefectDojo Pro v3.5.200: Risk column on the Assets list and custom-field factors in the Prioritization Engine. Wiz can copy resource tags onto Findings, and Trivy, Grype and Syft imports record Package URLs and CPEs.",
+          "source": "https://docs.defectdojo.com/releases/pro/changelog/"
+        },
+        {
+          "date": "2026-11-13",
+          "type": "Release",
+          "summary": "DefectDojo Pro v3.5.103: formula-based computed custom fields, a Merge Findings node for the Triage Engine, Group ownership for webhooks, connectors and API tokens, connector Stop Sync and health warnings, Azure DevOps Boards and Downstream Connector improvements. AI Guardrails now covers Gemini CLI, Windsurf and Kiro hooks. Recorded although dated just before the window because the AI Guardrails coverage change was missing.",
+          "source": "https://docs.defectdojo.com/releases/pro/changelog/"
+        },
         {
           "date": "2026-11-02",
           "type": "Release",
@@ -1697,6 +1783,37 @@
       "best_fit_for": "Not recommended as a standalone contender in 2026",
       "last_verified": "2026-11-23",
       "sources": "https://www.tromzo.com/ | https://checkmarx.com/press-releases/"
+    },
+    {
+      "tool": "OpenAI Codex Security (AI application security agent, formerly Aardvark)",
+      "vendor": "OpenAI",
+      "product_url": "https://openai.com/index/codex-security-now-in-research-preview",
+      "is_new_entrant": false,
+      "type": "Commercial",
+      "deployment": "SaaS (runs in Codex web on OpenAI infrastructure with sandboxed validation environments)",
+      "languages_coverage": "not publicly disclosed on the launch page",
+      "key_features": "Builds an editable project-specific threat model (what the system does, trusts and exposes) before scanning | Agentic vulnerability discovery ranked by expected real-world impact | Sandboxed validation against a running system with proof-of-concept exploits where an environment is configured | Proposed patches intended to match system behaviour and limit regressions | Findings filterable by impact; criticality feedback flows back into the threat model | OpenAI reports 1.2M+ commits scanned in 30 days across external beta repositories, 792 critical and 10,561 high findings, 84% noise reduction in one case and 14 CVEs from open-source reports (vendor claims) | Codex for OSS gives selected maintainers free access",
+      "ai_capabilities": "Agentic vulnerability discovery with project-specific threat model | Sandboxed exploit validation and proof-of-concept generation | AI-proposed patches | Severity feedback loop that retrains the threat model",
+      "ai_maturity": "Beta or Preview (research preview since March 6, 2026; any later GA status not verified this run)",
+      "ai_verified_source": "https://openai.com/index/codex-security-now-in-research-preview",
+      "integrations": "Codex web with connected GitHub repositories; CLI, IDE, CI and MCP integrations not stated on the launch page",
+      "sectors_reference_customers": "External beta repositories and open-source maintainers via Codex for OSS; named customers not disclosed",
+      "analyst_position": "Not rated",
+      "cons_known_gaps": "Research preview, not GA | Pricing after the first free month not disclosed | Deepest validation needs a project-tailored environment | Single-vendor AI scanner, not an ASPM: no third-party ingestion or posture management | Findings still include noise per OpenAI | Supported languages and integrations not published",
+      "pricing_model": "Included for ChatGPT Pro, Enterprise, Business and Edu customers during the research preview; free usage for the first month; later pricing not publicly disclosed",
+      "indicative_cost_usd": "not publicly disclosed",
+      "pricing_confidence": "Low",
+      "best_fit_for": "Teams already on ChatGPT Enterprise, Business or Pro that want an AI code security review and patch layer alongside existing scanners; open source maintainers via Codex for OSS",
+      "last_verified": "2026-11-30",
+      "sources": "https://openai.com/index/codex-security-now-in-research-preview | https://www.axios.com/2026/03/06/openai-codex-security-ai-cyber | https://www.techradar.com/pro/security/openai-releases-codex-security-to-spot-the-next-big-cyber-risks-to-your-company-promises-to-identify-complex-vulnerabilities-that-other-agentic-tools-miss | https://www.helpnetsecurity.com/2026/03/09/openai-codex-security%E2%81%A0-feature/",
+      "recent_updates": [
+        {
+          "date": "2026-03-06",
+          "type": "Feature launch",
+          "summary": "OpenAI released Codex Security (formerly Aardvark) in research preview: an application security agent that builds a project threat model, finds and ranks vulnerabilities, validates them in sandboxed environments where possible and proposes patches. Rolling out to ChatGPT Pro, Enterprise, Business and Edu via Codex web with free usage for the first month; later pricing not stated. Vendor-reported metrics include 1.2M+ commits scanned and 14 CVEs from open-source reports.",
+          "source": "https://openai.com/index/codex-security-now-in-research-preview"
+        }
+      ]
     }
   ],
   "owasp": {

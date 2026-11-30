@@ -22,8 +22,22 @@
       "indicative_cost_usd": "Not publicly disclosed; enterprise deals commonly reported in the mid five to six figures per year (unverified)",
       "pricing_confidence": "Low",
       "best_fit_for": "Regulated enterprises wanting library-driven, compliance-mapped threat models with an AI on-ramp; teams already on IriusRisk Community",
-      "last_verified": "2026-11-23",
-      "sources": "https://www.iriusrisk.com/ai-threat-modeling | https://www.iriusrisk.com/documentation/use-our-ai-assistant-jeff | https://www.iriusrisk.com/threat-modeling-platform | https://siliconangle.com/2026/01/08/threatmodeler-acquires-competing-threat-modeling-startup-iriusrisk/ | https://www.gartner.com/reviews/market/threat-modeling-automation"
+      "last_verified": "2026-11-30",
+      "sources": "https://www.iriusrisk.com/ai-threat-modeling | https://www.iriusrisk.com/documentation/use-our-ai-assistant-jeff | https://www.iriusrisk.com/threat-modeling-platform | https://siliconangle.com/2026/01/08/threatmodeler-acquires-competing-threat-modeling-startup-iriusrisk/ | https://www.gartner.com/reviews/market/threat-modeling-automation | https://www.iriusrisk.com/resources-blog/product-release-4-54 | https://www.iriusrisk.com/resources-blog/ai-development-incoming-smarter-jeffai-haven-rag-and-scalable-ai-infrastructure",
+      "recent_updates": [
+        {
+          "date": "2026-04-23",
+          "type": "Release",
+          "summary": "IriusRisk Product Release 4.54 (23 April 2026) added Custom SmartViews generated from a single natural-language prompt (filter, prioritise and save triage views of threats and countermeasures) and hierarchical Business Units in a three-level tree with inherited project visibility, plus 54 tickets covering SmartView stability, delegated countermeasure workflows, Draw.io sync and issue tracker reliability. The vendor blog listing fetched on 30 November 2026 shows 4.54 as the most recent product release post, so no release in the window was found. Pre-window item recorded because the row had no recent_updates.",
+          "source": "https://www.iriusrisk.com/resources-blog/product-release-4-54"
+        },
+        {
+          "date": "2026-01-28",
+          "type": "Feature launch",
+          "summary": "IriusRisk blog post (28 January 2026) announced Agentic JeffAI, a modular design in which specialist agents work under a central triage agent, and HAVEN, a new context and retrieval system replacing JeffAI's earlier RAG layer to improve matching of diagram elements to IriusRisk components, with the underlying cloud infrastructure moved to enterprise-grade subscriptions. Vendor claims; no GA dates given. Pre-window item recorded because the row's AI description did not mention the agentic rearchitecture.",
+          "source": "https://www.iriusrisk.com/resources-blog/ai-development-incoming-smarter-jeffai-haven-rag-and-scalable-ai-infrastructure"
+        }
+      ]
     },
     {
       "tool": "ThreatModeler Nexus (incl. IaC-Assist, CloudModeler, MCP Server)",
@@ -82,7 +96,7 @@
       "indicative_cost_usd": "Not publicly disclosed; enterprise deals commonly six figures per year (unverified)",
       "pricing_confidence": "Low",
       "best_fit_for": "Compliance-driven organisations that need traceable security requirements and audit evidence, and want agents to consume them via MCP",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://www.securitycompass.com/sdelements/ | https://www.securitycompass.com/sdelements/navigator/ | https://docs.sdelements.com/release/latest/guide/docs/whatsnew.html | https://finance.yahoo.com/news/security-compass-releases-solution-address-133000786.html | https://www.gartner.com/reviews/market/threat-modeling-automation/vendor/security-compass/product/sd-elements",
       "recent_updates": [
         {
@@ -187,7 +201,7 @@
       "indicative_cost_usd": "$0",
       "pricing_confidence": "High",
       "best_fit_for": "Quick STRIDE DFD exercises, training, Microsoft-stack teams with no budget",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-releases | https://versprite.com/threat-modeling-tools/threat-modeling-tools-compared/ | https://www.gartner.com/reviews/market/threat-modeling-automation"
     },
     {
@@ -210,7 +224,7 @@
       "indicative_cost_usd": "$0",
       "pricing_confidence": "High",
       "best_fit_for": "Teams needing a free, auditable diagram-based tool with Git-native storage and Cornucopia gameplay",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://github.com/owasp/threat-dragon/releases | https://owasp.org/www-project-threat-dragon/ | https://github.com/OWASP/threat-dragon"
     },
     {
@@ -233,7 +247,7 @@
       "indicative_cost_usd": "$0",
       "pricing_confidence": "High",
       "best_fit_for": "Platform and DevSecOps teams that want threat models versioned next to code in CI",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://github.com/OWASP/pytm | https://versprite.com/threat-modeling-tools/threat-modeling-tools-compared/ | https://cybersectools.com/categories/threat-modeling",
       "recent_updates": [
         {
@@ -514,7 +528,7 @@
       "key_features": "Threat-informed defense: coverage mapping against ATT&CK | Procedures Library | Tidal Confidence Score and prioritised remediation | NARC AI turns intel into ATT&CK-aligned procedures | MCP Server for AI workflows",
       "ai_capabilities": "AI-generated design threat model: no | AI assistant: NARC AI for intel-to-ATT&CK | Agent/MCP: Tidal MCP Server | Model: not disclosed | On-prem AI: no",
       "ai_maturity": "GA (NARC AI and MCP marketed as shipping)",
-      "ai_verified_source": "https://www.tidalcyber.com/",
+      "ai_verified_source": "https://www.webull.com/news/15345886233519104",
       "integrations": "XDR, EDR, SIEM integrations (Enterprise), MCP",
       "sectors_reference_customers": "Enterprise SOC and CTI teams; not disclosed",
       "analyst_position": "not rated in threat modeling automation",
@@ -523,8 +537,16 @@
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "Mapping threat models to ATT&CK-based detection coverage; adjacent, not core",
-      "last_verified": "2026-11-09",
-      "sources": "https://www.tidalcyber.com/"
+      "last_verified": "2026-11-30",
+      "sources": "https://www.tidalcyber.com/ | https://www.webull.com/news/15345886233519104 | https://www.prnewswire.com/news-releases/tidal-cyber-launches-narc-the-first-automated-ai-engine-to-extract-adversary-procedures-for-threat-led-defense-302600759.html",
+      "recent_updates": [
+        {
+          "date": "2026-08-04",
+          "type": "Feature launch",
+          "summary": "Tidal Cyber announced (press release 4 August 2026) that its Threat-Led Defense platform now connects to AI assistants such as ChatGPT, Claude and Microsoft Copilot and to custom agentic workflows through a Model Context Protocol (MCP) Server, giving authenticated, governed natural-language access to threat profiles, coverage maps, ATT&CK coverage and recommendations. Vendor claim; the release does not distinguish Community and Enterprise availability. Pre-window item recorded because the row had no dated evidence for its MCP capability.",
+          "source": "https://www.webull.com/news/15345886233519104"
+        }
+      ]
     },
     {
       "tool": "securiCAD (foreseeti)",
@@ -623,14 +645,20 @@
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "Low",
       "best_fit_for": "Watch-list only until independently validated",
-      "last_verified": "2026-11-23",
-      "sources": "https://cybersectools.com/categories/threat-modeling?page=2 | https://www.prime.security/",
+      "last_verified": "2026-11-30",
+      "sources": "https://cybersectools.com/categories/threat-modeling?page=2 | https://www.prime.security/ | https://www.einpresswire.com/article/930637655?promo=4400 | https://www.businesswire.com/news/home/20251209948665/en/Prime-Security-Raises-$20M-From-Scale-Venture-Partners-to-Transform-Product-Security-With-the-First-Agentic-Security-Architect",
       "recent_updates": [
         {
           "date": "2026-09-23",
           "type": "Pricing change",
           "summary": "Prime Security blog post (23 Sep 2026) states the product is priced on consumption (code volume and risk) rather than per developer seat; vendor claim, no list prices published. Product page verified this session: now positioned as the Prime Security Platform / Agentic Product Security Platform with autonomous design reviews, AI code review, coding-agent guardrails and continuous white-box pentesting, integrating GitHub, GitLab, Claude Code, Cursor, Jira, Confluence, Azure DevOps, Linear, Terraform and Miro.",
           "source": "https://www.primesec.ai/resources/code-volume-headcount-appsec-pricing"
+        },
+        {
+          "date": "2026-08-03",
+          "type": "Feature launch",
+          "summary": "Prime Security announced (EIN Presswire, 3 August 2026, ahead of Black Hat USA) an expanded platform it calls a new operating model for product security: autonomous design reviews, AI security code reviews, AI coding guardrails, risk-focused software supply chain security and continuous white-box pentesting, all drawing on a shared model of each product. Vendor claims; no pricing, GA dates or named integrations in the release. Pre-window item recorded because the row lacked a dated source for the platform expansion already described in key_features.",
+          "source": "https://www.einpresswire.com/article/930637655?promo=4400"
         }
       ]
     },
@@ -692,7 +720,7 @@
       "ai_capabilities": "AI-generated threat model from code: yes | AI assistant: yes | LLM diagram creation: no | AI threat libraries for AI systems: no specific | Agent/MCP: yes (core) | Model: Bedrock, default Claude Sonnet 4.5 | On-prem AI: no | First-party managed option: AWS Security Agent threat modeling (public preview since 2026-06-17) generates STRIDE threat models from design docs or source code; preview label per AWS, GA date not announced",
       "ai_maturity": "GA as open-source (awslabs); not an AWS supported service",
       "ai_verified_source": "https://aws.amazon.com/about-aws/whats-new/2026/06/aws-security-agent-threat-modeling",
-      "integrations": "Amazon Q Developer, MCP clients, VS Code, GitHub/GitLab/Bitbucket, AWS Security Agent (AWS Continuum) threat modeling in public preview",
+      "integrations": "Amazon Q Developer, MCP clients, VS Code, GitHub/GitLab/Bitbucket, AWS Security Agent (AWS Continuum) threat modeling in public preview, Kiro power for AWS Security Agent, Claude Code plugin 'AWS Agents for DevSecOps' (June 2026), AWS Security Agent MCP server usable from other AI IDEs",
       "sectors_reference_customers": "AWS customers; community",
       "analyst_position": "not rated",
       "cons_known_gaps": "No enterprise system of record | AWS-account dependency | Community support only | Output quality model-dependent | AWS Security Agent threat modeling is a public preview (June 2026) with no GA date or post-preview pricing published",
@@ -700,8 +728,8 @@
       "indicative_cost_usd": "Amazon Q Developer Pro ~$19/user/month plus Bedrock tokens",
       "pricing_confidence": "Medium",
       "best_fit_for": "AWS-native teams embedding threat modeling into agentic developer workflows",
-      "last_verified": "2026-11-23",
-      "sources": "https://github.com/awslabs/threat-modeling-mcp-server | https://github.com/awslabs/threat-composer | https://cafeai.home.blog/2026/05/27/threat-modeling-mcp-server/",
+      "last_verified": "2026-11-30",
+      "sources": "https://github.com/awslabs/threat-modeling-mcp-server | https://github.com/awslabs/threat-composer | https://cafeai.home.blog/2026/05/27/threat-modeling-mcp-server/ | https://aws.amazon.com/blogs/aws/aws-security-agent-adds-threat-modeling-kiro-power-and-claude-code-plugin-and-more/ | https://aws.amazon.com/about-aws/whats-new/2026/06/aws-security-agent-threat-modeling",
       "recent_updates": [
         {
           "date": "2026-11-11",
@@ -714,6 +742,12 @@
           "type": "Release",
           "summary": "The Threat Composer CLI/MCP AI component used in this workflow gained a basic quality evaluation for AI-generated threat modeling output in v1.0.86 (followed by v1.0.87 on 2026-10-21 pinning strands-agents dependency floors). The separate awslabs threat-modeling-mcp-server repo could not be checked this run.",
           "source": "https://github.com/awslabs/threat-composer/releases/tag/v1.0.86"
+        },
+        {
+          "date": "2026-06-17",
+          "type": "Feature launch",
+          "summary": "AWS News Blog (17 June 2026, updated 18 June) detailed the AWS Security Agent threat modeling preview and two developer-tool surfaces: a Kiro power on GitHub and a Claude Code plugin called 'AWS Agents for DevSecOps' (launched 18 June, covering DevOps Agent and Security Agent), both built on the AWS Security Agent MCP server, which also works with other AI IDEs. From the IDE or CLI users can run code reviews, generate a threat model (saved to .security-agent/threat_model.md) and remediate findings; the Kiro power adds an agent hook that can trigger a diff scan after each agent turn. Threat modeling remains in preview with no threat-modeling-specific pricing (Security Agent pricing page lists a 2-month free trial). Pre-window item recorded because the Kiro and Claude Code plugin surfaces were not in the row.",
+          "source": "https://aws.amazon.com/blogs/aws/aws-security-agent-adds-threat-modeling-kiro-power-and-claude-code-plugin-and-more/"
         }
       ]
     },
@@ -737,7 +771,7 @@
       "indicative_cost_usd": "Free to several thousand USD per training seat (unverified)",
       "pricing_confidence": "Low",
       "best_fit_for": "Building the human practice and culture before or alongside tooling",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-11-30",
       "sources": "https://shostack.org/resources/threat-modeling | https://shostack.org/blog | https://owasp.org/www-project-cumulus/ | https://owasp.org/www-project-cornucopia/",
       "recent_updates": [
         {
@@ -756,26 +790,32 @@
       "type": "Framework or method (open source, CC licences)",
       "deployment": "Desktop (print decks) / Web (copi.owasp.org online game)",
       "languages_coverage": "Workshop-based; user stories and architecture on whiteboard",
-      "key_features": "Cornucopia Website App and Mobile App editions mapped to ASVS/MASVS, CAPEC, SAFECode | Copi online play | Threat Dragon 2.6 integration | Elevation of Privilege (STRIDE) and Cumulus (cloud/DevOps: Access & Secrets, Delivery, Recovery, Monitoring, Resources) | OWASP Production status (Cornucopia), Lab (Cumulus)",
+      "key_features": "Cornucopia Website App and Mobile App editions mapped to ASVS/MASVS, CAPEC, SAFECode | Copi online play | Threat Dragon 2.6 integration | Elevation of Privilege (STRIDE) and Cumulus (cloud/DevOps: Access & Secrets, Delivery, Recovery, Monitoring, Resources) | OWASP Production status (Cornucopia), Lab (Cumulus) | Cornucopia Companion Edition v1.0 (May 2026): six companion suits for Agentic AI, Automated Threats, Cloud, Frontend, LLM and DevOps, released with Website App Edition v3.0",
       "ai_capabilities": "None",
       "ai_maturity": "None",
       "ai_verified_source": "https://owasp.org/www-project-cornucopia/",
       "integrations": "Threat Dragon",
       "sectors_reference_customers": "Widely used in agile teams and training",
       "analyst_position": "not rated",
-      "cons_known_gaps": "Facilitator-dependent; no persistence unless captured in a tool | No AI/LLM card sets yet | Mobile edition version/date not confirmed this session",
+      "cons_known_gaps": "Facilitator-dependent; no persistence unless captured in a tool | No AI-assisted play; LLM and Agentic AI threat content exists only as Companion Edition card suits (v1.0, May 2026) | Mobile edition version/date not confirmed this session",
       "pricing_model": "Free",
       "indicative_cost_usd": "$0 (printing cost)",
       "pricing_confidence": "High",
       "best_fit_for": "Developer education and lightweight threat elicitation in sprints",
-      "last_verified": "2026-10-19",
-      "sources": "https://owasp.org/www-project-cornucopia/ | https://owasp.org/www-project-cumulus/ | https://github.com/owasp/threat-dragon/releases",
+      "last_verified": "2026-11-30",
+      "sources": "https://owasp.org/www-project-cornucopia/ | https://owasp.org/www-project-cumulus/ | https://github.com/owasp/threat-dragon/releases | https://dev.to/owasp/introducing-a-owasp-game-for-threat-modeling-agentic-ai-cloud-devops-frontend-llm-automation-5984",
       "recent_updates": [
         {
           "date": "2026-09-20",
           "type": "Release",
           "summary": "OWASP Cornucopia v3.5.4 shipped as a maintenance release (dependency bumps, sveltekit-i18n 3.0 migration) and added documentation for a spoofing scenario on the Elevation of Privilege SP4 card.",
           "source": "https://github.com/OWASP/cornucopia/releases/tag/v3.5.4"
+        },
+        {
+          "date": "2026-05-11",
+          "type": "Release",
+          "summary": "OWASP announced the Cornucopia Companion Edition v1.0, six companion suits covering Agentic AI (AAI), Automated Threats (BOT), Cloud (CLD), Frontend (FRE), Large Language Models (LLM) and DevOps (DVO) that can replace or supplement suits in the Website Edition, released alongside Website App Edition v3.0. The DEV post is dated 11 May 2026; the original cornucopia.owasp.org URL suggests 8 May 2026. Pre-window item recorded because it was missing and it changes the row's AI/LLM coverage statement.",
+          "source": "https://dev.to/owasp/introducing-a-owasp-game-for-threat-modeling-agentic-ai-cloud-devops-frontend-llm-automation-5984"
         }
       ]
     },
@@ -822,7 +862,7 @@
       "indicative_cost_usd": "$0",
       "pricing_confidence": "High",
       "best_fit_for": "Baseline threat checklist for any LLM-integrated feature",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://genai.owasp.org/llm-top-10/ | https://genai.owasp.org/ | https://github.com/OWASP/pytm"
     },
     {
@@ -845,7 +885,7 @@
       "indicative_cost_usd": "$0",
       "pricing_confidence": "High",
       "best_fit_for": "Primary threat catalogue for agentic and MCP-based systems",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://genai.owasp.org/initiatives/agentic-security-initiative/ | https://genai.owasp.org/initiatives/ | https://genai.owasp.org/",
       "recent_updates": [
         {
@@ -969,7 +1009,7 @@
       "indicative_cost_usd": "Free; self-hosting infrastructure and LLM token costs only",
       "pricing_confidence": "High",
       "best_fit_for": "Teams wanting a free, self-hosted, AI-assisted successor to Threat Dragon with TM-BOM portability; pilots and internal accelerators; not yet for regulated client delivery",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-11-30",
       "sources": "https://www.precogly.org/ | https://github.com/precogly/precogly | https://github.com/OWASP/Precogly | https://precogly.github.io/precogly/concepts/threat-model-as-code/",
       "recent_updates": [
         {
@@ -1014,6 +1054,68 @@
           "type": "New entrant",
           "summary": "Red Hat Product Security open-sourced agentic-threat-modeling (Apache 2.0), a Lola module that runs STRIDE/PASTA/LINDDUN/VAST/Attack Trees/OCTAVE inside Claude Code, Cursor and Gemini CLI and emits a THREAT_MODEL.md with code-cited threats and mitigations.",
           "source": "https://developers.redhat.com/articles/2026/09/21/ai-threat-modeling-shouldnt-be-a-bottleneck-so-we-open-sourced-ours"
+        }
+      ]
+    },
+    {
+      "tool": "AWS Threat Designer (awslabs sample)",
+      "vendor": "Amazon Web Services (AWS Labs sample application, not an AWS service)",
+      "product_url": "https://github.com/awslabs/threat-designer",
+      "is_new_entrant": false,
+      "type": "Open source (self-deployed sample on AWS)",
+      "deployment": "Self-hosted on AWS (serverless: Amplify, Cognito, API Gateway, Lambda, DynamoDB, S3; Amazon Bedrock for inference)",
+      "languages_coverage": "Architecture diagrams (image upload) plus free-text solution description and assumptions; no source code or IaC ingestion",
+      "key_features": "Multimodal analysis of an uploaded architecture diagram to identify components and relationships | Agentic LangGraph workflow (image processing, assets, flows, threats nodes) that iterates automatically or manually up to 15 passes | Interactive threat catalog with filtering and refinement | Replay to re-run analysis after design changes and compare posture | PDF and DOCX export | Reasoning boost option with Claude Sonnet 3.7 | References MITRE ATT&CK and OWASP as security knowledge sources | Typical run 5 to 15 minutes per analysis (AWS blog)",
+      "ai_capabilities": "AI-generated threat model from diagram: yes (core) | AI-generated threat model from code: no | AI assistant for threats and mitigations: catalog refinement only | LLM-based diagram creation: no (diagram is the input) | AI threat libraries for AI systems: no specific | Agent/MCP: LangGraph agent internally; no MCP server documented | Model: Amazon Bedrock, primary Anthropic Claude Sonnet 3.7, other Bedrock catalog or fine-tuned models selectable | On-prem AI: no (Bedrock)",
+      "ai_maturity": "GA as open-source sample (AWS blog June 2025); not an AWS supported service",
+      "ai_verified_source": "https://aws.amazon.com/blogs/machine-learning/accelerate-threat-modeling-with-generative-ai",
+      "integrations": "Amazon Bedrock, Amazon Cognito, AWS Amplify; no ticketing, SCM or IDE integrations documented",
+      "sectors_reference_customers": "AWS customers and community; no named references",
+      "analyst_position": "not rated",
+      "cons_known_gaps": "Sample application without AWS support or SLA | Diagram-only input, no code or IaC ingestion | No collaboration, RBAC or system-of-record features | Requires an AWS account and incurs Bedrock and serverless charges | Default model (Claude Sonnet 3.7) is dated relative to current Bedrock models; model choice is configurable | License not confirmed this session (GitHub repo not fetched)",
+      "pricing_model": "Free software; pay for AWS resources and Bedrock tokens consumed",
+      "indicative_cost_usd": "not publicly disclosed (depends on Bedrock token usage and AWS serverless resources)",
+      "pricing_confidence": "Low",
+      "best_fit_for": "AWS-native teams that want a self-hosted diagram-to-threat-catalog generator to pilot AI threat modeling without buying a platform",
+      "last_verified": "2026-11-30",
+      "sources": "https://aws.amazon.com/blogs/machine-learning/accelerate-threat-modeling-with-generative-ai | https://github.com/awslabs/threat-designer | https://aihub.hkuspace.hku.hk/2025/06/19/accelerate-threat-modeling-with-generative-ai/",
+      "recent_updates": [
+        {
+          "date": "2025-06-18",
+          "type": "Release",
+          "summary": "AWS published Threat Designer on the AWS Machine Learning Blog on 18 June 2025 as an open-source sample web application that turns an uploaded architecture diagram into an iteratively refined threat catalog using Amazon Bedrock (Claude Sonnet 3.7 by default) and a LangGraph agent on Lambda, with replay and PDF/DOCX export. Added to the landscape this run as a regular row because it was absent, not because it launched in the window.",
+          "source": "https://aws.amazon.com/blogs/machine-learning/accelerate-threat-modeling-with-generative-ai"
+        }
+      ]
+    },
+    {
+      "tool": "OWASP AppSec Agent",
+      "vendor": "OWASP Foundation (Lab project; project leader Sam Li)",
+      "product_url": "https://owasp.org/www-project-appsec-agent/",
+      "is_new_entrant": false,
+      "type": "Open source (Apache-2.0)",
+      "deployment": "Self-hosted TypeScript library and CLI; optional companion web dashboard (AI Threat Modeler) per project page",
+      "languages_coverage": "Source code repositories and pull requests (language coverage not specified on the project page)",
+      "key_features": "Five AI agents: Code Reviewer, Threat Modeler, Code Fixer, QA Verifier and Simple Query | Threat Modeler agent produces an ASCII data-flow diagram, a STRIDE analysis and a risk registry | Schema-validated structured output | CWE and OWASP Top 10 references in reports | Path validation against directory traversal and thread safety for concurrent web apps | Optional Anthropic-to-OpenAI provider failover",
+      "ai_capabilities": "AI-generated threat model from code: yes (STRIDE from repository) | AI assistant for threats and mitigations: Simple Query agent | LLM-based diagram creation: ASCII DFD only | AI threat libraries for AI systems: no | Agent/MCP: multi-agent library; MCP server not mentioned on the project page | Model: Anthropic with optional OpenAI failover (bring your own API keys) | On-prem AI: not documented",
+      "ai_maturity": "Beta or Preview (OWASP Lab project; 21 GitHub stars and 1 contributor per project page; no release version published on the page)",
+      "ai_verified_source": "https://owasp.org/www-project-appsec-agent/",
+      "integrations": "CLI and TypeScript library; pull-request analysis implies SCM use but no named GitHub/GitLab app, Jira or IDE integration documented",
+      "sectors_reference_customers": "Community; no named references",
+      "analyst_position": "not rated",
+      "cons_known_gaps": "Single-contributor project with very small community (21 stars at check) | No release version, changelog or roadmap on the project page | Threat model output is text and ASCII diagram only, no persistence or system of record | LLM provider API keys and cost borne by the user | Output quality unbenchmarked",
+      "pricing_model": "Free",
+      "indicative_cost_usd": "$0 plus LLM API usage",
+      "pricing_confidence": "High",
+      "best_fit_for": "Developers and small AppSec teams who want a scriptable, OWASP-governed agent library for STRIDE threat modeling and code review in CI, and accept an early-stage project",
+      "last_verified": "2026-11-30",
+      "sources": "https://owasp.org/www-project-appsec-agent/ | https://owasp.org/projects/appsec-agent | https://github.com/OWASP/appsec-agent",
+      "recent_updates": [
+        {
+          "date": "2026-11-30",
+          "type": "Release",
+          "summary": "OWASP AppSec Agent, an Apache-2.0 TypeScript library and CLI with Code Reviewer, Threat Modeler (ASCII DFD, STRIDE analysis, risk registry), Code Fixer, QA Verifier and Simple Query agents, is listed as an OWASP Lab project led by Sam Li. The project page is undated and shows no release version; the date here is approx. the date the page was verified, not a launch date. Added as a regular row because it was absent from the landscape.",
+          "source": "https://owasp.org/www-project-appsec-agent/"
         }
       ]
     }

@@ -31,9 +31,15 @@
       "indicative_cost_usd": "Team ~$300/dev/year list; Enterprise typically $30k-$150k+/year for 100-500 devs (market estimate, not vendor-disclosed)",
       "pricing_confidence": "Medium",
       "best_fit_for": "Developer-first teams standardising on one platform (SCA+SAST+Container+IaC) with strong IDE and agent workflows; not for air-gapped clients",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://snyk.io/plans/|https://docs.snyk.io/whats-new|https://snyk.io/blog/snyk-named-a-leader-in-the-2025-gartner-r-magic-quadrant-tm-for-application/|https://github.com/snyk/agent-scan",
       "recent_updates": [
+        {
+          "date": "2026-11-30",
+          "type": "Feature launch",
+          "summary": "Five undated entries at the top of the Snyk product updates feed (shown only as 'Updated 3 to 7 days ago' on 30 Nov 2026, so approx. late Nov 2026 and dated when read): a public API for the 'Ignore issues using Snyk CLI or the .snyk file' setting (labelled sca and snyk-api) so admins can control via API where ignores are accepted; a Global Risk Database in Evo cataloguing scored AI models with comparison and search; API schema generation from source code for Snyk API & Web; the Snyk API & Web Jira Cloud integration moving from Atlassian Connect to Forge; and Snyk Code SCM import scanning Latin-1 and Windows-1252 files from 1 Dec 2026. Only the ignore-setting API is SCA-specific.",
+          "source": "https://updates.snyk.io/"
+        },
         {
           "date": "2026-11-19",
           "type": "Release",
@@ -87,12 +93,6 @@
           "type": "Release",
           "summary": "Snyk CLI v1.1308.3 is a security release responding to the eMudhra intermediate CA compromise: the CLI no longer trusts the affected certificates (earlier versions may accept forged certificates in a network-interception scenario), the embedded Node.js runtime moves to 22.23.4 and the toml library used by 'snyk fix' for Poetry projects moves to 5.0.1 to clear several CVEs. Snyk strongly recommends upgrading on developer machines, CI/CD and container images.",
           "source": "https://updates.snyk.io/announcing-snyk-cli-v1-1308-3/"
-        },
-        {
-          "date": "2026-10-21",
-          "type": "Release",
-          "summary": "Snyk CLI v1.1308.2 is a maintenance release with a .NET scanning fix, smoother IDE authentication, a Go runtime update and several dependency vulnerability fixes.",
-          "source": "https://updates.snyk.io/announcing-snyk-cli-v1-1308-2/"
         }
       ]
     },
@@ -193,7 +193,7 @@
       "indicative_cost_usd": "Not publicly disclosed; third-party estimates $20-$40/dev/month at volume (Low confidence)",
       "pricing_confidence": "Low",
       "best_fit_for": "Teams that want dependency hygiene at scale (Renovate) plus SCA and AI-component inventory; good fit for Azure-centric clients via Defender integration",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://docs.mend.io/platform/latest/mend-platform-release-notes|https://www.businesswire.com/news/home/20260310509064/en/Mend.io-Launches-System-Prompt-Hardening-Industrys-First-Dedicated-Solution-to-Secure-the-AI-Instruction-Layer|https://learn.microsoft.com/en-us/azure/defender-for-cloud/integration-mend-io|https://www.gartner.com/reviews/market/software-supply-chain-security",
       "recent_updates": [
         {
@@ -256,9 +256,15 @@
       "indicative_cost_usd": "Not publicly disclosed; historical resale quotes ~$100-$150/dev/year for Lifecycle, Firewall priced per repository manager (unverified)",
       "pricing_confidence": "Low",
       "best_fit_for": "Enterprises wanting ingestion-time blocking (Firewall) plus policy-driven SCA and SBOM lifecycle; strong for air-gapped and government clients",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://www.sonatype.com/press-releases/sonatype-unveils-nexus-one-platform|https://www.sonatype.com/press-releases/sonatype-named-a-leader-in-the-2026-gartner-magic-quadrant|https://www.sonatype.com/press-releases/sonatype-named-visionary-on-2025-gartner-magic-quadrant|https://www.infoq.com/news/2026/03/sonatype-guide-safety-mcp-server|https://www.sonatype.com/press-releases/sonatype-unveils-nexus-repository-pro-plus",
       "recent_updates": [
+        {
+          "date": "2026-11-25",
+          "type": "Release",
+          "summary": "IQ Server Cloud release of 25 Nov 2026: faster processing of large component sets in report loading, dependency resolution and SBOM imports with no change to results, plus various bug fixes (vendor release notes).",
+          "source": "https://help.sonatype.com/en/2026-iq-server-cloud-release-notes.html"
+        },
         {
           "date": "2026-11-20",
           "type": "Feature launch",
@@ -311,7 +317,7 @@
       "type": "Commercial",
       "deployment": "SaaS (multi-region) / Hybrid; on-prem legacy CxSAST; Checkmarx One is cloud-first, private-cloud options for large accounts",
       "languages_coverage": "npm, PyPI, Maven/Gradle, NuGet, Go, Ruby, PHP, Cargo, Swift, C/C++ (Conan), containers (Checkmarx Container Security), IaC",
-      "key_features": "Exploitable Path (reachability from SAST data flow to vulnerable OSS function), extended to transitive dependencies for JavaScript, C#, Java and Python with configurable depth 1 to 5 (Checkmarx One 3.71, GA scheduled 29 Nov 2026) | Post-Scan Risk Detection: new CVEs applied to the latest scan results without rescanning (3.71, GA scheduled 29 Nov 2026) | Malicious package detection with Checkmarx Supply Chain Threat Intelligence | License compliance | Transitive analysis and remediation recommendations | Developer Assist: IDE and agent-native detect/fix incl. Safe Refactor for compromised dependencies | Bulk AI Triage and Remediation across many risks in Risk Orchestration (3.71, GA scheduled 29 Nov 2026) | SBOM export (CycloneDX/SPDX), Secrets, Repository Health, Container Security in one platform",
+      "key_features": "Exploitable Path (reachability from SAST data flow to vulnerable OSS function), extended to transitive dependencies for JavaScript, C#, Java and Python with configurable depth 1 to 5 (Checkmarx One 3.71, GA date 29 Nov 2026 per release notes) | Post-Scan Risk Detection: new CVEs applied to the latest scan results without rescanning (3.71, GA date 29 Nov 2026 per release notes) | Malicious package detection with Checkmarx Supply Chain Threat Intelligence | License compliance | Transitive analysis and remediation recommendations | Developer Assist: IDE and agent-native detect/fix incl. Safe Refactor for compromised dependencies | Bulk AI Triage and Remediation across many risks in Risk Orchestration (3.71, GA date 29 Nov 2026 per release notes) | SBOM export (CycloneDX/SPDX), Secrets, Repository Health, Container Security in one platform",
       "ai_capabilities": {
         "ai_triage_reachability_prioritisation": "Yes: Exploitable Path reachability plus AI risk scoring in Checkmarx One; Exploitable Path for transitive dependencies (JS, C#, Java, Python) and Bulk AI Triage and Remediation across multiple risks with AI indicators and changelog entries (3.71, GA scheduled 29 Nov 2026)",
         "ai_auto_remediation_upgrade_prs": "Yes: Developer Assist AI fixes and Safe Refactor dependency upgrades (GA per product page)",
@@ -331,9 +337,15 @@
       "indicative_cost_usd": "Not publicly disclosed; market estimates $60k-$300k+/year for enterprise bundles (unverified)",
       "pricing_confidence": "Low",
       "best_fit_for": "Enterprises already on Checkmarx SAST wanting correlated SAST+SCA exploitable-path reduction and a single platform",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://checkmarx.com/blog/checkmarx-named-a-leader-for-the-7th-time-in-the-2025-gartner-magic-quadrant-for-application-security-testing/|https://checkmarx.com/blog/checkmarx-named-a-leader-in-inaugural-2026-gartner-magic-quadrant-for-software-supply-chain-security/|https://checkmarx.com/checkmarx-one-developer-assist/|https://www.businesswire.com/news/home/20251014963115/en/Checkmarx-One-Surpasses-%2524150M-ARR-and-Expands-Global-Leadership-in-AI-Powered-Application-Security|https://checkmarx.com/press-releases/checkmarx-joins-the-claude-marketplace/",
       "recent_updates": [
+        {
+          "date": "2026-11-29",
+          "type": "Feature GA",
+          "summary": "Checkmarx One 3.71 is now listed as the current multi-tenant version and its release notes carry a General availability date of 29 Nov 2026 for SCA Exploitable Path on transitive dependencies (JavaScript, C#, Java, Python; transitive depth setting 1 to 5, default 2), SCA Post-Scan Risk Detection (new CVEs surfaced on the latest scan without rescanning), Bulk AI Triage and Remediation in Risk Orchestration, custom triage states for Secret Detection and Repository Health, and suppressed PR comments for clean scans. The page does not add an explicit 'released' marker, so GA is inferred from the vendor-scheduled date having passed on 30 Nov 2026. Version 3.72 is listed as upcoming with no date; version 3.70 is dated 8 Nov 2026.",
+          "source": "https://docs.checkmarx.com/en/34965-281369-multi-tenant-current.html"
+        },
         {
           "date": "2026-11-22",
           "type": "Feature launch",
@@ -376,9 +388,15 @@
       "indicative_cost_usd": "Not publicly disclosed; estimates $50k-$250k+/year for platform bundles (unverified)",
       "pricing_confidence": "Low",
       "best_fit_for": "Enterprises standardised on Veracode SAST, or needing FedRAMP SaaS and an ingestion-time firewall",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://www.businesswire.com/news/home/20260128773416/en/Veracode-Releases-Platform-Enhancements-as-Software-Supply-Chain-Attacks-Surge|https://www.veracode.com/blog/introducing-veracode-package-firewall/|https://www.helpnetsecurity.com/2026/01/28/veracode-platform-innovations/|https://www.veracode.com/resources/analyst-reports/magic-quadrant-leader-application-security-testing/",
       "recent_updates": [
+        {
+          "date": "2026-11-25",
+          "type": "Release",
+          "summary": "Veracode gave advance notice (25 Nov 2026) of a backend deployment on 30 Nov 2026 for the Veracode Integration for Jira Cloud as part of its move from Atlassian Connect to Atlassian Forge; some scheduled imports may fail or be delayed and no manual action is required. On 19 Nov 2026 GitHub Workflow Integration v2.2.4 fixed scan status parsing in the uploadandscan action, patched a PHP vulnerability in the default SCM packaging image and reduced GitHub API calls. No SCA or Package Firewall entries were seen between 19 and 30 Nov in the first part of the updates feed (the SCA and Package Firewall sections further down the page were not read).",
+          "source": "https://docs.veracode.com/updates"
+        },
         {
           "date": "2026-11-18",
           "type": "Release",
@@ -544,7 +562,7 @@
       "indicative_cost_usd": "Ultimate ~$99/user/month list ($1,188/user/year); Duo Enterprise additional (~$39/user/month, verify)",
       "pricing_confidence": "Medium",
       "best_fit_for": "GitLab-standardised enterprises and air-gapped/self-managed environments wanting native SCA baseline",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://about.gitlab.com/direction/supply-chain/|https://about.gitlab.com/blog/dependency-scanning-auto-remediation/|https://docs.gitlab.com/user/application_security/dependency_scanning/dependency_scanning_sbom/|https://about.gitlab.com/blog/vulnerability-triage-made-simple-with-gitlab-security-analyst-agent/",
       "recent_updates": [
         {
@@ -601,7 +619,7 @@
       "indicative_cost_usd": "SaaS Pro X from ~$150/month (Xray basic); Enterprise+ six figures typical (unverified)",
       "pricing_confidence": "Low",
       "best_fit_for": "Artifactory-centric enterprises wanting binary-level SCA, ingestion curation and AI-asset governance in one control plane",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://jfrog.com/gartner-magic-quadrant/|https://jfrog.com/press-room/jfrog-embeds-security-into-the-agentic-workforce/|https://jfrog.com/blog/jfrog-recognized-visionary-gartner-2025-magic-quadrant-ast-report/|https://jfrog.com/advanced-security/",
       "recent_updates": [
         {
@@ -688,9 +706,15 @@
       "indicative_cost_usd": "Not publicly disclosed; reseller estimates $30-$50/dev/month (unverified)",
       "pricing_confidence": "Low",
       "best_fit_for": "Enterprises drowning in SCA noise that need function-level reachability and agent-era governance; strong for modernising delivery teams",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://www.endorlabs.com/pricing|https://techcrunch.com/2025/04/23/endor-labs-which-builds-tools-to-scan-ai-generated-code-for-vulnerabilities-lands-93m/|https://www.endorlabs.com/learn/endor-labs-is-a-visionary-in-the-2026-gartner-r-magic-quadrant-tm-for-software-supply-chain-security|https://www.endorlabs.com/learn/best-sca-tools-05b7a",
       "recent_updates": [
+        {
+          "date": "2026-11-30",
+          "type": "Feature launch",
+          "summary": "Further items from the Endor Labs November 2026 release notes not previously recorded (month-level page, no day given, so approx. and dated when read): prompt injection checks in Coding Agent Governance that scan user prompts and tool output and can block or alert; a Package Firewall Manager role that manages Package Firewall policy and logs without Admin; remediation pull requests now supported on GitLab, Azure DevOps and Bitbucket Cloud in addition to GitHub; home dashboards showing noise reduction, SLA resolution, pre-merge catches, malicious package blocking and AI agent adoption; container diff scans in the UI; saved views for findings; and a breaking change that moves scan toolchains to patched Node.js 22.23.4, 24.22.1 or 26.12.1 for CVE-2026-111497 (Outpost and CI users must update endorctl to v1.7.1239 or later). No December 2026 section yet.",
+          "source": "https://docs.endorlabs.com/releasenotes/_print.html"
+        },
         {
           "date": "2026-11-23",
           "type": "Feature launch",
@@ -769,7 +793,7 @@
       "indicative_cost_usd": "$3,600-$7,200/year for mid-size teams; Enterprise custom",
       "pricing_confidence": "High",
       "best_fit_for": "Mid-market and fast-moving teams wanting low-noise all-in-one AppSec with strong malware defence at low cost",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://www.aikido.dev/pricing|https://en.wikipedia.org/wiki/Aikido_Security|https://www.aikido.dev/blog/latio-2026-appsec-report-aikido-platform-leader|https://www.aikido.dev/blog/shai-hulud-npm-resurfaces",
       "recent_updates": [
         {
@@ -812,7 +836,7 @@
       "type": "Commercial (fossa-cli open source)",
       "deployment": "SaaS / On-prem (self-hosted enterprise); air-gap supported for enterprise (verify)",
       "languages_coverage": "npm, PyPI, Maven/Gradle, NuGet, Go, Ruby, PHP, Cargo, Swift, C/C++ (vendored), containers, binaries (add-on)",
-      "key_features": "Licence compliance and attribution reports (core strength) | Vulnerability SCA with policy | SBOM generation, import and management (SPDX/CycloneDX) | Snippet scanning incl. AI-generated code licensing (add-on) | Binary scanning (add-on) | Quality checks (outdated packages)",
+      "key_features": "Licence compliance and attribution reports (core strength) | Vulnerability SCA with policy | SBOM generation, import and management (SPDX/CycloneDX) | Snippet scanning incl. AI-generated code licensing (add-on) | Binary scanning (add-on) | Quality checks (outdated packages) | Extended C/C++ security and compliance management (announced 19 Nov 2026, details not read)",
       "ai_capabilities": {
         "ai_triage_reachability_prioritisation": "Partial: prioritisation by severity/EPSS; no function-level reachability",
         "ai_auto_remediation_upgrade_prs": "Yes: fossabot upgrade PRs plus Context-Aware Remediation (29 Oct 2026) that runs application impact analysis from tests, interfaces and CI signals, flags breaking changes and generates follow-up fixes from CI failures via '@fossabot fix'; JS/TS, Python, Java first; paid add-on; model not disclosed",
@@ -832,9 +856,15 @@
       "indicative_cost_usd": "Business ~$240/project/year; Enterprise custom",
       "pricing_confidence": "High",
       "best_fit_for": "Licence compliance, OSPO and SBOM programmes rather than vulnerability-first security",
-      "last_verified": "2026-11-02",
+      "last_verified": "2026-11-30",
       "sources": "https://fossa.com/pricing/|https://appsecsanta.com/fossa|https://www.gartner.com/reviews/market/software-supply-chain-security",
       "recent_updates": [
+        {
+          "date": "2026-11-19",
+          "type": "Feature launch",
+          "summary": "FOSSA published 'Introducing Extended C/C++ Security and Compliance Management in FOSSA' (19 Nov 2026), described as expanded capabilities for managing security and compliance initiatives across the C/C++ ecosystem (blog index summary only; the post body and availability label were not read). An 18 Nov 2026 post covers finding and fixing Java4Shell (CVE-2026-114938) with FOSSA.",
+          "source": "https://fossa.com/blog/"
+        },
         {
           "date": "2026-10-29",
           "type": "Feature launch",
@@ -851,7 +881,7 @@
       "type": "Commercial (free tier; open-source CLI)",
       "deployment": "SaaS; Socket Firewall runs locally/CI; on-prem not offered (unverified)",
       "languages_coverage": "npm, PyPI, Maven, NuGet, Go, RubyGems, Cargo, Composer, Hex, Chrome/VS Code extensions, MCP servers, Hugging Face models, GitHub Actions",
-      "key_features": "Behavioural analysis of package code (install scripts, network, obfuscation, env access) for supply-chain malware | 70+ risk signals incl. typosquats and protestware | Socket Firewall blocks bad packages at install and in CI | Precomputed and function-level reachability (Team/Enterprise) | Licence compliance and SBOM import/export (Business+) | AI model and extension scanning, incl. VS Code Marketplace extensions (Oct 2026) | Socket for Origin: dependency-change scanning and PR verdicts on the Origin code hosting platform (Oct 2026)",
+      "key_features": "Behavioural analysis of package code (install scripts, network, obfuscation, env access) for supply-chain malware | 70+ risk signals incl. typosquats and protestware, plus a dual-use tools alert (Nov 2026) | Socket Firewall blocks bad packages at install and in CI | Precomputed and function-level reachability (Team/Enterprise), with expanded Java coverage and more reliable Rust scans (Nov 2026) | Malware scanning of Terraform, HCL and CMake files (Nov 2026) | Licence compliance and SBOM import/export (Business+), exports now listing applied Socket Patch fixes (Nov 2026) | AI model and extension scanning, incl. VS Code Marketplace extensions (Oct 2026) | Socket for Origin: dependency-change scanning and PR verdicts on the Origin code hosting platform (Oct 2026)",
       "ai_capabilities": {
         "ai_triage_reachability_prioritisation": "Yes: reachability (60% FP cut on Team; up to 90% on Enterprise)",
         "ai_auto_remediation_upgrade_prs": "Partial: PR comments and fix suggestions; not autonomous PRs",
@@ -871,9 +901,27 @@
       "indicative_cost_usd": "$300-$600/dev/year",
       "pricing_confidence": "High",
       "best_fit_for": "Teams prioritising malicious-package and AI-tool supply-chain defence; excellent complement to a traditional SCA",
-      "last_verified": "2026-11-02",
+      "last_verified": "2026-11-30",
       "sources": "https://socket.dev/pricing|https://www.startuphub.ai/investment_rounds/socketc-series-c-2026|https://docs.socket.dev/docs/socket-firewall-overview|https://socket.dev/blog",
       "recent_updates": [
+        {
+          "date": "2026-11-19",
+          "type": "Feature launch",
+          "summary": "Socket changelog (19 Nov): reachability analysis covers more Java code and returns more accurate results across several languages. On 17 Nov managed reachability scans for Rust became more reliable through an updated toolchain, and deep rescans now apply the organisation's current dependency limit. The changelog page shows no year; 2026 assumed from page order.",
+          "source": "https://socket.dev/changelog"
+        },
+        {
+          "date": "2026-11-17",
+          "type": "Feature launch",
+          "summary": "Socket now scans Terraform, HCL and CMake files for malware, extending malware detection beyond package manifests to infrastructure and build definitions. The same day added email notifications to Owners and Admins when webhook deliveries fail for 12 hours. On 18 Nov the Socket Registry Firewall images received nine nginx security fixes (vendor changelog).",
+          "source": "https://socket.dev/changelog"
+        },
+        {
+          "date": "2026-11-16",
+          "type": "Release",
+          "summary": "Socket Basics 3.5.0 adds proxy support and changes network and argument handling, so some setups need configuration changes before upgrading; SPDX and CycloneDX SBOM exports were made more reliable with fixes to identifiers, dependency relationships and Ruby gem versions. Earlier, on 13 Nov, a new alert flagged dual-use security tools that could be misused and SBOM exports began listing applied Socket Patch fixes and the advisories they resolve (vendor changelog).",
+          "source": "https://socket.dev/changelog"
+        },
         {
           "date": "2026-10-26",
           "type": "Feature launch",
@@ -928,7 +976,7 @@
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "Veracode customers needing install-time malware blocking",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://www.businesswire.com/news/home/20250106967344/en|https://www.veracode.com/products/veracode-package-firewall/|https://docs.veracode.com/r/Analytics_for_package_firewall"
     },
     {
@@ -939,7 +987,7 @@
       "type": "Commercial (Semgrep CE open source; Supply Chain is commercial)",
       "deployment": "SaaS with local scanning (code never leaves CI); hybrid; no air-gap SaaS",
       "languages_coverage": "Reachability for Java, Kotlin, JS/TS, Python, Go, Ruby, C#, PHP, Scala, Swift, Rust (lockfile-only for some); Maven, npm, PyPI, NuGet, Go, RubyGems, Cargo, Composer, Swift PM",
-      "key_features": "Code-level reachability using Semgrep rules written per advisory | Malicious dependency detection | Licence compliance | Transitive analysis and dependency graph | Semgrep Assistant AI triage and remediation guidance | SBOM export (CycloneDX) | Malware Detection with incident-specific rules and automated rescans plus Response Automation policies (Jira, Slack, webhooks, rescans) GA Sept 2026; Malware Firewall via Semgrep Guardian (private beta) | Supply Chain Autofix PRs move findings to 'To fix' triage state (week of 5 Oct 2026) | Bun (bun.lock) support, unpinned requirements.txt packages in inventory and SBOM, lockfile-only Autofix PRs for transitive npm and PyPI dependencies, AWS CodeArtifact private Maven/Gradle resolution, 'Advisories with findings' filter and incident-first advisory view (Oct 2026) | 'Needs review' vulnerability findings for unpinned or range-pinned requirements.txt dependencies when the range overlaps an advisory (CLI 1.184.0+, Nov 2026) | Semgrep Guardian self-serve 30-day trial with Guardian Policies and local developer rules GA (Oct 2026) | Project archiving (public beta, Nov 2026)",
+      "key_features": "Code-level reachability using Semgrep rules written per advisory | Malicious dependency detection | Licence compliance | Transitive analysis and dependency graph | Semgrep Assistant AI triage and remediation guidance | SBOM export (CycloneDX) | Malware Detection with incident-specific rules and automated rescans plus Response Automation policies (Jira, Slack, webhooks, rescans) GA Sept 2026; Malware Firewall via Semgrep Guardian (private beta) | Supply Chain Autofix PRs move findings to 'To fix' triage state (week of 5 Oct 2026) | Bun (bun.lock) support, unpinned requirements.txt packages in inventory and SBOM, lockfile-only Autofix PRs for transitive npm and PyPI dependencies, AWS CodeArtifact private Maven/Gradle resolution, 'Advisories with findings' filter and incident-first advisory view (Oct 2026) | 'Needs review' vulnerability findings for unpinned or range-pinned requirements.txt dependencies when the range overlaps an advisory (CLI 1.184.0+, Nov 2026) | Semgrep Guardian self-serve 30-day trial with Guardian Policies and local developer rules GA (Oct 2026) | Project archiving (public beta, Nov 2026) | Advisories grouped by threat with sorting and threat-name search, npm private registries for all organisations, Guardian reporting (public beta) (week of 16 Nov 2026)",
       "ai_capabilities": {
         "ai_triage_reachability_prioritisation": "Yes: Semgrep Assistant auto-triage (vendor claims ~60% of triage handled, 95% agreement) plus reachability",
         "ai_auto_remediation_upgrade_prs": "Yes: Assistant remediation suggestions; PR comments; not autonomous upgrade PRs",
@@ -951,7 +999,7 @@
       },
       "ai_maturity": "GA",
       "ai_verified_source": "https://semgrep.dev/docs/release-notes/march-2026",
-      "integrations": "GitHub, GitLab, Bitbucket, Azure DevOps, CI (any), IDE (VS Code, JetBrains), Jira, Slack, Linear",
+      "integrations": "GitHub, GitLab, Bitbucket, Azure DevOps, CI (any), IDE (VS Code, JetBrains), Jira, Slack, Linear, npm private registries for all organisations (Nov 2026), Semgrep plugin for ChatGPT and Codex via the hosted MCP server (multi-tenant only, Nov 2026)",
       "sectors_reference_customers": "Vendor-claimed: Snowflake, Dropbox, Figma, Lyft (marketing); Peer Insights listing",
       "analyst_position": "Gartner MQ AST 2025: not rated (unverified). Gartner MQ SSCS 2026: not confirmed",
       "cons_known_gaps": "Reachability rules are hand-authored per CVE so coverage lags in new advisories | Weaker licence and SBOM management | No container scanning depth | No on-prem",
@@ -959,9 +1007,15 @@
       "indicative_cost_usd": "~$420/contributor/year",
       "pricing_confidence": "High",
       "best_fit_for": "Teams already on Semgrep SAST wanting low-noise SCA with code-level reachability",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://dev.to/rahulxsingh/semgrep-pricing-in-2026-open-source-vs-team-vs-enterprise-costs-3dic|https://semgrep.dev/docs/release-notes/march-2026|https://www.gartner.com/reviews/product/semgrep-supply-chain",
       "recent_updates": [
+        {
+          "date": "2026-11-16",
+          "type": "Feature launch",
+          "summary": "Semgrep 'What's new' for the week of 16 Nov 2026: Supply Chain advisories can be grouped by threat or by advisory and sorted by created date or finding count, with search matching threat names and advisory ID prefixes; npm private registries can be added by every organisation (Settings > Integrations > Registry) for Supply Chain Autofix and upgrade guidance; a Semgrep plugin for ChatGPT and Codex connects them to the hosted MCP server for the Semgrep AppSec Platform (not available for single-tenant deployments); and Guardian reporting enters public beta, showing Guardian adoption and findings found and fixed over time (vendor release notes).",
+          "source": "https://docs.semgrep.dev/whats-new"
+        },
         {
           "date": "2026-11-09",
           "type": "Release",
@@ -1016,15 +1070,21 @@
       "ai_verified_source": "https://cycode.com/blog/bulk-ai-exploitability-analysis/",
       "integrations": "GitHub, GitLab, Bitbucket, Azure DevOps, Jenkins, CircleCI, Jira, Slack, SIEM, other scanners via ASPM connectors",
       "sectors_reference_customers": "Vendor-claimed: financial services, healthcare, tech; Peer Insights 4.7/5 (6); named Canadian customers Jane Software, Clio, Tenstorrent, Benevity, BDO Canada, theScore (Oct 2026)",
-      "analyst_position": "Gartner MQ SSCS 2026: Leader (June 2026). Gartner MQ AST 2025: not rated",
+      "analyst_position": "Gartner MQ SSCS 2026: Leader (June 2026). Gartner MQ AST 2025: not rated. Forrester Wave Agentic Development Security Tools Q4 2026: Strong Performer (Nov 2026, per vendor)",
       "cons_known_gaps": "SCA engine less mature than pure-play SCA vendors | Best value as ASPM, which increases cost | Licence obligation depth limited | Fewer public benchmarks for reachability accuracy",
       "pricing_model": "Enterprise subscription per developer / platform",
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "Enterprises consolidating SCA into ASPM with CI/CD pipeline security and AI-era governance",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "sources": "https://cycode.com/blog/cycode-leader-gartner-magic-quadrant-sscs-2026/|https://cycode.com/blog/bulk-ai-exploitability-analysis/|https://appsecsanta.com/cycode",
       "recent_updates": [
+        {
+          "date": "2026-11-30",
+          "type": "Release",
+          "summary": "Cycode's own announcements index lists it as a Strong Performer in The Forrester Wave: Agentic Development Security Tools, Q4 2026 (vendor claim; the index gives November 2026 with no day, so the date is approx. and is the date the page was read). No new SCA-specific product item appears after the 4 Nov Citizen Developer Security private preview.",
+          "source": "https://cycode.com/llms-info/"
+        },
         {
           "date": "2026-11-04",
           "type": "Feature launch",
@@ -1199,9 +1259,15 @@
       "indicative_cost_usd": "$0 plus hosting",
       "pricing_confidence": "High",
       "best_fit_for": "SBOM operations backbone for clients with CRA/EO 14028 obligations; pair with Trivy/Syft/OSV-Scanner",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-11-30",
       "sources": "https://dependencytrack.org/news/dependency-track-5-0/|https://owasp.github.io/blog/2026/06/09/dependency-track-v5|https://github.com/DependencyTrack/dependency-track/releases",
       "recent_updates": [
+        {
+          "date": "2026-11-18",
+          "type": "Release",
+          "summary": "Dependency-Track v4.14.7 (18 Nov 2026) adds Red Hat support to distro-aware version matching, mitigates CVE-2026-114938 (Java4Shell) by disabling HotSpot Base64 intrinsics in container images, fixes false positives from comparing Red Hat package versions in the wrong format and from RHEL components matching Red Hat Hummingbird advisories, corrects the sortOrder values in the OpenAPI spec, and bumps dependencies and base images across the API server and frontend.",
+          "source": "https://docs.dependencytrack.org/2026/11/18/v4.14.7/"
+        },
         {
           "date": "2026-09-14",
           "type": "Release",
@@ -1520,7 +1586,7 @@
       "type": "Commercial",
       "deployment": "SaaS (AppScan on Cloud) / On-prem, sovereign cloud, hybrid and air-gapped (AppScan 360 cloud-native platform)",
       "languages_coverage": "Vendor claims 30+ languages across the platform; SCA covers common package managers (npm, PyPI, Maven, NuGet, Go and others per SCA documentation, exact list not verified because help pages returned 404) plus container/image scanning",
-      "key_features": "Open-source vulnerability detection and third-party component inventory | SCA scanning of SCM repositories and ZIP archives directly from manifest files when build artifacts are unavailable (AppScan on Cloud, Sept 2026) | SCA Metadata scanner identifying open-source components from metadata in Java archives (.jar, .war, .ear) and compiled .dll/.exe binaries for C# and C++ (AppScan on Cloud, Nov 2026) | Container and image scanning | Licence reporting and SBOM (CycloneDX) generation (verify per edition) | Unified SAST, DAST, IAST, SCA, API security in one platform | RapidFix agentic AI triage and fix recommendations with org and asset-group admin controls (Sept 2026) | Bulk SCM repository onboarding and multi-application reports (Sept 2026) | AppScan MCP server for natural-language access to findings | Interactive SCA dependency graph and unified SAST plus SCA repository scan configuration (AppScan on Cloud, Oct 2026) | OWASP ASVS 5.0, CWE SANS 2025, DISA STIG V6R4 and OWASP MCP Top 10 2025 compliance reports (Oct 2026)",
+      "key_features": "Open-source vulnerability detection and third-party component inventory | SCA scanning of SCM repositories and ZIP archives directly from manifest files when build artifacts are unavailable (AppScan on Cloud, Sept 2026) | SCA Metadata scanner identifying open-source components from metadata in Java archives (.jar, .war, .ear) and compiled .dll/.exe binaries for C# and C++ (AppScan on Cloud, Nov 2026) | SBOM import: SPDX 2.3 SBOMs (JSON or tag-value) can be scanned directly as an SCA scan input (AppScan on Cloud, 29 Nov 2026) | Container and image scanning | Licence reporting and SBOM (CycloneDX) generation (verify per edition) | Unified SAST, DAST, IAST, SCA, API security in one platform | RapidFix agentic AI triage and fix recommendations with org and asset-group admin controls (Sept 2026), extended to DAST findings via uploaded source (Nov 2026) | Bulk SCM repository onboarding and multi-application reports (Sept 2026) | AppScan MCP server for natural-language access to findings | Automatic DAST scanning of MCP servers and tools and MCP server discovery (DAST engine 10.13.0, Nov 2026) | Interactive SCA dependency graph and unified SAST plus SCA repository scan configuration (AppScan on Cloud, Oct 2026) | OWASP ASVS 5.0, CWE SANS 2025, DISA STIG V6R4 and OWASP MCP Top 10 2025 compliance reports (Oct 2026)",
       "ai_capabilities": {
         "ai_triage_reachability_prioritisation": "Yes: Intelligent Finding Analytics (ML false-positive reduction) and RapidFix agentic triage; AI SAST business-logic flaw detection in scan configuration (Sept 2026); no function-level SCA reachability documented (unverified)",
         "ai_auto_remediation_upgrade_prs": "Yes: RapidFix trusted fix recommendations, primarily SAST, now with organization and asset-group level administrative controls (Sept 2026); SCA upgrade recommendations not confirmed as agentic",
@@ -1540,9 +1606,27 @@
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "Existing HCL AppScan (ex-IBM) estates, sovereign or air-gapped deployments wanting one vendor for SAST, DAST, IAST and SCA",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-11-30",
       "sources": "https://www.hcl-software.com/appscan|https://www.hcl-software.com/appscan/gartner-application-security-testing-report-2025|https://www.gartner.com/reviews/market/application-security-testing",
       "recent_updates": [
+        {
+          "date": "2026-11-29",
+          "type": "Feature launch",
+          "summary": "AppScan on Cloud (29 Nov 2026) adds SBOM scanning to SCA: a compatible SPDX 2.3 SBOM in JSON or tag-value format can be dragged and dropped when creating a regular or personal SCA scan. The same update removes the need to enter an endpoint or credentials for your own AI provider in AI DAST settings and extends RapidFix to DAST findings by matching an uploaded source ZIP to the relevant code (vendor release notes; availability label not stated).",
+          "source": "https://help.hcl-software.com/appscan/ASoC/appseccloud_whats_new_cm.html"
+        },
+        {
+          "date": "2026-11-24",
+          "type": "Feature launch",
+          "summary": "AppScan on Cloud DAST engine 10.13.0 (24 Nov 2026) supports automatic scanning of Model Context Protocol (MCP) servers and tools, web scans report an informational issue when an MCP server is discovered, and AI-driven automatic login is available when an AI provider is enabled. Platform-level items rather than SCA-specific, recorded for AI and MCP tracking (vendor release notes).",
+          "source": "https://help.hcl-software.com/appscan/ASoC/appseccloud_whats_new_cm.html"
+        },
+        {
+          "date": "2026-11-19",
+          "type": "Release",
+          "summary": "AppScan on Cloud static analysis client 8.0.1761 (19 Nov 2026) improves SCA scan accuracy for Maven multi-module projects (vendor release notes).",
+          "source": "https://help.hcl-software.com/appscan/ASoC/appseccloud_whats_new_cm.html"
+        },
         {
           "date": "2026-11-04",
           "type": "Release",
@@ -1720,6 +1804,51 @@
       "best_fit_for": "Watchlist for AI-agent supply chain governance",
       "last_verified": "2026-09-26",
       "sources": "https://techcrunch.com/2026/09/01/air-raises-50m-to-help-companies-vet-the-skills-and-add-ons-ai-agents-use/|https://www.pymnts.com/news/investment-tracker/2026/ai-agent-security-startup-air-raises-50-million-to-guard-enterprise-supply-chains/|https://theaiinsider.tech/2026/09/07/ai-security-startup-air-emerges-from-stealth-with-50m-to-secure-the-ai-agent-supply-chain/"
+    },
+    {
+      "tool": "StepSecurity (Harden-Runner, Secure Registry, Dev Machine Guard)",
+      "vendor": "StepSecurity (founded 2021)",
+      "product_url": "https://www.stepsecurity.io/platform",
+      "is_new_entrant": false,
+      "type": "Commercial (free community tier for open-source projects and public repositories)",
+      "deployment": "SaaS: Secure Registry is a hosted package-registry endpoint over HTTPS with no self-hosted component (can also be the upstream for Artifactory, Nexus or Google Artifact Registry); Harden-Runner is a GitHub Action; Dev Machine Guard is rolled out to developer machines via MDM",
+      "languages_coverage": "Secure Registry endpoints for npm, PyPI, Maven, NuGet and Go; Harden-Runner covers GitHub Actions workflows (processes, network egress, file changes)",
+      "key_features": "Secure Registry: download-time gate that blocks known compromised package versions using StepSecurity threat intelligence, holds newly published versions for a configurable cooldown, enforces org-wide blocklists, refuses typosquat lookalikes and serves a safe version instead of failing the install | Policy Evaluations log attributing each Allowed, Modified or Blocked request to a developer machine or GitHub Actions run | Harden-Runner: CI/CD build runtime monitoring and egress control for GitHub Actions (vendor claim: used by over 20,000 open-source projects) | Dev Machine Guard: developer workstation protection with the same install policies as CI | Code Repo Security, CI/CD Security and Threat Intel listed as further offerings | Agent sandboxes announced as a roadmap item funded by the Nov 2026 Series A (not yet available per vendor)",
+      "ai_capabilities": {
+        "ai_triage_reachability_prioritisation": "No: not a vulnerability SCA; no reachability or AI triage publicly documented",
+        "ai_auto_remediation_upgrade_prs": "Partial: Secure Registry substitutes a safe version at install time; no upgrade PRs publicly documented (unverified)",
+        "malicious_package_detection_ml_llm": "Partial: compromised-version blocking is driven by StepSecurity threat intelligence, often ahead of public advisories per vendor; use of ML or LLMs is not publicly stated",
+        "natural_language_query": "No: not publicly documented",
+        "agent_mcp_integration": "Partial: the install gate applies to installs run by AI coding agents regardless of who issued the command (vendor claim); agent sandboxes planned; no MCP server documented",
+        "ai_model_or_ai_library_dependency_detection": "No: not publicly documented",
+        "model_used_or_byo_llm": "Not disclosed; no customer-facing LLM feature documented"
+      },
+      "ai_maturity": "None",
+      "ai_verified_source": "https://www.stepsecurity.io/secure-registry",
+      "integrations": "GitHub Actions (Harden-Runner action and Secure Registry), npm, pip, Maven, NuGet and Go package managers pointed at the hosted registry, JFrog Artifactory, Sonatype Nexus and Google Artifact Registry as downstream proxies, MDM rollout for developer machines",
+      "sectors_reference_customers": "Vendor-claimed customers in the 18 Nov 2026 Series A post: Circle, Dexcom, Kong, Mercor, Mercari, Chainguard and XBOW; over 20,000 open-source projects use Harden-Runner (vendor claim); for its first two years the platform worked only on public open-source repositories",
+      "analyst_position": "Not placed in Gartner MQ SSCS 2026 or Forrester Wave SCA Q4 2024 (not publicly confirmed, unverified)",
+      "cons_known_gaps": "Not a full SCA: no vulnerability inventory, licence compliance or SBOM generation publicly documented | CI runtime protection centred on GitHub Actions | Secure Registry is pure SaaS with no self-hosted option | Paid pricing not public | Small company (about $23M raised in total, roughly 2021 founding plus $3M seed May 2024 and $20M Series A Nov 2026)",
+      "pricing_model": "Free community tier: Harden-Runner free for open-source projects, Secure Registry free for public repositories using GitHub-hosted runners with the Harden-Runner integration; paid plans exist via a pricing page and a 'Start Free' trial but list prices are not publicly disclosed",
+      "indicative_cost_usd": "not publicly disclosed",
+      "pricing_confidence": "Low",
+      "best_fit_for": "Teams wanting install-time and CI build-runtime defence against compromised package versions, typosquats and pipeline attacks, as a complement to a traditional vulnerability-centric SCA",
+      "last_verified": "2026-11-30",
+      "sources": "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a|https://www.stepsecurity.io/secure-registry|https://docs.stepsecurity.io/packages/secure-registry|https://securityweek.com/stepsecurity-secures-20-million-to-expand-supply-chain-protection|https://www.axios.com/pro/enterprise-software-deals/2026/11/18/stepsecurity-supply-chain-cybersecurity|https://www.stepsecurity.io/blog/introducing-secure-registry-install-time-defense-for-the-npm-supply-chain",
+      "recent_updates": [
+        {
+          "date": "2026-11-18",
+          "type": "Release",
+          "summary": "StepSecurity announced an oversubscribed $20M Series A led by Elephant with Runtime Ventures, Inner Loop Capital and SaaS Ventures participating, following a $3M seed in May 2024. The company (founded 2021) says the funding will extend protection from CI/CD builds to developer machines, package installs and agent sandboxes, and names Circle, Dexcom, Kong, Mercor, Mercari, Chainguard and XBOW as customers (vendor claims). Not a new entrant: a 2021 company raising a Series A.",
+          "source": "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a"
+        },
+        {
+          "date": "2026-11-18",
+          "type": "Pricing change",
+          "summary": "The Series A post describes a free Secure Registry community tier for public repositories that use GitHub-hosted runners with the Harden-Runner integration, alongside the existing free Harden-Runner community tier for open-source projects. Secure Registry is a hosted registry gate that blocks compromised package versions and applies cooldowns to new releases at download time (vendor description). Paid list prices remain undisclosed.",
+          "source": "https://www.stepsecurity.io/secure-registry"
+        }
+      ]
     }
   ],
   "owasp": {

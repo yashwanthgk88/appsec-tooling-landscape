@@ -229,7 +229,7 @@
       "pricing_confidence": "High (OSS) / None (Aqua)",
       "best_fit_for": "Teams already using Trivy for image scanning who want SBOM plus VEX filtering in CI with minimal tooling",
       "sources": "https://trivy.dev/latest/docs/supply-chain/sbom/|https://trivy.dev/latest/docs/supply-chain/vex/|https://github.com/aquasecurity/trivy/releases",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-11-30",
       "recent_updates": [
         {
           "date": "2026-10-21",
@@ -301,7 +301,15 @@
       "pricing_confidence": "High",
       "best_fit_for": "Organisations mandated to exchange SPDX (ISO/IEC 5962) and needing validation/conversion libraries",
       "sources": "https://github.com/spdx/tools-python|https://github.com/opensbom-generator/spdx-sbom-generator|https://spdx.github.io/spdx-spec/v3.0.1/|https://www.iso.org/standard/93810.html",
-      "last_verified": "2026-11-23"
+      "last_verified": "2026-11-30",
+      "recent_updates": [
+        {
+          "date": "2026-10-12",
+          "type": "Feature launch",
+          "summary": "SPDX announced Pitloom, a new tool that generates SPDX 3 compliant SBOMs for Python applications and AI models, reading metadata from several Python build backends and AI model formats including PyTorch, ONNX and Safetensors. On 5 October 2026 SPDX also announced four new tools added to its Tools page (SBOMlyze, sbomqs, lynkctl and one more). SPDX 3.1 remains at release-candidate stage (first RC announced 26 January 2026); no SPDX news is dated November 2026. Predates the window; recorded because the row had no entries.",
+          "source": "https://spdx.dev/news/page/1/"
+        }
+      ]
     },
     {
       "tool": "FOSSA",
@@ -374,8 +382,20 @@
       "pricing_confidence": "Medium",
       "best_fit_for": "Developer-first enterprises on Snyk wanting a GA, code-level AI-BOM that maps MCP dependencies",
       "sources": "https://docs.snyk.io/developer-tools/snyk-cli/commands/aibom.md|https://docs.snyk.io/developer-tools/snyk-cli/commands/sbom|https://labs.snyk.io/resources/mcps-snyk-ai-bom/|https://labs.snyk.io/resources/aibom-cli-snyk/",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-11-30",
       "recent_updates": [
+        {
+          "date": "2026-11-19",
+          "type": "Release",
+          "summary": "Snyk CLI v1.1309.0 (stable, 19 November 2026) adds sbt 2 support, image digest reporting for container commands, scanning of larger secrets files, agentic fix improvements and Snyk Studio installer updates (vendor update notes). No changes to the snyk sbom or snyk aibom commands were listed.",
+          "source": "https://updates.snyk.io/"
+        },
+        {
+          "date": "2026-11-17",
+          "type": "Feature launch",
+          "summary": "Snyk Studio (the agentic development security / MCP companion) now installs through the Snyk CLI and uses CLI version numbers, so administrators can pin builds; Snyk states that Studio and the Snyk CLI now ship together as one self-contained package. Vendor update note dated 17 November 2026.",
+          "source": "https://updates.snyk.io/"
+        },
         {
           "date": "2026-11-02",
           "type": "Shutdown",
@@ -453,8 +473,14 @@
       "pricing_confidence": "Low",
       "best_fit_for": "Large enterprises needing binary/firmware SBOMs plus licence compliance and CRA-grade reporting",
       "sources": "https://www.blackduck.com/software-composition-analysis-tools/black-duck-sca.html|https://news.blackduck.com/2026-06-22-Black-Duck-Named-a-Leader-in-the-Inaugural-2026-Gartner-R-Magic-Quadrant-TM-for-Software-Supply-Chain-Security|https://www.blackduck.com/resources/analyst-reports/gartner-magic-quadrant-software-supply-chain-security.html",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-11-30",
       "recent_updates": [
+        {
+          "date": "2026-11-11",
+          "type": "Feature launch",
+          "summary": "Black Duck announced that its Polaris platform entered the FedRAMP Marketplace in the Initial Implementation phase as the company pursues FedRAMP 20x Class C certification (vendor press release). On 17 November 2026 Black Duck published research claiming newly discovered vulnerabilities outpace fixes 18 to 1; this is research, not a product change. No SBOM or AI Model Risk feature announcements were found in the 16 to 30 November window; the 2026.4.0 release notes list Chainguard image support in Secure Container and PostgreSQL 17/18 database changes but carry no date.",
+          "source": "https://news.blackduck.com/"
+        },
         {
           "date": "2026-10-27",
           "type": "Feature launch",
@@ -502,8 +528,20 @@
       "pricing_confidence": "None",
       "best_fit_for": "Enterprises on Nexus/Lifecycle wanting SBOM lifecycle management with regulatory mapping and AI component visibility",
       "sources": "https://www.sonatype.com/products/sbom-manager|https://www.sonatype.com/press-releases/sonatype-named-a-leader-in-the-2026-gartner-magic-quadrant|https://www.sonatype.com/products/open-source-security-dependency-management",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-11-30",
       "recent_updates": [
+        {
+          "date": "2026-11-25",
+          "type": "Release",
+          "summary": "IQ Server 209.2 (18 November 2026), 209.3 (21 November) and 209.4 (25 November) are maintenance releases: 209.2 adds additional Java4Shell (CVE-2026-114938) protections and reduces CPU and memory use when scanning large dependency trees, 209.3 updates the bundled Temurin JDK with the Java4Shell fix, and 209.4 lets Sonatype Support enable or disable the AI Developer opt-in dialog per license. The release notes state that the 209 line includes no SBOM Manager-specific changes; SBOM Manager release notes are now folded into the IQ Server release notes.",
+          "source": "https://help.sonatype.com/en/sonatype-iq-server-209-release-notes.html"
+        },
+        {
+          "date": "2026-11-04",
+          "type": "Feature launch",
+          "summary": "IQ Server 209 (4 November 2026) ships a Nexus One UI preview inside Lifecycle with searchable, filterable views of applications, violations, components, vulnerabilities and waivers plus global search (Preview; requires an administrator to build a new OpenSearch index), introduces Agent P for Sonatype AI Developer (automated dependency upgrade recommendations, pull request creation and CI validation with GitHub integration and credit consumption tracking), renames the Advanced Vulnerability Intelligence dashboard, and fixes MCP batch tool responses to return a structured results object for clients such as Gemini CLI v0.44. Vendor release notes; recorded although it predates the window because it was missing from the row.",
+          "source": "https://help.sonatype.com/en/sonatype-iq-server-209-release-notes.html"
+        },
         {
           "date": "2026-10-14",
           "type": "Feature launch",
@@ -545,7 +583,7 @@
       "pricing_confidence": "Low",
       "best_fit_for": "Enterprises standardised on Artifactory wanting SBOM, attestations and AI model governance in one control plane",
       "sources": "https://jfrog.com/blog/jfrog-named-a-leader-in-the-gartner-magic-quadrant/|https://jfrog.com/gartner-magic-quadrant/|https://investors.jfrog.com/news/news-details/2026/JFrog-Positioned-as-a-Leader-in-the-First-Gartner-Magic-Quadrant-for-Software-Supply-Chain-Security/default.aspx",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-11-30",
       "recent_updates": [
         {
           "date": "2026-11-07",
@@ -709,8 +747,14 @@
       "pricing_confidence": "Medium",
       "best_fit_for": "GitLab Ultimate shops wanting pipeline-native CycloneDX SBOMs feeding an external manager",
       "sources": "https://docs.gitlab.com/user/application_security/dependency_scanning/|https://docs.gitlab.com/user/application_security/dependency_scanning/dependency_scanning_sbom/",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-11-30",
       "recent_updates": [
+        {
+          "date": "2026-11-19",
+          "type": "Release",
+          "summary": "GitLab 19.6 (released 19 November 2026) adds a malware rule to merge request approval policies that requires approval when a dependency matches GitLab malware advisories (requires SBOM-based dependency scanning), dependency scanning profiles configurable in the UI without editing .gitlab-ci.yml, dependency scanning auto-remediation with Swift support, runner tags and up to 30 open merge requests per project, and an automated triage and remediation profile that enables SAST, secret detection and dependency scanning flows across a group. The release also adds MCP server tool governance (always deny, ask or allow, beta), audit events for MCP tool calls, and vulnerability due dates and an MTTR chart in security dashboards. No CycloneDX or AI-BOM specific changes were listed.",
+          "source": "https://docs.gitlab.com/releases/19/gitlab-19-6-released/"
+        },
         {
           "date": "2026-10-29",
           "type": "Release",
@@ -764,8 +808,14 @@
       "pricing_confidence": "None",
       "best_fit_for": "Mend SCA customers wanting AI component discovery and governance inside the existing AppSec platform",
       "sources": "https://www.mend.io/mend-ai/|https://www.mend.io/sbom/|https://www.mend.io/blog/the-vision-behind-mends-recognition/",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-11-30",
       "recent_updates": [
+        {
+          "date": "2026-11-15",
+          "type": "Feature launch",
+          "summary": "Mend AI release notes dated 15 November 2026 add AI scan history: users can track AI risk trends over time, compare findings across scans and drill into individual results, with improved partial and failed scan status reporting. This is the newest dated entry on the Mend AI release notes page as of 30 November 2026; nothing is dated inside the 16 to 30 November window. The 3 November 2026 entry (AI Inventory report covering models, system prompts, agents, tools and MCP servers, and renaming of the former AI Inventory report to Models Inventory) is assumed to be covered by the existing 2026-11-01 record.",
+          "source": "https://docs.mend.io/platform/latest/mend-ai-release-notes"
+        },
         {
           "date": "2026-11-01",
           "type": "Feature launch",
@@ -984,8 +1034,14 @@
       "pricing_confidence": "None",
       "best_fit_for": "Best OSS quality-scoring and assembly toolkit for SBOM intake gates",
       "sources": "https://github.com/interlynk-io/sbomqs|https://github.com/interlynk-io/sbomasm|https://www.interlynk.io/resources/all-about-spdx-3-0",
-      "last_verified": "2026-10-26",
+      "last_verified": "2026-11-30",
       "recent_updates": [
+        {
+          "date": "2026-10-05",
+          "type": "Feature launch",
+          "summary": "The SPDX project announced that Interlynk's sbomqs (SBOM quality and compliance checks) and lynkctl (generates SPDX 3.0.1 and CycloneDX SBOMs from C/C++ and embedded firmware projects without running the build) were added to the official SPDX Tools page, alongside SBOMlyze. The sbomqs README now documents compliance validation for BSI TR-03183-2 v2.1.0, FSCT v3, OpenChain Telco and NTIA, scoring profiles, a share command, and an Interlynk free tier (one standard, up to 5 products, API access). Predates the window; recorded because the row had no entry for it. The latest sbomqs release version and date could not be read from the GitHub page in this run.",
+          "source": "https://spdx.dev/news/page/1/"
+        },
         {
           "date": "2026-09-19",
           "type": "Feature launch",
@@ -1050,7 +1106,7 @@
       "pricing_confidence": "None",
       "best_fit_for": "Engineering orgs that want reachability-driven SBOM/VEX plus governance of AI coding agents and MCP servers",
       "sources": "https://www.endorlabs.com/|https://www.endorlabs.com/learn/endor-labs-is-a-visionary-in-the-2026-gartner-r-magic-quadrant-tm-for-software-supply-chain-security",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-11-30",
       "recent_updates": [
         {
           "date": "2026-11-09",
@@ -1196,16 +1252,16 @@
     },
     {
       "tool": "agent-bom",
-      "vendor": "msaad00 (independent open source)",
-      "product_url": "https://github.com/msaad00/agent-bom",
+      "vendor": "Koda AI Studio (formerly published under msaad00; independent open source)",
+      "product_url": "https://github.com/koda-ai-studio/agent-bom",
       "is_new_entrant": true,
       "type": "Open source (Apache-2.0)",
       "deployment": "pip, Docker, Helm, GitHub Action; self-hosted control plane; MCP server mode",
       "languages_coverage": "MCP server configs, agent and skill definitions, PyPI/npm dependencies, container images and SBOMs, cloud (AWS, Azure, GCP, Snowflake, Kubernetes), IaC, GitHub Actions, secrets",
-      "key_features": "Outputs CycloneDX, SPDX, SARIF, JSON inventory with provenance | Graph findings and evidence model | Runtime gateway allow/warn/block for agents | MCP server mode (86 tools) | Compliance narrative exports | Read-only credential validation (GitHub, Stripe) and multi-tenant scoping of graph REST routes (v0.105-0.106, Sep 2026) | Rapid release cadence (v0.106.1, 27 Sep 2026; 0.114.0 on PyPI, 8 Nov 2026, changes unverified)",
+      "key_features": "Outputs CycloneDX, SPDX, SARIF, OCSF, HTML, graph, JSON inventory and ZIP evidence bundles with provenance | Graph findings and evidence model mapping agents to MCP servers, tools, packages and credentials | Runtime gateway allow/warn/block for agents | MCP server mode (86 tools) | Compliance narrative exports | Read-only credential validation (GitHub, Stripe) and multi-tenant scoping of graph REST routes (v0.105-0.106, Sep 2026) | Package risk across 15 ecosystems with OSV/GHSA enrichment, container image, IaC, cloud asset, secrets, runtime and non-human identity discovery (PyPI description, Nov 2026) | Rapid release cadence (v0.106.1, 27 Sep 2026; 0.114.0, 8 Nov 2026; 0.115.6, 23 Nov 2026; per-version changes unverified)",
       "ai_capabilities": "AI BOM / ML-BOM generation: GA (agents, MCP servers, skills, tools, models) | Model file scanning: unverified | AI license/provenance: partial | AI-assisted: no | NL query: via its own MCP server | MCP/agent integration: core purpose",
       "ai_maturity": "GA (community)",
-      "ai_verified_source": "https://github.com/msaad00/agent-bom",
+      "ai_verified_source": "https://pypi.org/project/agent-bom",
       "integrations": "GitHub Actions, Kubernetes, MCP clients",
       "sectors_reference_customers": "Not disclosed",
       "analyst_position": "not rated",
@@ -1219,9 +1275,15 @@
       "indicative_cost_usd": "$0",
       "pricing_confidence": "High",
       "best_fit_for": "Pilots that need an MCP/agent inventory now, ahead of vendor tooling",
-      "sources": "https://github.com/msaad00/agent-bom|https://www.pulsemcp.com/servers/msaad00-agent-bom|https://github.com/CycloneDX/specification/issues/895",
-      "last_verified": "2026-11-09",
+      "sources": "https://github.com/msaad00/agent-bom|https://www.pulsemcp.com/servers/msaad00-agent-bom|https://github.com/CycloneDX/specification/issues/895|https://pypi.org/project/agent-bom|https://github.com/koda-ai-studio/agent-bom",
+      "last_verified": "2026-11-30",
       "recent_updates": [
+        {
+          "date": "2026-11-23",
+          "type": "Release",
+          "summary": "agent-bom 0.115.6 was published to PyPI on 23 November 2026, following 0.115.3 (16 November), 0.115.4 (18 November) and 0.115.5 (21 November), continuing a near-daily release cadence. The PyPI project page now lists the repository as github.com/koda-ai-studio/agent-bom with documentation at koda-ai-studio.github.io/agent-bom, indicating the project moved from the msaad00 personal namespace to a Koda AI Studio organisation (a github.com/agent-bom/agent-bom URL also appears in search results). The description now claims coverage of 15 package ecosystems with OSV/GHSA enrichment, container image and IaC scanning, cloud asset inventory, secrets and runtime checks, non-human identity discovery, and output in SARIF, CycloneDX, SPDX, OCSF, HTML, graph, JSON and ZIP evidence bundles. Per-version changelogs were not readable in this run.",
+          "source": "https://pypi.org/project/agent-bom"
+        },
         {
           "date": "2026-11-08",
           "type": "Release",
@@ -1432,7 +1494,15 @@
       "pricing_confidence": "None",
       "best_fit_for": "Complementing static SBOM/AIBOM with runtime truth of which models and agents actually execute",
       "sources": "https://www.oligo.security/|https://www.businesswire.com/news/home/20260804840699/en/OLIGO-Security-Crosses-$140M-in-Total-Funding-with-$60M-Round-to-Stop-AI-Driven-Attacks",
-      "last_verified": "2026-11-02"
+      "last_verified": "2026-11-30",
+      "recent_updates": [
+        {
+          "date": "2026-08-04",
+          "type": "Feature launch",
+          "summary": "Oligo Security announced a $60M funding round (reported by Globes, SecurityWeek, BankInfoSecurity and BusinessWire on 4 and 5 August 2026), positioning the raise around extending its runtime security platform to AI agents and countering AI-speed attacks; the company claims 300 percent revenue growth. Recorded although it predates the window because the row had no recent_updates entry. No Oligo product announcements dated 16 to 30 November 2026 were found.",
+          "source": "https://www.businesswire.com/news/home/20260804840699/en/"
+        }
+      ]
     },
     {
       "tool": "Prompt Security (SentinelOne)",
@@ -1579,8 +1649,14 @@
       "pricing_confidence": "Low",
       "best_fit_for": "Existing Checkmarx One customers who want SBOM export and AI asset inventory from the same SCA scans without adding a separate SBOM tool",
       "sources": "https://checkmarx.com/product/sbom/|https://checkmarx.com/solutions/ai-supply-chain-security/|https://vmblog.com/news/checkmarx-delivers-complete-ai-asset-visibility-and-governance-for-the-software-supply-chain-closing-the-shadow-ai-gap/|https://github.com/Checkmarx/ast-cli/blob/main/internal/commands/result.go|https://checkmarx.com/blog/sbom-how-to-create-one-using-checkmarx-sca/|https://checkmarx.com/solutions/checkmarx-mcp/|https://checkmarx.com/packaging/|https://docs.checkmarx.com/en/34965-388392-checkmarx-one-sbom-reports.html",
-      "last_verified": "2026-10-26",
+      "last_verified": "2026-11-30",
       "recent_updates": [
+        {
+          "date": "2026-11-29",
+          "type": "Release",
+          "summary": "Checkmarx One multi-tenant version 3.71 (features dated GA 22 and 29 November 2026) extends SCA Exploitable Path reachability analysis to transitive dependencies for JavaScript, C#, Java and Python with a configurable transitive depth (1 to 5, default 2), and adds SCA Post-Scan Risk Detection that surfaces newly published CVEs against a project's latest scan without rescanning. The AI asset risk evaluation tab now shows an error indicator when an AI asset's risk scan failed or was not eligible, and Risk Orchestration gains bulk AI triage and remediation. Engine Pack 9.8.0 adds detection for Java4Shell (CVE-2026-114938). Vendor release notes; no SBOM export changes were listed in the readable portion.",
+          "source": "https://docs.checkmarx.com/en/34965-281369-multi-tenant-current.html"
+        },
         {
           "date": "2026-10-15",
           "type": "Feature launch",
@@ -1616,8 +1692,14 @@
       "pricing_confidence": "None",
       "best_fit_for": "Veracode SCA customers who need CycloneDX/SPDX SBOMs from existing policy scans or container images and prefer a single AST vendor over a dedicated SBOM manager",
       "sources": "https://docs.veracode.com/r/Generate_an_SBOM_with_the_REST_API|https://docs.veracode.com/r/veracode_sbom|https://docs.veracode.com/r/veracode_scan|https://docs.veracode.com/r/Supply_chain_management_and_SBOMs|https://docs.veracode.com/updates/r/Veracode_CLI_Updates|https://www.businesswire.com/news/home/20260128773416/en/Veracode-Releases-Platform-Enhancements-as-Software-Supply-Chain-Attacks-Surge",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-11-30",
       "recent_updates": [
+        {
+          "date": "2026-11-26",
+          "type": "Release",
+          "summary": "Veracode SCA agent v3.8.127 (26 November 2026) addresses the Java4Shell vulnerability in the agent; v3.8.126 (16 November 2026) upgraded the agent's Java runtime and internal libraries. Neither release changes existing agent-based scans or SBOM output. The GitHub Workflow Integration v2.2.4 (19 November 2026) fixes scan status parsing in the uploadandscan action, patches a PHP vulnerability in the default SCM packaging image and reduces GitHub API calls. Veracode also gave advance notice (25 November) of a 30 November Jira Cloud backend migration from Atlassian Connect to Atlassian Forge. Vendor release notes.",
+          "source": "https://docs.veracode.com/updates/r/c_all_sca"
+        },
         {
           "date": "2026-11-05",
           "type": "Release",
