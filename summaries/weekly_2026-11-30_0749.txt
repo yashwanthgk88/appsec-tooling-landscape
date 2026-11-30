@@ -1,0 +1,57 @@
+Subject: AppSec tooling landscape weekly update 2026-11-30: 0 new tools, 78 updates
+Run: weekly sweep, window 2026-11-16 to 2026-11-30, run started 2026-11-30 07:49 IST
+Headline: 247 tools tracked, 0 new tools (5 regular rows added for tools that were missing from the workbook), 55 tool rows updated with 78 dated updates, 187 unchanged (45 checked with no change, 72 could not be verified, 71 not reached this run).
+
+New tools added:
+None
+Note: no new company or product launched, open-sourced or first funded in the window met the test. Five regular rows (not new entrants) were added because last week flagged them as missing: StepSecurity (SCA, Harden-Runner and Secure Registry, $20M Series A on 18 Nov), Kingfisher (Secret Scanning, MongoDB open-source secrets scanner with live validation), AWS Threat Designer (Threat Modeling, AWS Labs sample app), OWASP AppSec Agent (Threat Modeling, OWASP Lab project) and OpenAI Codex Security (Platforms and ASPM, research preview). Anthropic Claude Code Security is still missing and goes first next week. Rejected candidates: Vero Security ($11M seed, 25 to 27 Nov, no AppSec product page found), Q.security (post-quantum, not AppSec), Metano (AI agent security at work, not SAST), sbom-tools (undated launch, worth a regular row later).
+
+AI maturity changes:
+None
+Wording added with the level unchanged on eight rows: GitHub Advanced Security (secret scanning on demand inside Copilot security review, public preview), HCL AppScan (AI DAST without a customer AI provider), Semgrep (Guardian reporting public beta, ChatGPT and Codex plugin), OX Security (OX Radar), DefectDojo Pro (Sensei threat modeling from PDFs), Aikido (Deep Review from coding agents), Checkmarx One (Bulk AI Triage GA), Pixee (6.0 architecture-aware triage, backfilled).
+
+Notable updates:
+GitGuardian, Secret Scanning, 2026-11-25: pricing change, NHI Governance is now on every plan; Free covers up to 500 vaulted secrets with no time limit, Growth up to 5,000 secrets and 5,000 identities. 27 Nov adds multiple collaborators per incident and Confluence page-version scanning.
+Checkmarx One 3.71, SAST, SCA, Secret Scanning and SBOM, 2026-11-29: GA of Bulk AI Triage and Remediation, Exploitable Path for transitive dependencies, Post-Scan Risk Detection and Custom States for Secret Detection. Dates are the vendor-scheduled GA dates, which had passed with no delay notice when read.
+HCL AppScan on Cloud, SAST, SCA, Secret Scanning and Platforms, 2026-11-24 and 2026-11-29: DAST engine 10.13.0 scans MCP servers automatically and adds AI-driven login; AI SAST is now default-on for UI scans, RapidFix extends to DAST findings, AI DAST no longer needs a customer AI provider, SPDX 2.3 SBOM import for SCA scans.
+GitHub Advanced Security, Platforms and ASPM, 2026-11-16 to 2026-11-23: bulk start of AI Scan for up to 20 repositories (public preview), secret scanning on demand inside Copilot security review for developers and agents (public preview, metered in AI credits), fewer Slack credential false positives.
+Semgrep, SAST, SCA, Secret Scanning and Platforms, week of 2026-11-16: plugin for ChatGPT and Codex over the hosted MCP server, Guardian reporting in public beta, npm private registries for all orgs, advisories grouped by threat. The 2 Nov seat-minimum cut from 10 to 3 seats was backfilled on the Secrets row.
+OX Security, Platforms and ASPM, 2026-11-18: OX Radar and Response Center launched with AI-generated exploit checks and a public feed covering npm, PyPI, AI skills and MCP servers (vendor claim).
+Mend.io, Platforms and ASPM, 2026-11-17: HeroDevs Never-Ending Support integrated into Mend SCA and Renovate so CVEs with no upstream patch get a fix and a pull request.
+CodeRabbit, SAST, 2026-11-28: pricing change, one Carrot usage credit pegged at 1 USD with published usage estimates; CLI v0.9.7 (24 Nov) brings Verify to the terminal.
+Aikido Security, SAST and Secret Scanning, 2026-11-23: Deep Review runs from an AI coding assistant through the Aikido MCP server and can approve pull requests; iOS pentesting added.
+Socket, SCA, 2026-11-16 to 2026-11-19: malware scanning extended to Terraform, HCL and CMake files, wider Java reachability, Socket Basics 3.5.0, SBOM export fixes.
+DefectDojo Pro, Platforms and ASPM, 2026-11-13 to 2026-11-24: five releases with EU Cyber Resilience Act report templates, CISA KEV and EPSS for self-hosted, Sensei AI threat modeling from PDF design documents, 3D asset map (beta).
+Snyk, SAST, SCA and SBOM, 2026-11-17 to 2026-11-23: Snyk Studio ships inside the CLI as one package, CLI v1.1309.0, public API for the ignore-sources setting, Latin-1 and Windows-1252 files scanned from 1 Dec.
+GitLab 19.6, SCA, SBOM and Security Requirements, 2026-11-19: malware rule in merge request approval policies, dependency scanning profiles, per-tool MCP governance (beta), vulnerability due dates; now recorded on the rows that missed it last week.
+ArmorCode, Security Requirements, 2026-11-12 (backfilled): integration with OpenAI Daybreak Defense Factory, built on Codex Security, for AI validation and patch proposals.
+Veracode, SAST, SCA, Secret Scanning and SBOM, 2026-11-24 to 2026-11-26: CLI v2.57.0 adds "veracode fix static", SCA agent v3.8.127 fixes Java4Shell, Jira Cloud integration moves to Atlassian Forge on 30 Nov.
+Also recorded: Sonatype IQ 209.2 to 209.4 maintenance; OWASP Dependency-Track v4.14.7; FOSSA extended C/C++; Endor Labs November notes; Cycode Strong Performer in the Forrester Wave Agentic Development Security Tools Q4 2026 (vendor claim); agent-bom 0.115.6 and its move to the Koda AI Studio GitHub org; Requirement Yogi security updates; Secure Code Warrior MCP access. The Torq acquisition of Jit (19 May 2026) was added to the two Jit rows that did not yet carry it. Backfilled older items: Pixee 6.0, Legit VibeGuard 2.0, Contrast CVE Shield and IDC MarketScape DAST Leader, Oligo $60M raise, Black Duck FedRAMP Marketplace, Mend AI scan history, OWASP Cornucopia Companion Edition, Tidal Cyber MCP Server, IriusRisk 4.54 and Agentic JeffAI, AWS Security Agent Kiro power and Claude Code plugin. No acquisitions or shutdowns dated inside the window were found.
+
+Other updates recorded:
+All dated updates per category, including the ones listed above: SAST 13, SCA 15, Secret Scanning 8, SBOM and AI BOM 13, Threat Modeling 6, Security Requirements 6, Platforms and ASPM 17.
+The same news item is counted once on each row it applies to. 54 of the 78 entries are dated inside the window; the rest are older items that earlier runs had missed, recorded with their real dates.
+
+Checked with no change:
+SAST 3, SCA 5, Secret Scanning 11, SBOM and AI BOM 3, Threat Modeling 8, Security Requirements 6, Platforms and ASPM 9
+
+Could not be verified this run:
+72 rows had no dated vendor page in the window that could be read:
+SAST (13): Jit; GitHub Advanced Security / CodeQL; Bearer; OpenText Fortify; Opengrep; SonarQube; Mobb; Contrast Security; Kodem; ZeroPath; Amplify Security; Nullify; Corgea
+SCA (14): Black Duck SCA; GitHub Dependabot; OpenText Fortify SCA; AIR; Arnica; Scantist; Xygeni; SafeDep; Konvu; Kusari; Lineaje; Grype; Trivy; Google OSV-Scanner
+Secret Scanning (4): Betterleaks; Gitleaks; Cycode Secrets Detection; detect-secrets
+SBOM and AI BOM (5): OpenText Core SCA; GitHub SBOM export; HCL AppScan SBOM; Anchore Enterprise; Lineaje
+Threat Modeling (13): Devici; ThreatModeler Nexus; MITRE ATLAS; Threat Canvas; Threat Composer; Red Hat agentic-threat-modeling; STRIDE GPT; Threagile; Oplane; Seezo; DevArmor; Aptori; Aribot
+Security Requirements (16): Tromzo; Devici; SD Elements; ThreatModeler Nexus; RequirementONE; Remy Security; Conviso; Kondukto; LLM prompt-based requirements generation; OWASP DSOMM; Seezo; Aptori; Jama Connect; OWASP SecurityRAT; OpenCRE; SAMMY
+Platforms and ASPM (7): Mobb; ArmorCode; Cycode; GitLab Ultimate; OpenText Application Security; Snyk AI Security Platform; Phoenix Security
+A further 71 rows were not reached before the web search allowance ran out:
+SAST 8, SCA 3, Secret Scanning 5, SBOM and AI BOM 24, Threat Modeling 11, Security Requirements 1, Platforms and ASPM 19.
+They keep their old check date and go first next week. Names are in CHANGELOG.md under 2026-11-30.
+Main reasons: the seven category agents share one allowance of 200 web searches per run and each was capped at 32 searches and 32 page fetches; pages can only be fetched after a search returns them, so vendor sites that do not surface in search (Devici, ThreatModeler, Mobb, SD Elements docs) could not be opened; GitHub changelog label pages rendered empty; and GitHub API access for repositories other than this one is not enabled for the scheduled session, so open-source release checks depended on PyPI, docs sites and search results.
+
+Where to look:
+Sheet tabs changed: Feature Updates (now 593 dated rows), SAST, SCA, Secret Scanning, SBOM & AI BOM, Threat Modeling, Security Requirements, Platforms & ASPM, AI Capabilities, Scoring Matrix, Executive Summary (totals moved from 242 to 247 tools; AI maturity GA 164, Beta or Preview 13, Marketing claim 15, None 55). New Entrants tab unchanged.
+Commit: https://github.com/yashwanthgk88/appsec-tooling-landscape/commit/1852753ab23af6bcd3d415732fb4eb898e19bf0a
+Workbook: https://github.com/yashwanthgk88/appsec-tooling-landscape/blob/main/AppSec_Tooling_Landscape_2026.xlsx
+
+Email to yashwanth.k@gds.ey.com was not sent: no Gmail or Outlook mail tool is connected in this session. The summary was delivered through the run notification with the workbook and this file attached.
