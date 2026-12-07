@@ -9,7 +9,7 @@
       "type": "Commercial",
       "deployment": "Hybrid (SaaS standard; on-site/on-prem deployment offered for US and Canadian federal editions)",
       "languages_coverage": "8,000+ requirements mapped to 100+ frameworks: PCI DSS, NIST 800-53, ISO 27001, SOC 2, HIPAA, NIST SSDF, NIST CSF 2.0 (compliance reports added Aug 2026), OWASP ASVS 5.0 (content for all three levels added in release 2026.8.2, 29 Aug 2026), OWASP Top 10 (2025), CWE, GDPR, EU CRA (countermeasures and weaknesses expanded in 2026.8.2), ANSI/ISA 62443 (four regulations added Aug 2026), NIST SP 800-218A and OWASP Agentic Skills Top 10 (AI content), MITRE EMB3D (threat library), Australian ISM, BSI, FDA, HDS, SAP security baseline (ABAP, Java, HANA, BTP). Tech stacks: survey-driven profiles covering web, mobile, cloud (AWS/Azure/GCP), containers, APIs, embedded, hardware/firmware, SaaS/COTS, AI/ML systems",
-      "key_features": "Survey/questionnaire-driven requirement generation from application profile and architecture|Deterministic requirements engine with 8,000+ requirements and fortnightly content updates|Traceability: push requirements as tasks to Jira (incl. OAuth and comment sync), Azure DevOps (OAuth 2.0 via Microsoft Entra ID, documented in 2026.11.1/2026.11.2, Nov 2026; custom application and project property placeholders in field mappings), GitHub, GitLab with status sync|Verification mapping: SAST/DAST validation incl. ZeroPath AI SAST (ZeroPath integration documented as beta with a '/zp-code-scan-verification-validation' workflow prompt in 2026.11.2) and CI hooks (Jenkins, GitHub Actions, GitLab CI); scan report uploads accept listed file types up to a 16 MB default limit (documented in 2026.10.1, 10 Oct 2026)|Agentic AI Workflow: MCP tools and workflow prompts (survey, generate, apply, verify staged handoff; skill-file generation; Devici threat model sync) enabled by default since 2026.8.2; dedicated Workflow Prompts documentation on managing, creating and securing prompts (2026.11.2)|MCP server OAuth sign-in: SaaS administrators can enable OAuth for the MCP server and users connect Claude Code, GitHub Copilot in VS Code, GitHub Copilot CLI (2026.11.2) and ChatGPT Codex with OAuth (release 2026.10.1, 10 Oct 2026)|Import of Devici threat models as project-specific countermeasures (since 2026.6.1)|Compliance reporting and audit-ready evidence (vendor claims 50-70% audit-prep reduction); Executive Overview Dashboards export the global activity log as CSV with a content column (2026.11.2)|Activity log records note and comment text for Countermeasure Details, Verification Notes and Project Settings, with a prefix marking agent-written entries (2026.11.2)|Just-in-Time Training (JITT) attached to requirements",
+      "key_features": "Survey/questionnaire-driven requirement generation from application profile and architecture|Deterministic requirements engine with 8,000+ requirements and fortnightly content updates|Traceability: push requirements as tasks to Jira (incl. OAuth and comment sync), Azure DevOps (OAuth 2.0 via Microsoft Entra ID, documented in 2026.11.1/2026.11.2, Nov 2026; custom application and project property placeholders in field mappings), GitHub, GitLab with status sync|Verification mapping: SAST/DAST validation incl. ZeroPath AI SAST (ZeroPath integration documented as beta with a '/zp-code-scan-verification-validation' workflow prompt in 2026.11.2) and CI hooks (Jenkins, GitHub Actions, GitLab CI); scan report uploads accept listed file types up to a 16 MB default limit (documented in 2026.10.1, 10 Oct 2026)|Agentic AI Workflow: MCP tools and workflow prompts (survey, generate, apply, verify staged handoff; skill-file generation; Devici threat model sync) enabled by default since 2026.8.2; dedicated Workflow Prompts documentation on managing, creating and securing prompts (2026.11.2)|MCP server OAuth sign-in: SaaS administrators can enable OAuth for the MCP server and users connect Claude Code, GitHub Copilot in VS Code, GitHub Copilot CLI (2026.11.2) and ChatGPT Codex with OAuth (release 2026.10.1, 10 Oct 2026)|Import of Devici threat models as project-specific countermeasures (since 2026.6.1)|Compliance reporting and audit-ready evidence (vendor claims 50-70% audit-prep reduction); Executive Overview Dashboards export the global activity log as CSV with a content column (2026.11.2)|Activity log records note and comment text for Countermeasure Details, Verification Notes and Project Settings, with a prefix marking agent-written entries (2026.11.2)|Just-in-Time Training (JITT) attached to requirements|Project Risk Scores page showing Inherent, Current and Projected risk scores per project (documented in 2026.12.1, Dec 2026)|Remote Integration Agent: 'workers' sync option and request timeout settings (documented in 2026.12.1, Dec 2026)",
       "ai_capabilities": {
         "ai_generated_requirements": "Requirements are deterministic (library-driven), not LLM-generated; architecture-to-requirements via survey and via Devici OTM import; agentic workflow can drive the survey and apply countermeasures through MCP",
         "ai_assistant_over_standards": "Navigator: built-in AI assistant answering security/regulatory questions in context of a requirement (beta July 2024; Navigator v7 model default since 2026.6.3; disabled by default on AI Services deployments with a disclaimer since 2026.2.1)",
@@ -28,9 +28,15 @@
       "indicative_cost_usd": "Enterprise 'starting at $75K annually' (vendor pricing page, North America); federal editions custom",
       "pricing_confidence": "High",
       "best_fit_for": "Large regulated enterprises needing auditable, deterministic requirements pushed into Jira/ADO with compliance evidence; organizations governing AI coding agents with a policy layer",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-07",
       "sources": "https://www.securitycompass.com/sdelements/|https://www.securitycompass.com/sdelements/pricing/|https://docs.sdelements.com/master/guide/docs/whatsnew.html|https://www.helpnetsecurity.com/2026/02/20/security-compass-sd-elements-for-agentic-ai-workflow/|https://www.businesswire.com/news/home/20240710201204/en/Security-Compass-Expands-Industry-Leading-AI-Security-Content-and-Introduces-AI-Powered-Navigator-Beta|https://www.securitycompass.com/sdelements/navigator/",
       "recent_updates": [
+        {
+          "date": "2026-12-07",
+          "type": "Release",
+          "summary": "SD Elements 2026.12.1 is the newest entry on the 'What's new' page (release date not shown on that page; verified 7 Dec 2026). It adds a Project Risk Scores page with Inherent, Current and Projected scores, plus a 'workers' sync option and request timeout settings for the Remote Integration Agent. GA or preview status is not stated.",
+          "source": "https://docs.sdelements.com/master/guide/docs/whatsnew.html"
+        },
         {
           "date": "2026-11-23",
           "type": "Release",
@@ -110,7 +116,7 @@
       "indicative_cost_usd": "Not publicly disclosed; AWS Marketplace listing exists (private offers)",
       "pricing_confidence": "Low",
       "best_fit_for": "Teams that want requirements derived from an architecture-level threat model with strong Jira/ADO round-trip",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "sources": "https://www.iriusrisk.com/threat-modeling-platform|https://www.iriusrisk.com/documentation/use-our-ai-assistant-jeff|https://www.iriusrisk.com/documentation/countermeasures|https://aws.amazon.com/marketplace/pp/prodview-lw45ujzidwkf2"
     },
     {
@@ -121,18 +127,18 @@
       "type": "Commercial",
       "deployment": "SaaS (on-prem historically offered; FedRAMP Moderate authorization achieved via Knox Systems partnership, announced 16 Sept 2026)",
       "languages_coverage": "3,500+ security requirements, 1,500+ threats, 3,000+ components, 180+ compliance frameworks incl. NIST, ISO 27001, PCI DSS, HIPAA, DORA, EU AI Act; methodologies STRIDE, PASTA, CSA MAESTRO; app, cloud/hybrid, OT, automotive, medical devices",
-      "key_features": "Secure Design Graph as single source of truth for components-threats-controls-compliance|Requirements/controls generated from model and exported to ticketing|Multi-agent automation (System Mapping, Graph, Reporting agents)|Audit-ready compliance reporting|Integrations with diagram/EA tools, CI/CD, cloud|NexusAI: AI threat modelling partner inside Nexus that creates threat models from natural language, diagrams and documentation, surfaces threats, security requirements and risks with AI recommendations, and detects architecture changes to propose threat model updates for human review (launched 20 Oct 2026; GA/preview status and pricing not stated, vendor claim)",
+      "key_features": "Secure Design Graph as single source of truth for components-threats-controls-compliance|Requirements/controls generated from model and exported to ticketing|Multi-agent automation (System Mapping, Graph, Reporting agents)|Audit-ready compliance reporting|Integrations with diagram/EA tools, CI/CD, cloud|NexusAI: AI threat modelling partner inside Nexus that creates threat models from natural language, diagrams and documentation, surfaces threats, security requirements and risks with AI recommendations, and detects architecture changes to propose threat model updates for human review (launched 20 Oct 2026; GA/preview status and pricing not stated, vendor claim)|Wiz Integration Network connector (certified, 2 Dec 2026): read-only ingestion of Wiz configuration findings that sets mapped security requirements to Implemented or Open and updates their threats (vendor claim; GA or beta status not stated)|ThreatModeler MCP Server: reviews each code change (pull request or commit) against the system threat model, flags changes needing a fresh security review and returns the relevant threat, security requirement and mitigation to AI coding tools and CI/CD (vendor page; availability and pricing not stated)",
       "ai_capabilities": {
         "ai_generated_requirements": "System Mapping Agent builds models from docs, diagrams, IaC, code; Graph Agent enriches controls; requirements derive from graph; NexusAI (launched 20 Oct 2026) generates threat models from natural language, diagrams, documentation and application context and surfaces security requirements and risks with AI-generated recommendations (vendor claim)",
         "ai_assistant_over_standards": "Not specifically described",
-        "ai_mapping_findings_to_requirements": "Not described",
+        "ai_mapping_findings_to_requirements": "Wiz configuration findings update the status of the security requirements mapped in each threat model (Implemented or Open) through the Wiz Integration Network connector (vendor blog, 2 Dec 2026); the mapping is described as a read-only data connection, not an LLM feature. No scanner-finding-to-requirement AI mapping described otherwise",
         "automated_design_review": "Yes, agentic secure design control plane (GA 26 June 2026); NexusAI adds architectural change detection that proposes threat model updates for human review (launched 20 Oct 2026; availability tier not stated)",
-        "agent_mcp_integration": "MCP server for AI coding tools and agentic workflows",
+        "agent_mcp_integration": "ThreatModeler MCP Server for AI coding tools and agentic workflows: supports Claude Code, Cursor, VS Code with Copilot and Windsurf, plus GitHub, GitLab, Azure DevOps and Jenkins; reviews each code change against the threat model and returns the threat, security requirement and mitigation; bring-your-own frontier model (Claude, ChatGPT and others); OAuth, RBAC, SSO/SAML and audit trail listed; GA or beta status and release date not stated on the vendor page (verified 7 Dec 2026)",
         "model_used": "Bring Your Own AI model supported (vendor site)"
       },
       "ai_maturity": "GA (Nexus GA announced 26 June 2026)",
       "ai_verified_source": "https://www.helpnetsecurity.com/2026/06/26/threatmodeler-introduces-nexus-to-automate-threat-modeling-with-ai-governance/",
-      "integrations": "Ticketing (Jira, ADO), diagram and EA tools, CI/CD, cloud platforms (AWS/Azure/GCP), IDEs, MCP",
+      "integrations": "Ticketing (Jira, ADO), diagram and EA tools, CI/CD, cloud platforms (AWS/Azure/GCP), IDEs, MCP; Wiz (certified Wiz Integration Network partner, read-only findings import, 2 Dec 2026); MCP Server clients listed on vendor page: Claude Code, Cursor, VS Code with Copilot, Windsurf; GitHub, GitLab, Azure DevOps, Jenkins",
       "sectors_reference_customers": "Global financial services firm at scale (50% threat-modelling effort reduction claim); US federal agencies via FedRAMP Moderate authorization (Sept 2026)",
       "analyst_position": "Established threat-modelling automation vendor; Nexus is a 2026 repositioning as agentic secure design platform; acquired IriusRisk in Jan 2026 (Invictus Growth Partners majority owner), making the combined company the category leader in threat-modelling automation",
       "cons_known_gaps": "Requirements are a by-product of threat models; weak fit for questionnaire-only requirement programs|Pricing undisclosed|Rebrand to threatmodeler.ai in 2026 creates documentation churn|Independent validation of agent accuracy not available|NexusAI launch coverage (20 Oct 2026) does not state GA or preview status, pricing, model or data-handling details",
@@ -140,9 +146,15 @@
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "Enterprises with cloud/OT/product-security scope wanting requirements bound to a governed design graph",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-07",
       "sources": "https://www.threatmodeler.ai/platform|https://www.helpnetsecurity.com/2026/06/26/threatmodeler-introduces-nexus-to-automate-threat-modeling-with-ai-governance/|https://www.threatmodeler.ai/resources/white-paper/2026-buyers-guide",
       "recent_updates": [
+        {
+          "date": "2026-12-02",
+          "type": "Feature launch",
+          "summary": "ThreatModeler Nexus became a certified partner in the Wiz Integration Network (vendor blog, 2 Dec 2026). A read-only connection reads Wiz configuration findings and updates the status (Implemented or Open) of the security requirements mapped in each threat model and their threats. GA or beta status and pricing are not stated; existing joint customers are told to contact their Customer Success Manager for setup (vendor claim).",
+          "source": "https://www.threatmodeler.ai/resources/blog/wiz-integration"
+        },
         {
           "date": "2026-10-20",
           "type": "Feature launch",
@@ -222,7 +234,7 @@
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "Pairing a requirements tool with JIT training and AI code-provenance governance",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "sources": "https://www.securecodewarrior.com/|https://www.helpnetsecurity.com/2026/03/17/secure-code-warrior-trust-agent-ai-governance/|https://www.helpnetsecurity.com/2025/09/25/secure-code-warrior-trust-agent-ai/|https://www.securecodewarrior.com/events-webinars/threat-modelling-with-ai-turning-every-developer-into-a-threat-modeler|https://www.securecodewarrior.com/community/blog|https://www.securecodewarrior.com/blog/securing-the-future-of-software-why-secure-code-warrior-and-knowbe4-are-joining-forces",
       "recent_updates": [
         {
@@ -580,7 +592,7 @@
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "Closing the loop from requirements to verified findings at enterprise scale",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "sources": "https://www.armorcode.com/platform",
       "recent_updates": [
         {
@@ -656,14 +668,34 @@
       "ai_verified_source": "https://checkmarx.com/press-releases/checkmarx-acquires-tromzo-to-launch-new-era-of-application-security/",
       "integrations": "Jira, SCM, scanners",
       "sectors_reference_customers": "Not publicly disclosed",
-      "analyst_position": "Acquired by Checkmarx (press release 9 Dec 2025); Tromzo reasoning engine is being folded into Checkmarx One and the Checkmarx Assist agent family rather than continuing as a standalone product",
+      "analyst_position": "Acquired by Checkmarx (press release 9 Dec 2025); Tromzo reasoning engine is being folded into Checkmarx One and the Checkmarx Assist agent family rather than continuing as a standalone product; Checkmarx One agentic relaunch with Triage Assist and Remediation Assist (16 Mar 2026) and the vendor's Dec 2026 'Latest innovations' page (which lists a Checkmarx MCP Server, Developer Assist and GPT Astra in Fusion SAST GA on 1 Dec 2026) do not name Tromzo, so the Tromzo brand appears fully absorbed (verified 7 Dec 2026)",
       "cons_known_gaps": "Acquired by Checkmarx Dec 2025; standalone product being absorbed into Checkmarx One and Checkmarx Assist agents|No requirements features|No standalone public docs reachable (tromzo.com redirects to checkmarx.com)",
       "pricing_model": "Unknown",
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "Existing Checkmarx One customers; not a standalone option any more",
-      "last_verified": "2026-11-09",
-      "sources": "https://www.tromzo.com/|https://checkmarx.com/company/press-releases/"
+      "last_verified": "2026-12-07",
+      "sources": "https://www.tromzo.com/|https://checkmarx.com/company/press-releases/",
+      "recent_updates": [
+        {
+          "date": "2026-12-01",
+          "type": "Feature GA",
+          "summary": "Checkmarx's 'Latest innovations' page lists OpenAI GPT Astra as a generally available frontier model option in Checkmarx Fusion SAST with per-scan model selection in Checkmarx One (1 Dec 2026). Fusion scans consume Checkmarx Credits priced per line of code per model, with budget guardrails; results are scored in Checkmarx One ASPM. This is a SAST-side change and touches the former Tromzo ASPM scope only through scoring; Tromzo is not mentioned (vendor claim).",
+          "source": "https://checkmarx.com/latest-innovations/"
+        },
+        {
+          "date": "2026-03-16",
+          "type": "Feature launch",
+          "summary": "Checkmarx unveiled a redesigned Checkmarx One with Triage Assist and Remediation Assist agents, AI Supply Chain Security, AI SAST and DAST for AI (coverage dated 16 to 17 Mar 2026). The agents are available in Checkmarx One Enterprise Edition and as add-ons for Essentials and Professional; GA or preview labels are not used and Tromzo is not named in the coverage. (backfilled, outside the window)",
+          "source": "https://sdtimes.com/ai/checkmarx-unveils-appsec-platform-for-the-age-of-agentic-development/"
+        },
+        {
+          "date": "2025-12-09",
+          "type": "Acquisition",
+          "summary": "Checkmarx announced the acquisition of Tromzo (press release dated 8 to 9 Dec 2025). Tromzo's technology and engineering team join Checkmarx One, and Tromzo's reasoning engine was to power new Checkmarx Assist agents from early 2026. Terms not disclosed. (backfilled, outside the window)",
+          "source": "https://checkmarx.com/press-releases/checkmarx-acquires-tromzo-to-launch-new-era-of-application-security/"
+        }
+      ]
     },
     {
       "tool": "Jama Connect (general RM with security/cybersecurity use)",
@@ -906,13 +938,13 @@
       "ai_verified_source": "https://www.primesec.ai/resources/prime-security-is-now-ga",
       "integrations": "GitHub, GitLab, Azure DevOps, Jira, Linear, Confluence, Google Drive, OneDrive, Terraform, Cursor, Claude Code, Codex, MCP, AWS Marketplace",
       "sectors_reference_customers": "Named customers on vendor site: ThoughtSpot, PayPal, Oscar, Qualtrics, MX, Redox, Yext; customers report 4-5x review capacity (vendor claim)",
-      "analyst_position": "Exited stealth 9 Oct 2024; GA 16 June 2025; Series A of $20M led by Scale Venture Partners announced 9 Dec 2025; Europe 2025 Startup Spotlight award; no analyst placement found",
+      "analyst_position": "Exited stealth 9 Oct 2024; GA 16 June 2025; Series A of $20M led by Scale Venture Partners announced 9 Dec 2025; Europe 2025 Startup Spotlight award; no analyst placement found; platform expanded beyond design review to AI code review, coding guardrails, supply chain security and continuous white-box pentesting (press release 3 Aug 2026, Black Hat USA), so the vendor now positions as a product security platform rather than a design-review point tool",
       "cons_known_gaps": "Early-stage vendor (Series A)|No public list pricing; consumption-based model makes cost forecasting harder|No compliance requirement library comparable to SD Elements or IriusRisk|Model and data-handling details not disclosed|SaaS only, on-prem not offered|Independent validation of design-review accuracy not available",
       "pricing_model": "Consumption-based subscription (vendor states pricing is tied to code volume rather than seats, Sept 2026); AWS Marketplace private offers",
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "Low",
       "best_fit_for": "Watchlist; evaluate alongside Seezo",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "sources": "https://www.primesecurity.ai/|https://news.crunchbase.com/cybersecurity/solid-startup-venture-funding-growth-h1-2026/|https://www.upstartsmedia.com/p/rising-in-cyber-2026-breakdown",
       "recent_updates": [
         {
@@ -920,6 +952,12 @@
           "type": "Pricing change",
           "summary": "Vendor blog post 'Code Volume Diverged From Headcount. Pricing Must Follow' states Prime prices its product on consumption rather than per seat, arguing seat-based AppSec pricing no longer tracks AI-generated code volume (vendor claim; no list price published).",
           "source": "https://www.primesec.ai/resources/code-volume-headcount-appsec-pricing"
+        },
+        {
+          "date": "2026-08-03",
+          "type": "Feature launch",
+          "summary": "Prime Security announced an expanded platform described as a new operating model for product security, timed with Black Hat USA 2026 (press release dated 3 Aug 2026). Listed capabilities: autonomous design reviews, AI security code reviews, AI coding guardrails, risk-focused software supply chain security and continuous white-box pentesting, all built on a shared model of each product's architecture. GA or preview status and pricing not stated; named customers PayPal, Bumble, Qualtrics, MX and ThoughtSpot (vendor claim). (backfilled, outside the window)",
+          "source": "https://www.einpresswire.com/article/930637655?promo=4400"
         }
       ]
     },

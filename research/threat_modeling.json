@@ -22,7 +22,7 @@
       "indicative_cost_usd": "Not publicly disclosed; enterprise deals commonly reported in the mid five to six figures per year (unverified)",
       "pricing_confidence": "Low",
       "best_fit_for": "Regulated enterprises wanting library-driven, compliance-mapped threat models with an AI on-ramp; teams already on IriusRisk Community",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "sources": "https://www.iriusrisk.com/ai-threat-modeling | https://www.iriusrisk.com/documentation/use-our-ai-assistant-jeff | https://www.iriusrisk.com/threat-modeling-platform | https://siliconangle.com/2026/01/08/threatmodeler-acquires-competing-threat-modeling-startup-iriusrisk/ | https://www.gartner.com/reviews/market/threat-modeling-automation | https://www.iriusrisk.com/resources-blog/product-release-4-54 | https://www.iriusrisk.com/resources-blog/ai-development-incoming-smarter-jeffai-haven-rag-and-scalable-ai-infrastructure",
       "recent_updates": [
         {
@@ -47,11 +47,11 @@
       "type": "Commercial",
       "deployment": "SaaS (ThreatModeler Nexus FedRAMP Moderate authorised, Sept 2026, Knox-sponsored) / On-prem and private cloud historically offered (confirm current availability with vendor)",
       "languages_coverage": "Diagrams and EA imports, IaC (Terraform, CloudFormation, Azure Resource Manager via IaC-Assist), live cloud accounts (AWS, Azure, GCP via CloudModeler), documents, natural language via MCP-connected AI assistants",
-      "key_features": "Agentic platform with System Mapping, Graph and Reporting agents over a 'Secure Design Graph' | STRIDE, PASTA and CSA MAESTRO for agentic systems | Control mapping to NIST, ISO 27001, PCI DSS, HIPAA, DORA, EU AI Act; claims 180+ frameworks | CloudModeler live import and threat-drift tracking for AWS/Azure/GCP | IaC-Assist analyses Terraform/CloudFormation/ARM in the IDE | ThreatModeler MCP server for GitHub, IDEs and AI assistants | NexusAI (launched 20 Oct 2026, vendor claim): threat model creation from natural language, diagrams, documentation and application context, AI-generated threat and requirement recommendations, and architectural-change detection that proposes threat model updates for human review",
+      "key_features": "Agentic platform with System Mapping, Graph and Reporting agents over a 'Secure Design Graph' | STRIDE, PASTA and CSA MAESTRO for agentic systems | Control mapping to NIST, ISO 27001, PCI DSS, HIPAA, DORA, EU AI Act; claims 180+ frameworks | CloudModeler live import and threat-drift tracking for AWS/Azure/GCP | IaC-Assist analyses Terraform/CloudFormation/ARM in the IDE | ThreatModeler MCP server for GitHub, IDEs and AI assistants | NexusAI (launched 20 Oct 2026, vendor claim): threat model creation from natural language, diagrams, documentation and application context, AI-generated threat and requirement recommendations, and architectural-change detection that proposes threat model updates for human review | Wiz integration (2 Dec 2026, vendor claim): Wiz configuration findings verify security requirements in the threat model, with curated policy mappings, 24-hour or on-demand sync, and an audit record of the finding behind each status change | Legacy ThreatModeler 7.5 customers get a vendor-managed free upgrade to Nexus (version 26.1, GA 22 Jun 2026) with unchanged licensing; 'Countermeasure' is relabelled 'Security Requirement'",
       "ai_capabilities": "AI-generated threat model from documents, diagrams, IaC and cloud context (System Mapping Agent; NexusAI, launched Oct 2026, adds natural-language and documentation inputs, vendor claim) | AI assistant for threats and mitigations (Graph Agent enrichment, Reporting Agent; NexusAI AI-generated recommendations) | LLM-based diagram creation (system map generated from inputs) | AI threat libraries for AI/agentic systems (MAESTRO support, EU AI Act mapping) | Agent/MCP integration (ThreatModeler MCP Server, GA per product pages) | Continuous maintenance: NexusAI detects architectural changes and proposes threat model updates for human review (vendor claim, Oct 2026) | Model used: not publicly disclosed; BYO-LLM not documented | On-prem AI option: not publicly disclosed",
       "ai_maturity": "GA (Nexus agents and MCP server are marketed as shipping; independent validation of agent quality limited to 1 Gartner PI review)",
       "ai_verified_source": "https://www.threatmodeler.ai/products/cloudmodeler",
-      "integrations": "Jira and ticketing, CI/CD, GitHub, IDEs, diagram and EA import, AWS/Azure/GCP connectors, MCP server, REST API",
+      "integrations": "Jira and ticketing, CI/CD, GitHub, IDEs, diagram and EA import, AWS/Azure/GCP connectors, MCP server, REST API, Wiz (certified Wiz Integration Network partner since 2 Dec 2026: read-only sync of Wiz configuration findings that sets security requirement status in threat models, vendor claim), HashiCorp Terraform (partner blog)",
       "sectors_reference_customers": "Deloitte, Dollar General, IBM Security, Santander, Raiffeisen Bank International, Medtronic, KPMG, Athenahealth, 74 Software (per vendor site); US federal via FedRAMP",
       "analyst_position": "Gartner Peer Insights: 5.0/5 (1 review); raised $60M from Invictus (2024); acquired IriusRisk Jan 2026; no MQ/Wave",
       "cons_known_gaps": "Post-merger portfolio overlap with IriusRisk; consolidation plan not published | Product pages are marketing-heavy; IaC-Assist and deployment specifics moved behind sales | LLM provider, data handling and on-prem AI not disclosed | Very thin public review base (1 Gartner PI review) | Historically premium enterprise pricing with per-model/per-user structures (Devici explicitly markets against this)",
@@ -59,9 +59,15 @@
       "indicative_cost_usd": "Not publicly disclosed; enterprise deals typically six figures per year (unverified)",
       "pricing_confidence": "Low",
       "best_fit_for": "Large enterprises and US federal agencies needing cloud-native, portfolio-scale threat modeling with FedRAMP and MCP-driven automation",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-07",
       "sources": "https://www.threatmodeler.ai/ | https://www.threatmodeler.ai/products/cloudmodeler | https://www.threatmodeler.ai/platform | https://siliconangle.com/2026/01/08/threatmodeler-acquires-competing-threat-modeling-startup-iriusrisk/ | https://finance.yahoo.com/news/threatmodeler-raises-60-million-invictus-133000790.html",
       "recent_updates": [
+        {
+          "date": "2026-12-02",
+          "type": "Feature launch",
+          "summary": "ThreatModeler Nexus became a certified partner in the Wiz Integration Network (WIN). A read-only Wiz connection pulls configuration findings and maps them to the security requirements in each threat model: a requirement is marked Implemented when all linked Wiz findings pass and returns to Open when any fail, with the Wiz finding recorded on each status change. Curated Wiz-policy-to-requirement mappings are provided and can be edited; sync runs every 24 hours or on demand; only configuration findings are supported at launch (vendor claim). GA or preview status and pricing not stated.",
+          "source": "https://www.threatmodeler.ai/resources/blog/wiz-integration"
+        },
         {
           "date": "2026-10-20",
           "type": "Feature launch",
@@ -84,11 +90,11 @@
       "type": "Commercial",
       "deployment": "SaaS / On-prem (self-managed) - on-prem historically offered; confirm current terms",
       "languages_coverage": "Questionnaires/surveys (primary), imported threat models (Devici, diagrams), code repository scans, natural language questions to Navigator, agent queries via MCP",
-      "key_features": "Survey-driven generation of security requirements (8,000+ pre-built) | 100+ compliance frameworks incl. PCI DSS, NIST 800-53, ISO 27001, SOC 2, HIPAA, OWASP | Just-in-Time Training | Jira/ADO push and CI/CD gating | Devici integration for diagrammatic threat models | ZeroPath AI SAST validation loop (per vendor page) | Release 2026.10.1 (release notes dated 2026-10-10) added CJIS and GovRAMP countermeasures and compliance reports, Canadian ITSP.10.033 controls, countermeasures and a compliance report, more specific IEC 62443 countermeasures and requirements, and new components including macOS, FreeRTOS and Next.js",
-      "ai_capabilities": "AI-generated threat model from diagram/code: no (requirements are rule-derived; Devici supplies AI diagram generation) | AI assistant for threats and mitigations: Navigator answers requirement, control and regulatory questions in context | LLM-based diagram creation: no (via Devici) | AI threat libraries for AI/ML/LLM/agentic systems: content for AI-generated code and agentic workflows; 'SD Elements for Agentic AI Workflow' released 2026-02-19, documented from release 2026.8.1 as a four-stage prompt pipeline (Survey, Generate, Apply, Verify) with /generate-security-skill-files (SKILL.md generation), /verify-with-scanner and /generate-issue-tracker-tasks prompts; release 2026.10.1 reorganised AI Security content to separate LLM use cases, fine-tuning and training, and role-based from role-agnostic content | Agent/MCP: SD Elements MCP Server lets Copilot, Cursor, Claude query requirements while coding; /sync-devici-threat-model workflow prompt imports Devici threat models into SD Elements projects (release 2026.9.1; needs the devici and zeropath features enabled); release 2026.10.1 (release notes dated 2026-10-10) added OAuth sign-in for the MCP Server so users connect by signing in to SD Elements instead of using an API key (Claude, GitHub Copilot in VS Code and ChatGPT Codex; SaaS customers only, off by default), an 'Allow MCP server access' global permission granted by default to roles that can create API keys, and admin and user MCP OAuth setup guides; releases 2026.10.2 (2026-10-24) and 2026.11.1 (2026-11-07) list no documented changes | Model used: not publicly disclosed | On-prem AI: not disclosed",
+      "key_features": "Survey-driven generation of security requirements (8,000+ pre-built) | 100+ compliance frameworks incl. PCI DSS, NIST 800-53, ISO 27001, SOC 2, HIPAA, OWASP | Just-in-Time Training | Jira/ADO push and CI/CD gating | Devici integration for diagrammatic threat models | ZeroPath AI SAST validation loop (per vendor page; ZeroPath setup pages and verification prompt marked beta in release 2026.11.2) | Release 2026.10.1 (release notes dated 2026-10-10) added CJIS and GovRAMP countermeasures and compliance reports, Canadian ITSP.10.033 controls, countermeasures and a compliance report, more specific IEC 62443 countermeasures and requirements, and new components including macOS, FreeRTOS and Next.js | Release 2026.11.2 (2026-11-21) added feature-flagged Project Risk Scores (Inherent, Current and Projected), Workflow Prompt Management in the Library, activity logging of task notes, verification notes and survey comments with CSV export, Azure DevOps OAuth via Microsoft Entra ID, and new compliance reports and AI security content for agentic applications, AISVS and MCP",
+      "ai_capabilities": "AI-generated threat model from diagram/code: no (requirements are rule-derived; Devici supplies AI diagram generation) | AI assistant for threats and mitigations: Navigator answers requirement, control and regulatory questions in context | LLM-based diagram creation: no (via Devici) | AI threat libraries for AI/ML/LLM/agentic systems: content for AI-generated code and agentic workflows; 'SD Elements for Agentic AI Workflow' released 2026-02-19, documented from release 2026.8.1 as a four-stage prompt pipeline (Survey, Generate, Apply, Verify) with /generate-security-skill-files (SKILL.md generation), /verify-with-scanner and /generate-issue-tracker-tasks prompts; release 2026.10.1 reorganised AI Security content to separate LLM use cases, fine-tuning and training, and role-based from role-agnostic content; release 2026.11.2 added AI security content for agentic applications, AISVS and MCP | Agent/MCP: SD Elements MCP Server lets Copilot, Cursor, Claude query requirements while coding; /sync-devici-threat-model workflow prompt imports Devici threat models into SD Elements projects (release 2026.9.1; needs the devici and zeropath features enabled); release 2026.10.1 (release notes dated 2026-10-10) added OAuth sign-in for the MCP Server so users connect by signing in to SD Elements instead of using an API key (Claude, GitHub Copilot in VS Code and ChatGPT Codex; SaaS customers only, off by default), an 'Allow MCP server access' global permission granted by default to roles that can create API keys, and admin and user MCP OAuth setup guides; release 2026.11.1 (2026-11-07) listed no changes; release 2026.11.2 (2026-11-21) added Workflow Prompt Management (admins enable, disable, duplicate and create custom workflow prompts and expose them as slash commands, with a Workflow Prompt Security guide on who can read or change prompts and auditing), MCP Server OAuth for three more clients including GitHub Copilot CLI, agent-prefixed activity-log entries for notes and comments written through MCP, and a beta ZeroPath /zp-code-scan-verification-validation prompt; release 2026.12.1 (scheduled 2026-12-19 per release notes) is to let administrators manage built-in workflow prompts | Model used: not publicly disclosed | On-prem AI: not disclosed",
       "ai_maturity": "GA (Navigator and MCP server marketed as available; Agentic AI Workflow launched Feb 2026)",
       "ai_verified_source": "https://www.securitycompass.com/sdelements/navigator/",
-      "integrations": "Jira, GitHub, GitLab, Azure DevOps, Jenkins, GitHub Actions, GitLab CI, Copilot, Claude (Claude Code), Cursor, ChatGPT Codex (via MCP OAuth, release 2026.10.1), REST API, Devici, Splunk",
+      "integrations": "Jira, GitHub, GitLab, Azure DevOps (personal access token or OAuth 2.0 via Microsoft Entra ID from release 2026.11.2), Jenkins, GitHub Actions, GitLab CI, Copilot (GitHub Copilot in VS Code, and GitHub Copilot CLI OAuth from release 2026.11.2), Claude (Claude Code), Cursor, ChatGPT Codex (via MCP OAuth, release 2026.10.1), REST API, Devici, Splunk, ZeroPath (beta, release 2026.11.2), Remote Integration Agent for on-prem issue trackers (multi-connection sync and request timeouts in 2026.12.1, scheduled 2026-12-19)",
       "sectors_reference_customers": "Banking (top-3 North American bank cut new-app findings 51%), healthcare, government, ISVs; 'hundreds of development teams'",
       "analyst_position": "Gartner Peer Insights: 4.7/5 (29 reviews), highest review volume in the Threat Modeling Automation market",
       "cons_known_gaps": "Requirements-centric, not attack-scenario or attack-path modelling | Survey fatigue and content maintenance overhead at scale | Two products (SD Elements + Devici) to license and integrate after the 2025 acquisition | LLM provider and AI data handling undisclosed | Premium enterprise pricing",
@@ -96,9 +102,15 @@
       "indicative_cost_usd": "Not publicly disclosed; enterprise deals commonly six figures per year (unverified)",
       "pricing_confidence": "Low",
       "best_fit_for": "Compliance-driven organisations that need traceable security requirements and audit evidence, and want agents to consume them via MCP",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "sources": "https://www.securitycompass.com/sdelements/ | https://www.securitycompass.com/sdelements/navigator/ | https://docs.sdelements.com/release/latest/guide/docs/whatsnew.html | https://finance.yahoo.com/news/security-compass-releases-solution-address-133000786.html | https://www.gartner.com/reviews/market/threat-modeling-automation/vendor/security-compass/product/sd-elements",
       "recent_updates": [
+        {
+          "date": "2026-11-21",
+          "type": "Release",
+          "summary": "SD Elements release 2026.11.2 (release notes dated 2026-11-21) added OAuth 2.0 (Microsoft Entra ID) sign-in for the Azure DevOps integration ahead of the planned retirement of personal access tokens, Workflow Prompt Management in the Library for creating, editing, enabling and securing custom prompts and turning them into slash commands, MCP Server OAuth sign-in for three more AI clients including GitHub Copilot CLI, activity-log entries for task notes, verification notes and survey comments with MCP-written entries carrying an agent prefix and a content column in CSV exports, feature-flagged Project Risk Scores (Inherent, Current, Projected), ZeroPath integration pages and a /zp-code-scan-verification-validation prompt marked beta, and new compliance reports plus AI security content for agentic applications, AISVS and MCP. Release 2026.12.1 is listed in the release notes with a date of 2026-12-19, so it is not yet shipped as of this check.",
+          "source": "https://docs.sdelements.com/master/guide/docs/release_notes/"
+        },
         {
           "date": "2026-11-07",
           "type": "Release",
@@ -158,10 +170,10 @@
       "type": "Commercial (free access for OWASP members via 2024 partnership)",
       "deployment": "SaaS / self-hosted option per vendor; Docker-based code-analysis runner keeps source in customer infrastructure",
       "languages_coverage": "Natural language descriptions, documentation, architecture diagrams (AI interpretation of existing images), IaC, source code repositories via CI/CD runner (GitHub Actions, GitLab CI, Jenkins, Azure DevOps, CircleCI, Bitbucket)",
-      "key_features": "AI generation of complete threat models in seconds from text, IaC, diagram or code | Risk templates for LLMs, agentic systems and AI-generated code | Compliance alignment to NIST SSDF, ISO 27001, PCI DSS, HIPAA, OWASP | Jira and Azure DevOps work-item push | ThreatCanvas Projects for portfolio grouping (Oct 2025) | Built-in threat modeling training",
-      "ai_capabilities": "AI-generated threat model from description, diagram, IaC and code repo (code-repo feature launched 2026-01-13) | AI assistant for threats and mitigations: yes | LLM-based diagram creation: yes | AI threat libraries for LLM/agentic systems: yes (dedicated templates) | Agent/MCP: API and MCP for agent workflows and CI/CD; SecureFlag MCP Server (Sept 2026) generates ThreatCanvas threat models from user stories inside Claude Code and Codex and links findings to training labs | Model: BYO-LLM credentials supported (Anthropic, Azure OpenAI, OpenAI, Gemini) | On-prem AI: code never leaves infrastructure; only architectural descriptions sent; BYO-LLM allows customer-controlled endpoints",
+      "key_features": "AI generation of complete threat models in seconds from text, IaC, diagram or code | Risk templates for LLMs, agentic systems and AI-generated code | Compliance alignment to NIST SSDF, ISO 27001, PCI DSS, HIPAA, OWASP | Jira and Azure DevOps work-item push | ThreatCanvas Projects for portfolio grouping (Oct 2025) | Built-in threat modeling training | ThreatCanvas 3.0 (18 Nov 2026): rebuilt UI, auto-recognised components, nested trust boundaries, styled and multiple connections, sticky notes, list and Kanban threat views, comments with @mentions, request-review and approve-or-return workflow with recorded approvers, Library with Threats, Controls, Components and Risk templates tabs, custom node fields; Sandbox workspace slated for Dec 2026 | SecureFlag Knowledge Base API (1 Dec 2026) maps tickets, feature descriptions and findings to training labs and articles",
+      "ai_capabilities": "AI-generated threat model from description, diagram, IaC and code repo (code-repo feature launched 2026-01-13) | AI assistant for threats and mitigations: yes; in ThreatCanvas 3.0 (18 Nov 2026) the assistant asks clarifying questions when a system description is ambiguous instead of filling gaps (vendor claim) | LLM-based diagram creation: yes | AI threat libraries for LLM/agentic systems: yes (dedicated templates) | Agent/MCP: API and MCP for agent workflows and CI/CD; SecureFlag MCP Server (Sept 2026) generates ThreatCanvas threat models from user stories inside Claude Code and Codex and links findings to training labs; with ThreatCanvas 3.0 it also generates models for a project or feature from the codebase or design information, updates models incrementally after architectural changes and answers questions about threats and controls, sending only the derived architecture description, not source code | Model: BYO-LLM credentials supported (Anthropic, Azure OpenAI, OpenAI, Gemini) | On-prem AI: code never leaves infrastructure; only architectural descriptions sent; BYO-LLM allows customer-controlled endpoints",
       "ai_maturity": "GA",
-      "ai_verified_source": "https://blog.secureflag.com/2026/01/13/code-repo-to-threatcanvas/",
+      "ai_verified_source": "https://blog.secureflag.com/2026/11/18/threatcanvas-3-threat-modeling-sdlc/",
       "integrations": "Jira (Atlassian Marketplace app), Azure DevOps, GitHub Actions, GitLab CI, Jenkins, CircleCI, Bitbucket Pipelines, SecureFlag MCP Server (Claude Code, Codex and other MCP clients), API, AWS Marketplace listing",
       "sectors_reference_customers": "OWASP membership benefit; Gartner PI reviewers from $1B-10B services firms; named logos not disclosed",
       "analyst_position": "Gartner Peer Insights: 5.0/5 (2 reviews, Dec 2025)",
@@ -170,9 +182,21 @@
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "Low",
       "best_fit_for": "Teams that want AI-first, code-to-threat-model automation with their own LLM keys and existing SecureFlag training",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-12-07",
       "sources": "https://www.secureflag.com/threat-modeling/ | https://blog.secureflag.com/2026/01/13/code-repo-to-threatcanvas/ | https://owasp.github.io/blog/2024/05/30/secureflag-threatcanvas-member-benefit | https://www.gartner.com/reviews/market/threat-modeling-automation/vendor/secureflag/product/threat-canvas | https://www.securecodewarrior.com/article/threat-modeling-with-ai-turning-every-developer-into-a-threat-modeler",
       "recent_updates": [
+        {
+          "date": "2026-12-01",
+          "type": "Feature launch",
+          "summary": "SecureFlag released the Knowledge Base API, available to SecureFlag customers via an API token. It takes text such as a feature description, ticket, code change or vulnerability finding, identifies the security risks and returns matching hands-on labs and Knowledge Base articles for developer tools. The post positions it beside ThreatCanvas rather than as a ThreatCanvas feature. Pricing not stated.",
+          "source": "https://blog.secureflag.com/2026/12/01/knowledge-base-kbs-api/"
+        },
+        {
+          "date": "2026-11-18",
+          "type": "Release",
+          "summary": "ThreatCanvas 3.0 shipped to all customers (backfilled, outside the window). It brings a rebuilt UI with recent and starred items, auto-recognised components with icons, styled and multiple connections, nested trust boundaries, sticky notes, list and Kanban threat views, comments with @mentions, a request-review and approve-or-return workflow with recorded approvers, a Library section with Threats, Controls, Components and Risk templates tabs, custom node fields, and an AI assistant that asks clarifying questions instead of filling gaps. Via the SecureFlag MCP Server, Claude Code and Codex can generate and incrementally update ThreatCanvas models from a codebase; only the derived architecture description is sent (vendor claim). A Sandbox workspace is slated for December 2026. Pricing not stated.",
+          "source": "https://blog.secureflag.com/2026/11/18/threatcanvas-3-threat-modeling-sdlc/"
+        },
         {
           "date": "2026-09-15",
           "type": "Feature launch",
@@ -224,7 +248,7 @@
       "indicative_cost_usd": "$0",
       "pricing_confidence": "High",
       "best_fit_for": "Teams needing a free, auditable diagram-based tool with Git-native storage and Cornucopia gameplay",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "sources": "https://github.com/owasp/threat-dragon/releases | https://owasp.org/www-project-threat-dragon/ | https://github.com/OWASP/threat-dragon"
     },
     {
@@ -289,9 +313,9 @@
       "type": "Open source (MIT)",
       "deployment": "Desktop / self-hosted (pip CLI, Streamlit web UI, Docker) / hosted MCP at mcp.stridegpt.ai",
       "languages_coverage": "Natural language app descriptions, architecture diagram images (multimodal), GitHub and GitHub Enterprise repositories (agentic codebase analysis), DFD editing",
-      "key_features": "STRIDE threat model with subsystem analysis | Attack trees (Mermaid), DREAD scoring, Gherkin test cases | MITRE ATT&CK and ATLAS mapping | OWASP LLM Top 10 and Agentic (ASI) threat support | Markdown/JSON/SARIF/HTML output | Operationalisation guide for enterprise | v0.20.0: checkpoint resumption of interrupted repo analyses, evidence-verified report_threat tool, per-phase token accounting, subsystem outcome tracking",
-      "ai_capabilities": "AI-generated threat model from description, image and code repo: yes | AI assistant for threats and mitigations: yes | LLM-based diagram creation: DFD generation | AI threat libraries for LLM/agentic: OWASP LLM Top 10 and ASI mapping, ATLAS | Agent/MCP: mcp-stride-gpt exposes 8 tools (framework, mitigations, DREAD, attack trees, tests, report, coverage, repo analysis guide) for Claude Code/Desktop and generic MCP clients | Model: BYO-LLM across OpenAI, Anthropic, Google, Mistral, Groq, DeepSeek, OpenRouter (added v0.20.0), LiteLLM, LM Studio | On-prem AI: yes via LM Studio/local models | Agentic CLI: /analyze command autonomously explores a codebase and produces a STRIDE threat model, with checkpoint resume and per-phase token accounting since v0.20.0",
-      "ai_maturity": "GA for an OSS project (v0.20.0, 2026-09-26); no vendor support",
+      "key_features": "STRIDE threat model with subsystem analysis | Attack trees (Mermaid), DREAD scoring, Gherkin test cases | MITRE ATT&CK and ATLAS mapping | OWASP LLM Top 10 and Agentic (ASI) threat support | Markdown/JSON/SARIF/HTML output | Operationalisation guide for enterprise | v0.20.0: checkpoint resumption of interrupted repo analyses, evidence-verified report_threat tool, per-phase token accounting, subsystem outcome tracking | v0.21.0 (2026-11-07): planner splits the codebase into deployable services, per-subsystem LLM and tool-call budgets, stable threat IDs linked from synthesis, retries on rate limits and server errors, partial-run marking, supply-chain hardening (minimum dependency versions, lockfile skips releases under 5 days old)",
+      "ai_capabilities": "AI-generated threat model from description, image and code repo: yes | AI assistant for threats and mitigations: yes | LLM-based diagram creation: DFD generation | AI threat libraries for LLM/agentic: OWASP LLM Top 10 and ASI mapping, ATLAS | Agent/MCP: mcp-stride-gpt exposes 8 tools (framework, mitigations, DREAD, attack trees, tests, report, coverage, repo analysis guide) for Claude Code/Desktop and generic MCP clients; package depends on litellm[mcp] since v0.21.0 | Model: BYO-LLM across OpenAI, Anthropic (Claude Sonnet 5.5 and Haiku 5.5 as of v0.21.0), Google, Mistral, Groq, DeepSeek, OpenRouter (added v0.20.0), LiteLLM, LM Studio; unused Anthropic and Groq SDKs removed from web extras in v0.21.0 | On-prem AI: yes via LM Studio/local models | Agentic CLI: /analyze command autonomously explores a codebase and produces a STRIDE threat model, with checkpoint resume and per-phase token accounting since v0.20.0 and per-subsystem budgets, stable threat IDs and partial-run marking since v0.21.0",
+      "ai_maturity": "GA for an OSS project (v0.21.0, 2026-11-07); no vendor support",
       "ai_verified_source": "https://github.com/mrwadams/stride-gpt",
       "integrations": "GitHub, MCP clients, other MCP servers (Terraform, Kubernetes, AWS, Docker Hub); no Jira/ADO",
       "sectors_reference_customers": "Community; 1.1k stars, 319 forks",
@@ -301,9 +325,15 @@
       "indicative_cost_usd": "$0 plus LLM tokens",
       "pricing_confidence": "High",
       "best_fit_for": "AppSec teams prototyping AI-assisted STRIDE, or as a reference implementation for an internal BYO-LLM tool",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-12-07",
       "sources": "https://github.com/mrwadams/stride-gpt | https://github.com/mrwadams/stride-gpt/releases | https://github.com/mrwadams/mcp-stride-gpt | https://pypi.org/project/stride-gpt/",
       "recent_updates": [
+        {
+          "date": "2026-11-07",
+          "type": "Release",
+          "summary": "STRIDE GPT 0.21.0 was published to PyPI (backfilled, outside the window). It fixes clean installs by depending on litellm[mcp] and smoke-testing releases in an empty environment, makes the planner split a codebase into deployable services with LLM and tool-call caps applied per subsystem, marks stopped subsystems as unfinished and the run as partial, gives each threat a stable ID linked from synthesis, retries rate limits and server errors, rejects resume checkpoints from other directories, swaps in Claude Sonnet 5.5 and Haiku 5.5, restores DeepSeek planning, raises minimum versions on nine dependencies and skips lockfile releases under five days old. Checkpoints from 0.20 cannot be resumed.",
+          "source": "https://pypi.org/project/stride-gpt/"
+        },
         {
           "date": "2026-09-26",
           "type": "Release",
@@ -839,7 +869,7 @@
       "indicative_cost_usd": "$0",
       "pricing_confidence": "High",
       "best_fit_for": "Threat library for AI-system models and red-team scenario mapping",
-      "last_verified": "2026-11-02",
+      "last_verified": "2026-12-07",
       "sources": "https://atlas.mitre.org/ | https://github.com/mrwadams/stride-gpt"
     },
     {
@@ -1009,7 +1039,7 @@
       "indicative_cost_usd": "Free; self-hosting infrastructure and LLM token costs only",
       "pricing_confidence": "High",
       "best_fit_for": "Teams wanting a free, self-hosted, AI-assisted successor to Threat Dragon with TM-BOM portability; pilots and internal accelerators; not yet for regulated client delivery",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "sources": "https://www.precogly.org/ | https://github.com/precogly/precogly | https://github.com/OWASP/Precogly | https://precogly.github.io/precogly/concepts/threat-model-as-code/",
       "recent_updates": [
         {

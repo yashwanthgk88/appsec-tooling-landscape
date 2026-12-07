@@ -362,13 +362,13 @@
       "type": "Commercial (CLI is open source, service is SaaS)",
       "deployment": "SaaS (multi-region incl. EU/AU); Snyk CLI local; broker for private repos",
       "languages_coverage": "snyk sbom: all Snyk-supported package managers (Maven, Gradle, npm, Yarn, pip, Go, NuGet, etc.) plus unmanaged C/C++; containers via snyk container sbom | snyk aibom: Python, Java, JavaScript, Go source projects; detects models, agents, tools, MCP clients/servers",
-      "key_features": "snyk sbom: CycloneDX 1.4/1.5/1.6 (JSON/XML), SPDX 2.3 JSON; Enterprise plan only | snyk sbom test: scan a third-party SBOM for vulnerabilities | Reachability and fix advice, Snyk Risk Score, EPSS | VEX: limited (ignore policies exportable; formal CycloneDX VEX export unverified) | AI-BOM upload to org (--upload) for inventory | Regulatory: EO 14028 and CRA marketing; no formal element-level compliance report",
+      "key_features": "snyk sbom: CycloneDX 1.4/1.5/1.6 (JSON/XML), SPDX 2.3 JSON; Enterprise plan only | snyk sbom test: scan a third-party SBOM for vulnerabilities | Reachability and fix advice, Snyk Risk Score, EPSS | VEX: limited (ignore policies exportable; formal CycloneDX VEX export unverified) | AI-BOM upload to org (--upload) for inventory | Regulatory: EO 14028 and CRA marketing; no formal element-level compliance report | Evo Dependency Firewall (open preview from 7 Dec 2026): registry proxy for npm, PyPI, Go and NuGet that blocks malicious packages at install time and quarantines new releases with cool-down periods (vendor claim) | CBOM Agentic Toolkit (Snyk Labs experiment, Dec 2026): cryptography inventory through a coding agent skill, no GA status",
       "ai_capabilities": "AI BOM / ML-BOM generation: GA (snyk aibom, CycloneDX 1.6 JSON, HTML view; models, agents, tools, MCP client-server chains) | AI model file scanning: no | AI license/provenance: model card and licence metadata included where available | AI-assisted enrichment/VEX: Snyk Agent Fix and DeepCode AI for remediation; VEX generation not AI-based | Natural-language query: Snyk MCP server exposes scans to coding agents; Evo MCP Server (Sept 2026) lets any MCP client ask about the AI asset inventory, connections and policies | MCP/agent integration: GA MCP server; Evo MCP Server for AI asset and policy management (vendor claim, product updates page 2026-09-18); experimental 'snyk studio' command for AI coding tools (CLI v1.1307.4)",
       "ai_maturity": "GA",
       "ai_verified_source": "https://docs.snyk.io/developer-tools/snyk-cli/commands/aibom.md",
-      "integrations": "GitHub, GitLab, Bitbucket, Azure Repos, Jenkins, CircleCI, Jira, IDEs, Docker Hub, ECR/ACR/GCR, Artifactory/Nexus, ServiceNow",
+      "integrations": "GitHub, GitLab, Bitbucket, Azure Repos, Jenkins, CircleCI, Jira, IDEs, Docker Hub, ECR/ACR/GCR, Artifactory/Nexus, ServiceNow; Evo Dependency Firewall proxy for package managers, CI/CD and upstream of JFrog Artifactory or Sonatype Nexus (open preview, Dec 2026)",
       "sectors_reference_customers": "Large developer-centric enterprises across FS, retail, tech (Snyk cites Salesforce, Atlassian historically)",
-      "analyst_position": "Gartner MQ SSCS June 2026: participation confirmed on Gartner Peer Insights market listing; quadrant position not confirmed via public press release (unverified). Leader in Gartner AST MQ 2025",
+      "analyst_position": "Leader, 2026 Gartner Magic Quadrant for Application Security Testing (dated 2026-11-30, per Snyk blog 2026-12-01); Leader, Forrester Wave Agentic Development Security Tools Q4 2026 (per Snyk, Nov 2026); Gartner MQ SSCS June 2026: participation confirmed on Gartner Peer Insights market listing; quadrant position not confirmed via public press release (unverified). Leader in Gartner AST MQ 2025",
       "cons_known_gaps": [
         "SBOM export gated to Enterprise plan",
         "AI-BOM limited to four languages and source-level heuristics; no dataset or runtime discovery",
@@ -382,8 +382,26 @@
       "pricing_confidence": "Medium",
       "best_fit_for": "Developer-first enterprises on Snyk wanting a GA, code-level AI-BOM that maps MCP dependencies",
       "sources": "https://docs.snyk.io/developer-tools/snyk-cli/commands/aibom.md|https://docs.snyk.io/developer-tools/snyk-cli/commands/sbom|https://labs.snyk.io/resources/mcps-snyk-ai-bom/|https://labs.snyk.io/resources/aibom-cli-snyk/",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "recent_updates": [
+        {
+          "date": "2026-12-04",
+          "type": "Feature launch",
+          "summary": "Snyk Labs published a CBOM Agentic Toolkit, described as an experiment, that inventories cryptography via a coding agent skill (Claude Code named) with scan, explore and simulate-compromise steps. Snyk Code also adds a rule flagging public-key algorithms NSA lists as post-quantum migration targets. No GA or preview label given (vendor claim).",
+          "source": "https://snyk.io/blog/nsa-post-quantum-cryptography-inventory-cbom/"
+        },
+        {
+          "date": "2026-12-01",
+          "type": "Feature launch",
+          "summary": "Analyst placement: Snyk named a Leader in the 2026 Gartner Magic Quadrant for Application Security Testing (reported via the 2026 Gartner MQ for AST, dated 2026-11-30). The post describes Evo AI-SPM as producing a continuously updated AI-BOM of models, agents, skills and MCP servers (vendor claim).",
+          "source": "https://snyk.io/blog/snyk-named-leader-2026-gartner-magic-quadrant-application-security-testing/"
+        },
+        {
+          "date": "2026-12-01",
+          "type": "Feature launch",
+          "summary": "Evo Dependency Firewall opens in open preview on 2026-12-07 at Black Hat Europe. It is a secure registry proxy for npm, PyPI, Go and NuGet that blocks packages Snyk rates malicious at install time, quarantines new releases with configurable cool-down periods, and can sit upstream of Artifactory or Nexus. No pricing given. Not an SBOM feature; recorded as adjacent supply chain capability (vendor claim).",
+          "source": "https://snyk.io/blog/evo-dependency-firewall-open-preview/"
+        },
         {
           "date": "2026-11-19",
           "type": "Release",
@@ -395,6 +413,12 @@
           "type": "Feature launch",
           "summary": "Snyk Studio (the agentic development security / MCP companion) now installs through the Snyk CLI and uses CLI version numbers, so administrators can pin builds; Snyk states that Studio and the Snyk CLI now ship together as one self-contained package. Vendor update note dated 17 November 2026.",
           "source": "https://updates.snyk.io/"
+        },
+        {
+          "date": "2026-11-04",
+          "type": "Feature launch",
+          "summary": "Analyst placement (backfilled, outside the window): Snyk named a Leader in The Forrester Wave: Agentic Development Security Tools, Q4 2026, with the highest Strategy score per Snyk. The post cites Evo AI-SPM AI-BOM and ADS governance of MCP servers (vendor claim).",
+          "source": "https://snyk.io/blog/snyk-named-leader-forrester-wave-agentic-development-security-tools-q4-2026/"
         },
         {
           "date": "2026-11-02",
@@ -419,30 +443,6 @@
           "type": "Release",
           "summary": "Snyk CLI v1.1308.1: 'snyk test --html' and '--html-file-output' no longer require preview features, project name shown consistently in the snyk test summary, several CVE fixes. No SBOM or AI-BOM changes.",
           "source": "https://updates.snyk.io"
-        },
-        {
-          "date": "2026-10-13",
-          "type": "Feature launch",
-          "summary": "Pending ignore requests are now visible on the Project Issues page with a 'Pending Ignore Request' status and filter, also reported by the issues API; rollout over about two weeks.",
-          "source": "https://updates.snyk.io"
-        },
-        {
-          "date": "2026-10-08",
-          "type": "Release",
-          "summary": "Snyk CLI v1.1308.0 adds HTML report output for 'snyk code test' and 'snyk secrets test', changes the experimental 'snyk agent-scan' command to report risk indicators instead of issue codes, and ships reliability fixes for Maven and Gradle 'snyk sbom' generation and '--print-graph'. No AI-BOM changes; a follow-up v1.1308.1 is listed without an exact date.",
-          "source": "https://updates.snyk.io/"
-        },
-        {
-          "date": "2026-09-23",
-          "type": "Release",
-          "summary": "Snyk CLI v1.1307.4 adds an experimental 'snyk studio' command that sets up Snyk Studio inside supported AI coding tools, adds severity and breakability filter flags for 'snyk fix --agentic', and fixes flag routing for --iac, --docker, --container and --code (published date, page shows '4 days ago' relative to 2026-09-28).",
-          "source": "https://github.com/snyk/cli/releases/tag/v1.1307.4"
-        },
-        {
-          "date": "2026-09-18",
-          "type": "Feature launch",
-          "summary": "Snyk Evo MCP Server is now available: any MCP client (Claude, Codex, Cursor and others) can connect to Evo, Snyk's AI security platform, to query AI assets and their connections, read policies, and create or update policies from inside the agent the developer already uses (vendor claim, Snyk product updates page).",
-          "source": "https://updates.snyk.io/evo-mcp-server-now-available/"
         }
       ]
     },
@@ -460,7 +460,7 @@
       "ai_verified_source": "https://www.blackduck.com/software-composition-analysis-tools/black-duck-sca.html",
       "integrations": "Jenkins, GitHub, GitLab, Azure DevOps, Bamboo, Artifactory, Jira, ServiceNow, Coverity, Polaris, Code Sight IDE; Polaris on-premises SCM support for self-hosted GitHub, GitLab, Azure DevOps Server and Bitbucket (Sep 2026); Claude Code via Signal Agentic Fix (early access, Oct 2026); Polaris container scanning triggered from GitHub Actions, GitLab templates, Jenkins, Bitbucket pipe, ADO extension and CLI (Oct 2026)",
       "sectors_reference_customers": "Automotive, medical devices, FS, semiconductors; Black Duck cites 1,000s of enterprise customers",
-      "analyst_position": "Leader, Gartner MQ Software Supply Chain Security (June 2026); Leader in Forrester SCA Wave (Q4 2024)",
+      "analyst_position": "Leader, 2026 Gartner Magic Quadrant for Application Security Testing (dated 2026-11-30; ninth consecutive year per Black Duck press release 2026-12-04); Leader, Gartner MQ Software Supply Chain Security (June 2026); Leader in Forrester SCA Wave (Q4 2024)",
       "cons_known_gaps": [
         "High cost and heavy administration",
         "Scan performance and false positives on binary analysis",
@@ -473,8 +473,14 @@
       "pricing_confidence": "Low",
       "best_fit_for": "Large enterprises needing binary/firmware SBOMs plus licence compliance and CRA-grade reporting",
       "sources": "https://www.blackduck.com/software-composition-analysis-tools/black-duck-sca.html|https://news.blackduck.com/2026-06-22-Black-Duck-Named-a-Leader-in-the-Inaugural-2026-Gartner-R-Magic-Quadrant-TM-for-Software-Supply-Chain-Security|https://www.blackduck.com/resources/analyst-reports/gartner-magic-quadrant-software-supply-chain-security.html",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "recent_updates": [
+        {
+          "date": "2026-12-04",
+          "type": "Feature launch",
+          "summary": "Analyst placement: Black Duck named a Leader in the 2026 Gartner Magic Quadrant for Application Security Testing for the ninth consecutive year, with its highest placement for ability to execute (reported via the 2026 Gartner MQ for AST, dated 2026-11-30). Separately, Black Duck named Balaji Yelamanchili, formerly Dataminr president and COO, as CEO on 2026-12-03. Neither release mentions SBOM or AI model risk.",
+          "source": "https://news.blackduck.com/2026-12-04-Black-Duck-Named-a-Leader-in-the-2026-Gartner-R-Magic-Quadrant-TM-for-Application-Security-Testing-for-Ninth-Consecutive-Year"
+        },
         {
           "date": "2026-11-11",
           "type": "Feature launch",
@@ -509,13 +515,13 @@
       "type": "Commercial",
       "deployment": "SaaS or self-hosted",
       "languages_coverage": "Any ecosystem in ingested CycloneDX/SPDX; Sonatype Lifecycle generates for Java, JS, Python, Go, .NET, containers; Hugging Face AI models supported as components",
-      "key_features": "Import/generate CycloneDX and SPDX; continuous monitoring of first- and third-party SBOMs | VEX management: review, update analysis state and justification; CycloneDX VEX | Component intelligence for vulnerabilities, legal, malware (Sonatype data) | AIBOM support: inspect AI components and Hugging Face models across SBOMs | Regulatory mapping: DORA, CRA, SEBI, CERT-In, NZISM, NIST SP 800-218, PCI DSS | Repository Firewall blocks malicious packages and models | Nexus Repository Pro+ (announced 14 Oct 2026, 'available today' per vendor): Repository Firewall malware protection and policy enforcement built into the repository, screening open source packages, AI models and MCP servers at request time whether a developer or an AI agent pulls them; Nexus Repository Enterprise edition to follow 'in the coming weeks' (vendor claim)",
+      "key_features": "Import/generate CycloneDX and SPDX; continuous monitoring of first- and third-party SBOMs | VEX management: review, update analysis state and justification; CycloneDX VEX | Component intelligence for vulnerabilities, legal, malware (Sonatype data) | AIBOM support: inspect AI components and Hugging Face models across SBOMs | Regulatory mapping: DORA, CRA, SEBI, CERT-In, NZISM, NIST SP 800-218, PCI DSS | Repository Firewall blocks malicious packages and models | Nexus Repository Pro+ (announced 14 Oct 2026, 'available today' per vendor): Repository Firewall malware protection and policy enforcement built into the repository, screening open source packages, AI models and MCP servers at request time whether a developer or an AI agent pulls them; Nexus Repository Enterprise edition to follow 'in the coming weeks' (vendor claim) | IQ Server 210 (2 Dec 2026): SPDX 3.0.1 SBOMs with custom extensions and SPDX 2.x relationship imports now scan; licence expressions preserved on import and export; Firewall Enterprise for non-Nexus repository managers; Sonatype CLI pre-download policy check",
       "ai_capabilities": "AI BOM / ML-BOM generation: GA (AIBOM ingestion and AI component inspection; Hugging Face model support in Lifecycle) | AI model file scanning (malicious model detection): Sonatype markets malicious AI model blocking in Repository Firewall and, from 14 Oct 2026, in Nexus Repository Pro+ which screens AI models and MCP servers at request time (vendor claim; detection method not detailed) | AI license/provenance: yes (model licence and policy) | AI-assisted enrichment/VEX: Sonatype AI features for prioritisation (marketing) | Natural-language query: unverified | MCP/agent: Sonatype MCP server / Nexus Repository MCP registry features announced 2026 (unverified); Nexus Repository Pro+ screens MCP servers requested by developers or AI agents against policy (Oct 2026, vendor claim)",
       "ai_maturity": "GA",
       "ai_verified_source": "https://www.sonatype.com/products/sbom-manager",
-      "integrations": "Nexus Repository, Artifactory, Jenkins, GitHub, GitLab, Azure DevOps, Jira, IDEs, ServiceNow",
+      "integrations": "Nexus Repository, Artifactory, Jenkins, GitHub, GitLab, Azure DevOps, Jira, IDEs, ServiceNow; Firewall Enterprise for repository managers other than Nexus Repository and GitLab.com groups for AI Developer (IQ Server 210, Dec 2026)",
       "sectors_reference_customers": "FS, government, telecom; Sonatype cites large banks and federal agencies; Awardable on US DoD Platform One Solutions Marketplace (Sep 2026)",
-      "analyst_position": "Leader, Gartner MQ Software Supply Chain Security (June 2026)",
+      "analyst_position": "Leader, 2026 Gartner Magic Quadrant for Software Supply Chain Security (June 2026, per Sonatype press release); listed as a vendor in the 2026 Gartner Magic Quadrant for Application Security Testing (dated 2026-11-30), position not publicly confirmed (unverified)",
       "cons_known_gaps": [
         "Best value only inside the Sonatype platform; standalone SBOM Manager pricing unclear",
         "Binary/firmware analysis limited",
@@ -528,8 +534,14 @@
       "pricing_confidence": "None",
       "best_fit_for": "Enterprises on Nexus/Lifecycle wanting SBOM lifecycle management with regulatory mapping and AI component visibility",
       "sources": "https://www.sonatype.com/products/sbom-manager|https://www.sonatype.com/press-releases/sonatype-named-a-leader-in-the-2026-gartner-magic-quadrant|https://www.sonatype.com/products/open-source-security-dependency-management",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "recent_updates": [
+        {
+          "date": "2026-12-02",
+          "type": "Release",
+          "summary": "Sonatype IQ Server 210 (SBOM Manager release notes are published within IQ Server notes). No SBOM Manager-specific features, but fixes include SPDX 3.0.1 SBOMs with custom extensions now scanning, SPDX 2.x imports with forward and inverse relationships, licence expressions preserved through import and export, PDF export via v2 API, and SBOMs nested in archives. Also: Firewall Enterprise for repository managers other than Nexus Repository, a Sonatype CLI that checks components against IQ policies before download, Hugging Face model revisions ordered chronologically in Version Explorer, Agent P enabled by default for self-hosted AI Developer, PostgreSQL 14 dropped.",
+          "source": "https://help.sonatype.com/en/sonatype-iq-server-210-release-notes.html"
+        },
         {
           "date": "2026-11-25",
           "type": "Release",
@@ -570,7 +582,7 @@
       "ai_verified_source": "https://jfrog.com/blog/jfrog-named-a-leader-in-the-gartner-magic-quadrant/",
       "integrations": "All CI systems, IDEs, Kubernetes, ServiceNow, Jira, Slack, SIEM, GitHub (native integration announced 2025)",
       "sectors_reference_customers": "Majority of Fortune 100 per JFrog; FS, tech, defence",
-      "analyst_position": "Leader, Gartner MQ Software Supply Chain Security (June 2026), highest Ability to Execute",
+      "analyst_position": "Leader, 2026 Gartner Magic Quadrant for Software Supply Chain Security (June 2026, per JFrog); listed as a vendor in the 2026 Gartner Magic Quadrant for Application Security Testing (dated 2026-11-30), position not publicly confirmed (unverified)",
       "cons_known_gaps": [
         "Value depends on Artifactory as the artefact system of record",
         "SBOM export granularity and CycloneDX version currency not clearly documented",
@@ -583,8 +595,14 @@
       "pricing_confidence": "Low",
       "best_fit_for": "Enterprises standardised on Artifactory wanting SBOM, attestations and AI model governance in one control plane",
       "sources": "https://jfrog.com/blog/jfrog-named-a-leader-in-the-gartner-magic-quadrant/|https://jfrog.com/gartner-magic-quadrant/|https://investors.jfrog.com/news/news-details/2026/JFrog-Positioned-as-a-Leader-in-the-First-Gartner-Magic-Quadrant-for-Software-Supply-Chain-Security/default.aspx",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "recent_updates": [
+        {
+          "date": "2026-11-29",
+          "type": "Release",
+          "summary": "Xray 3.160.3 adds scanning of ISO9660 filesystems inside VMDK and raw IMG disk images, adds licence catalog details, and lists secrets under their artifact with SHA256 in the findings API. Patch releases 3.159.8, 3.159.9 (29 Nov) and 3.159.10 (30 Nov) fix build-scan result gaps, Docker pull 403 errors from slow download-blocking checks, and rescans stuck in Pending. No SBOM, VEX or AI Catalog changes.",
+          "source": "https://docs.jfrog.com/releases/docs/xray"
+        },
         {
           "date": "2026-11-07",
           "type": "Release",
@@ -734,7 +752,7 @@
       "ai_verified_source": "https://docs.gitlab.com/user/application_security/dependency_scanning/",
       "integrations": "Native CI; export to Dependency-Track via CI job; Jira",
       "sectors_reference_customers": "GitLab Ultimate customers across public sector and enterprise",
-      "analyst_position": "GitLab listed on Gartner SSCS Peer Insights market; MQ position unverified",
+      "analyst_position": "Leader, 2026 Gartner Magic Quadrant for Application Security Testing (dated 2026-11-30; first placement, per GitLab blog 2026-12-04); Leader, 2026 Gartner MQ for DevSecOps Platforms (June 2026); GitLab listed on Gartner SSCS Peer Insights market; SSCS MQ position unverified",
       "cons_known_gaps": [
         "Ultimate tier required",
         "CycloneDX version emitted not clearly documented; SPDX not produced natively",
@@ -747,8 +765,14 @@
       "pricing_confidence": "Medium",
       "best_fit_for": "GitLab Ultimate shops wanting pipeline-native CycloneDX SBOMs feeding an external manager",
       "sources": "https://docs.gitlab.com/user/application_security/dependency_scanning/|https://docs.gitlab.com/user/application_security/dependency_scanning/dependency_scanning_sbom/",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "recent_updates": [
+        {
+          "date": "2026-12-04",
+          "type": "Feature launch",
+          "summary": "Analyst placement: GitLab named a Leader in the 2026 Gartner Magic Quadrant for Application Security Testing, its first placement in this MQ (reported via the 2026 Gartner MQ for AST, dated 2026-11-30). The blog post describes Duo Agent Platform controls (composite identity, sandboxed CI jobs, approved MCP servers, model allowlists) and does not mention dependency scanning or SBOM.",
+          "source": "https://about.gitlab.com/blog/gitlab-gartner-mq-ast-2026/"
+        },
         {
           "date": "2026-11-19",
           "type": "Release",
@@ -808,7 +832,7 @@
       "pricing_confidence": "None",
       "best_fit_for": "Mend SCA customers wanting AI component discovery and governance inside the existing AppSec platform",
       "sources": "https://www.mend.io/mend-ai/|https://www.mend.io/sbom/|https://www.mend.io/blog/the-vision-behind-mends-recognition/",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "recent_updates": [
         {
           "date": "2026-11-15",
@@ -960,13 +984,19 @@
       "pricing_confidence": "None",
       "best_fit_for": "Enterprises wanting one vendor for SBOM, AIBOM, CBOM management plus hardened OSS supply",
       "sources": "https://finance.yahoo.com/technology/ai/articles/lineaje-recognized-visionary-2026-gartner-154300110.html|https://www.lineaje.com/",
-      "last_verified": "2026-11-02",
+      "last_verified": "2026-12-07",
       "recent_updates": [
         {
           "date": "2026-09-25",
           "type": "Feature launch",
           "summary": "Lineaje announced Frontier Defense as a generally available standalone product: a multi-agent AI engine (nine isolated sandboxes in a Create/Judge/Verify pipeline, gVisor runtime validation) that discovers novel vulnerabilities, validates exploitability, generates verified exploits and compatible patches, and verifies remediation; supports Anthropic, OpenAI, Llama, Gemini, Gemma, OpenRouter and Bedrock models.",
           "source": "https://www.lineaje.com/post/frontier-defense-vulnerable-code-in-verified-patches-out"
+        },
+        {
+          "date": "2026-07-20",
+          "type": "Feature launch",
+          "summary": "Lineaje launched a Continuous Vulnerability Elimination Factory powered by Frontier Defense (backfilled, outside the window; recorded from the press release title and URL only, details unverified, vendor claim).",
+          "source": "https://www.businesswire.com/news/home/20260720631467/en/"
         }
       ]
     },
@@ -1093,7 +1123,7 @@
       "ai_verified_source": "https://www.endorlabs.com/learn/endor-labs-is-a-visionary-in-the-2026-gartner-r-magic-quadrant-tm-for-software-supply-chain-security",
       "integrations": "GitHub, GitLab, Bitbucket, Azure DevOps, Jenkins, CircleCI, Jira, Azure Boards (Azure DevOps Cloud, Nov 2026), IDEs, coding agents via MCP (Cursor, Claude Code, VS Code, Codex, and Grok Build via .cursor/mcp.json, Oct 2026); remediation pull requests on GitHub, GitLab, Azure DevOps and Bitbucket Cloud (Nov 2026)",
       "sectors_reference_customers": "Noma Security lists Endor Labs as a customer; Endor cites FS and tech customers (names not disclosed here)",
-      "analyst_position": "Visionary, Gartner MQ Software Supply Chain Security (June 2026)",
+      "analyst_position": "Challenger, 2026 Gartner Magic Quadrant for Application Security Testing (dated 2026-11-30; first year, per Endor Labs page updated 2026-12-01); Leader, Forrester Wave Agentic Development Security Tools Q4 2026 (vendor claim); Visionary, Gartner MQ Software Supply Chain Security (June 2026)",
       "cons_known_gaps": [
         "No binary/firmware analysis",
         "AI BOM export in standard formats unverified",
@@ -1106,8 +1136,14 @@
       "pricing_confidence": "None",
       "best_fit_for": "Engineering orgs that want reachability-driven SBOM/VEX plus governance of AI coding agents and MCP servers",
       "sources": "https://www.endorlabs.com/|https://www.endorlabs.com/learn/endor-labs-is-a-visionary-in-the-2026-gartner-r-magic-quadrant-tm-for-software-supply-chain-security",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "recent_updates": [
+        {
+          "date": "2026-12-01",
+          "type": "Feature launch",
+          "summary": "Analyst placement: Endor Labs is a Challenger in the 2026 Gartner Magic Quadrant for Application Security Testing, its first year in that report (reported via the 2026 Gartner MQ for AST, dated 2026-11-30; vendor page shows updated 2026-12-01). The same page states Endor Labs is a Leader in the Forrester Wave: Agentic Development Security Tools, Q4 2026 (vendor claim). Coding Agent Governance is described as visibility into coding agents, models, MCP servers and skills with policy controls.",
+          "source": "https://www.endorlabs.com/learn/endor-labs-is-a-challenger-in-the-2026-gartner-r-magic-quadrant-tm-for-application-security-testing"
+        },
         {
           "date": "2026-11-09",
           "type": "Feature launch",
@@ -1636,7 +1672,7 @@
       "ai_verified_source": "https://vmblog.com/news/checkmarx-delivers-complete-ai-asset-visibility-and-governance-for-the-software-supply-chain-closing-the-shadow-ai-gap/",
       "integrations": "GitHub, GitLab, Bitbucket, Azure DevOps SCM triggers on push/PR; Jenkins, Azure Pipelines, GitHub Actions, GitLab CI via Checkmarx One CLI; IDE plugins (VS Code, JetBrains, Visual Studio, Eclipse) with Developer Assist; Jira/ServiceNow; SIEM/webhooks; MCP-compatible AI assistants; Checkmarx Fusion, Triage Assist and Remediation Assist listed in the Claude Marketplace for US Anthropic customers (Oct 2026)",
       "sectors_reference_customers": "Enterprise and federal; specific SBOM reference customers not publicly disclosed",
-      "analyst_position": "Leader, 2026 Gartner Magic Quadrant for Software Supply Chain Security (per Checkmarx press release); cited as Representative Vendor in Gartner Innovation Insight for AI-BOMs",
+      "analyst_position": "Leader, 2026 Gartner Magic Quadrant for Application Security Testing (dated 2026-11-30; eighth time, per Checkmarx landing page); Leader, 2026 Gartner Magic Quadrant for Software Supply Chain Security (per Checkmarx press release); cited as Representative Vendor in Gartner Innovation Insight for AI-BOMs",
       "cons_known_gaps": [
         "SBOM is a report over Checkmarx SCA results, not a standalone SBOM management layer; no documented VEX authoring or SBOM lifecycle/diff tooling",
         "Public docs are JS-rendered and do not surface CycloneDX/SPDX spec versions for the standard SBOM export; verify version against your consumer before committing",
@@ -1649,8 +1685,14 @@
       "pricing_confidence": "Low",
       "best_fit_for": "Existing Checkmarx One customers who want SBOM export and AI asset inventory from the same SCA scans without adding a separate SBOM tool",
       "sources": "https://checkmarx.com/product/sbom/|https://checkmarx.com/solutions/ai-supply-chain-security/|https://vmblog.com/news/checkmarx-delivers-complete-ai-asset-visibility-and-governance-for-the-software-supply-chain-closing-the-shadow-ai-gap/|https://github.com/Checkmarx/ast-cli/blob/main/internal/commands/result.go|https://checkmarx.com/blog/sbom-how-to-create-one-using-checkmarx-sca/|https://checkmarx.com/solutions/checkmarx-mcp/|https://checkmarx.com/packaging/|https://docs.checkmarx.com/en/34965-388392-checkmarx-one-sbom-reports.html",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "recent_updates": [
+        {
+          "date": "2026-11-30",
+          "type": "Feature launch",
+          "summary": "Analyst placement: Checkmarx named a Leader in the 2026 Gartner Magic Quadrant for Application Security Testing for the eighth time (reported via the 2026 Gartner MQ for AST, dated 2026-11-30). The vendor landing page cites high-fidelity detection, attackability-first triage and enforced governance; it does not mention SBOM or AI-BOM.",
+          "source": "https://checkmarx.com/gartner-ast-mq-application-security-2026/"
+        },
         {
           "date": "2026-11-29",
           "type": "Release",
@@ -1679,7 +1721,7 @@
       "ai_verified_source": "https://docs.veracode.com/updates/r/Veracode_CLI_Updates",
       "integrations": "Veracode CLI in GitHub Actions, GitLab CI, Jenkins, Azure DevOps (per-repo assets in ADO, CLI 2.44.0); IDE plugins (VS Code, Visual Studio, Eclipse, JetBrains) with OAuth SSO; Veracode Risk Manager; Package Firewall with npm/PyPI/Maven/Nexus/Artifactory/Azure Artifacts; REST API with HMAC auth",
       "sectors_reference_customers": "Financial services, government and enterprise; SBOM-specific reference customers not publicly disclosed",
-      "analyst_position": "Long-standing Gartner AST Magic Quadrant Leader in prior years; 2025-2026 placement in AST or Software Supply Chain Security MQ unverified",
+      "analyst_position": "Veracode listed as a vendor in the 2026 Gartner Magic Quadrant for Application Security Testing (dated 2026-11-30); quadrant position not publicly confirmed in this run (unverified)",
       "cons_known_gaps": [
         "Format versions are inconsistent across surfaces: REST SBOM API is CycloneDX 1.4 while CLI is CycloneDX 1.6, and REST API is JSON only",
         "No documented VEX generation or consumption; exploitability context stays inside the Veracode Platform",
@@ -1692,13 +1734,25 @@
       "pricing_confidence": "None",
       "best_fit_for": "Veracode SCA customers who need CycloneDX/SPDX SBOMs from existing policy scans or container images and prefer a single AST vendor over a dedicated SBOM manager",
       "sources": "https://docs.veracode.com/r/Generate_an_SBOM_with_the_REST_API|https://docs.veracode.com/r/veracode_sbom|https://docs.veracode.com/r/veracode_scan|https://docs.veracode.com/r/Supply_chain_management_and_SBOMs|https://docs.veracode.com/updates/r/Veracode_CLI_Updates|https://www.businesswire.com/news/home/20260128773416/en/Veracode-Releases-Platform-Enhancements-as-Software-Supply-Chain-Attacks-Surge",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "recent_updates": [
+        {
+          "date": "2026-12-01",
+          "type": "Release",
+          "summary": "Veracode CLI v2.58.0 improves JavaScript and TypeScript autopackaging by excluding mock data files so Static Analysis results are more relevant. No SBOM, sbom command, Package Firewall or VEX changes.",
+          "source": "https://docs.veracode.com/updates/r/Veracode_CLI_Updates"
+        },
         {
           "date": "2026-11-26",
           "type": "Release",
           "summary": "Veracode SCA agent v3.8.127 (26 November 2026) addresses the Java4Shell vulnerability in the agent; v3.8.126 (16 November 2026) upgraded the agent's Java runtime and internal libraries. Neither release changes existing agent-based scans or SBOM output. The GitHub Workflow Integration v2.2.4 (19 November 2026) fixes scan status parsing in the uploadandscan action, patches a PHP vulnerability in the default SCM packaging image and reduces GitHub API calls. Veracode also gave advance notice (25 November) of a 30 November Jira Cloud backend migration from Atlassian Connect to Atlassian Forge. Vendor release notes.",
           "source": "https://docs.veracode.com/updates/r/c_all_sca"
+        },
+        {
+          "date": "2026-11-24",
+          "type": "Release",
+          "summary": "Veracode CLI v2.57.0 adds a 'veracode fix static' command for requesting Static Analysis remediation, with support for requests from GitHub. No SBOM-related changes.",
+          "source": "https://docs.veracode.com/updates/r/Veracode_CLI_Updates"
         },
         {
           "date": "2026-11-05",
@@ -1752,7 +1806,7 @@
       "ai_verified_source": "https://www.opentext.com/products/application-security-aviator",
       "integrations": "GitHub, GitLab, Bitbucket, Azure DevOps; Jenkins, GitHub Actions, GitLab CI, Azure Pipelines via debricked CLI; Fortify SSC and OpenText Core Application Security (SCA alongside SAST); IDE plugins; automation rules and Jira",
       "sectors_reference_customers": "Fortify installed base in government, financial services and defence; Core SCA reference customers not publicly disclosed",
-      "analyst_position": "OpenText Fortify historically placed in Gartner AST Magic Quadrant; 2025-2026 placement and SSCS MQ inclusion unverified",
+      "analyst_position": "Leader, 2026 Gartner Magic Quadrant for Application Security Testing (dated 2026-11-30; 12th consecutive placement per OpenText press release of 2026-12-04); SSCS MQ inclusion unverified",
       "cons_known_gaps": [
         "SBOM export gated to Enterprise tier; Free and Premium cannot export",
         "No native container image scanning; Docker images need a Syft/docker-sbom CycloneDX workaround uploaded via CLI",
@@ -1765,7 +1819,15 @@
       "pricing_confidence": "Low",
       "best_fit_for": "Fortify SSC or Core Application Security shops that want SCA and CycloneDX/SPDX SBOMs consolidated with SAST results under one OpenText contract",
       "sources": "https://docs.debricked.com/product/exporting-sbom/sbom-export|https://www.microfocus.com/documentation/fortify-software-security-center/2540/ssc-ugd-html-25.4.0/doc/2405_25.4.0/a4e94d0554cc_download_sbom.html|https://www.microfocus.com/documentation/fortify-on-demand/262/core-appsec-rn-26.2-en.pdf|https://docs.debricked.com/tips-and-tricks/workarounds/scanning-docker-images|https://www.opentext.com/products/application-security-aviator|https://appsecsanta.com/debricked",
-      "last_verified": "2026-11-02"
+      "last_verified": "2026-12-07",
+      "recent_updates": [
+        {
+          "date": "2026-12-04",
+          "type": "Feature launch",
+          "summary": "Analyst placement: OpenText named a Leader in the 2026 Gartner Magic Quadrant for Application Security Testing for the 12th consecutive time (reported via the 2026 Gartner MQ for AST, dated 2026-11-30). The press release names Fortify Agentic Analyzer, Remediation Aviator and Fortify Agent Skills; it does not mention SCA, Debricked or SBOM.",
+          "source": "https://www.opentext.com/about/press-releases/opentext-named-a-leader-in-gartner-magic-quadrant-for-application-security-testing-for-12th-consecutive-time"
+        }
+      ]
     },
     {
       "tool": "HCL AppScan SBOM (AppScan on Cloud, AppScan 360 SCA reports, Supply Chain Security)",
@@ -1775,17 +1837,17 @@
       "type": "Commercial",
       "deployment": "SaaS (AppScan on Cloud); self-managed AppScan 360 on Kubernetes for on-prem, sovereign cloud and air-gapped environments; AppScan Enterprise on-prem",
       "languages_coverage": "AppScan SCA covers mainstream package ecosystems (Java/Maven, JavaScript/npm, Python, .NET/NuGet, Go, Ruby, PHP and others per HCL SCA docs; exact matrix not re-verified); SBOM is generated only from SCA scans with a valid SCA licence",
-      "key_features": "SBOM report from SCA scans in SPDX (tag-value or JSON) and CycloneDX (XML or JSON) with document name, organisation and creator fields; also CSV/JSON/SARIF exports and open-source licence report | AppScan 360 2.0 (Sep 2025) added SCA with automated SBOM generation; 2.1 added SBOM and SARIF via get_report API, built-in malware scanning of open-source packages, EPSS scoring | AppScan Supply Chain Security (with OX Security): Pipeline Bill of Materials (PBOM) tracking version lineage, SLSA, SaaSBOM, tool results and build hashes; OSC&R mapping | CycloneDX/SPDX spec version numbers: not publicly disclosed | VEX: not publicly documented (unverified) | SBOM import/ingestion: not publicly documented (unverified) | AppScan on Cloud Sep to Oct 2026: SCA scanning of SCM repositories and ZIP archives with manifest-file fallback when build artefacts are unavailable, multi-application reports, admin controls to enable or restrict AI Assistant, RapidFix and AI SAST (27 Sep 2026); interactive SCA dependency graph, single-configuration SAST plus SCA scan per repository, Azure DevOps repositories via AppScan Presence, OWASP MCP Top 10 2025 and OWASP ASVS 5.0 compliance reports (25 Oct 2026) | AppScan on Cloud SCA metadata scanner identifies open-source components in Java archives (.jar, .war, .ear) and compiled C# and C++ binaries (.dll, .exe) (3 Nov 2026) | AppScan 360 2.2.0 what's new (undated page): CycloneDX XML or JSON SBOM reports, continuous CVE monitoring of scanned open-source packages, licence-based custom SCA policies, F# and UV support",
+      "key_features": "SBOM report from SCA scans in SPDX (tag-value or JSON) and CycloneDX (XML or JSON) with document name, organisation and creator fields; also CSV/JSON/SARIF exports and open-source licence report | AppScan 360 2.0 (Sep 2025) added SCA with automated SBOM generation; 2.1 added SBOM and SARIF via get_report API, built-in malware scanning of open-source packages, EPSS scoring | AppScan Supply Chain Security (with OX Security): Pipeline Bill of Materials (PBOM) tracking version lineage, SLSA, SaaSBOM, tool results and build hashes; OSC&R mapping | CycloneDX/SPDX spec version numbers: not publicly disclosed | VEX: not publicly documented (unverified) | SBOM import/ingestion: AppScan on Cloud accepts an SPDX 2.3 SBOM (JSON or tag-value) by drag and drop when creating an SCA scan (29 Nov 2026); CycloneDX import and ingestion on AppScan 360 unverified | AppScan on Cloud Sep to Oct 2026: SCA scanning of SCM repositories and ZIP archives with manifest-file fallback when build artefacts are unavailable, multi-application reports, admin controls to enable or restrict AI Assistant, RapidFix and AI SAST (27 Sep 2026); interactive SCA dependency graph, single-configuration SAST plus SCA scan per repository, Azure DevOps repositories via AppScan Presence, OWASP MCP Top 10 2025 and OWASP ASVS 5.0 compliance reports (25 Oct 2026) | AppScan on Cloud SCA metadata scanner identifies open-source components in Java archives (.jar, .war, .ear) and compiled C# and C++ binaries (.dll, .exe) (3 Nov 2026) | AppScan 360 2.2.0 what's new (undated page): CycloneDX XML or JSON SBOM reports, continuous CVE monitoring of scanned open-source packages, licence-based custom SCA policies, function-level reachability via IAST (Python), F# and UV support | AppScan on Cloud DAST 10.13.0 (24 Nov 2026): automatic MCP server and tool scanning, MCP server discovery during web scans",
       "ai_capabilities": "AI BOM / ML-BOM generation: no | AI model file scanning (pickle/safetensors malware): no (malware scanning covers open-source packages, not model files) | AI license/provenance analysis: no | AI-assisted enrichment/VEX: no VEX; RapidFix uses agentic AI for triage and generates validated code fixes via OSS Codemodder framework, documented for SAST; SCA dependency fixes not confirmed; ASoC admins can enable or disable AI Assistant, RapidFix, AI SAST and DAST IFA and restrict RapidFix and AI SAST to selected asset groups (27 Sep 2026); AI SAST business logic flaw detection (27 Sep 2026); optional '-aisast' flag on 'appscan queue_analysis' enables AI SAST from the SAST client (29 Oct 2026) | Natural-language query: via AppScan MCP server (AppScan 360 2.1) for AI development environments; SBOM retrieval via MCP unverified | MCP/agent integration: AppScan MCP server (360 2.1; ASoC availability unverified); IAST GenAI testing and DAST for LLM apps address AI application risk, not AI BOM; IAST Python agent 1.0.3 adds generative AI monitoring for the OpenAI Python library (29 Sep 2026) and 1.0.5 extends it to the Ollama Python library (4 Nov 2026)",
       "ai_maturity": "GA",
       "ai_verified_source": "https://help.hcl-software.com/appscan/360/2.1.0/360_whats_new.html",
       "integrations": "Jenkins, GitHub Actions, GitLab CI, Azure DevOps plugins; Azure DevOps repository scanning through AppScan Presence (ASoC, Oct 2026); Bitbucket CI/CD and Azure Boards (AppScan 360 2.2.0, undated); IDE plugins (VS Code, IntelliJ, Eclipse, Visual Studio); Jira; REST API (get_report); OX Security Active ASPM for Supply Chain Security; AppScan MCP server for AI coding assistants",
       "sectors_reference_customers": "Financial services, government/federal (HCL Federal) and enterprise; SBOM-specific reference customers not publicly disclosed",
-      "analyst_position": "HCL AppScan historically placed in Gartner AST Magic Quadrant; 2025-2026 placement unverified; not identified in SSCS MQ",
+      "analyst_position": "HCLSoftware listed as a vendor in the 2026 Gartner Magic Quadrant for Application Security Testing (dated 2026-11-30); quadrant position not publicly confirmed (unverified); not identified in SSCS MQ",
       "cons_known_gaps": [
-        "SBOM is an SCA report export, not a managed SBOM inventory; no documented VEX, SBOM diff, or SBOM ingestion",
+        "SBOM is an SCA report export, not a managed SBOM inventory; no documented VEX or SBOM diff; SBOM ingestion limited to SPDX 2.3 upload into an SCA scan on AppScan on Cloud (Nov 2026)",
         "CycloneDX and SPDX spec versions are not stated in public docs; verify before feeding downstream consumers",
-        "No AI-BOM or AI model/MCP-server detection; RapidFix fix generation is documented for SAST and does not act on SBOM or dependency upgrades",
+        "No AI-BOM or AI model detection; MCP server scanning is a DAST capability (Nov 2026), not an inventory; RapidFix fix generation is documented for SAST and DAST and does not act on SBOM or dependency upgrades",
         "SCA and Supply Chain Security (OX-powered PBOM) are separate offerings with separate licensing; feature parity between ASoC, 360 and Enterprise varies by release",
         "Pricing not public; SCA requires its own licence entitlement"
       ],
@@ -1794,8 +1856,20 @@
       "pricing_confidence": "None",
       "best_fit_for": "HCL AppScan customers, especially regulated or air-gapped environments on AppScan 360, who need CycloneDX/SPDX SBOM exports from SCA without a separate SBOM platform",
       "sources": "https://help.hcl-software.com/appscan/ASoC/ent_generate_report.html|https://help.hcl-software.com/appscan/360/2.1.0/360_whats_new.html|https://www.helpnetsecurity.com/2025/09/12/hclsoftware-hclsoftware-appscan-360o-v2/|https://www.hcl-software.com/appscan/products/rapidfix|https://www.hcl-software.com/appscan/products/supply-chain-security|https://www.hcl-software.com/blog/appscan/how-software-bill-of-materials-sboms-reduce-risk-in-your-software-supply-chain",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-12-07",
       "recent_updates": [
+        {
+          "date": "2026-11-29",
+          "type": "Feature launch",
+          "summary": "AppScan on Cloud 29 Nov 2026 deployment adds SBOM scanning: an SPDX 2.3 SBOM (JSON or tag-value) can be dragged and dropped when creating an SCA scan. The same deployment enables AI DAST and AI SAST by default for new accounts, moves AI DAST to an HCL-hosted model, adds RapidFix for DAST findings, and retires CWE Top 25 2021/2023 reports.",
+          "source": "https://help.hcl-software.com/appscan/ASoC/appseccloud_whats_new_cm.html"
+        },
+        {
+          "date": "2026-11-24",
+          "type": "Feature launch",
+          "summary": "AppScan on Cloud 24 Nov 2026 deployment: DAST engine 10.13.0 adds automatic scanning of MCP servers and tools via a .scant template, reports discovered MCP servers as informational issues during web scans, adds AI-driven automatic login, and adds post-quantum readiness checks for TLS 1.3. Not an SBOM feature; recorded as adjacent AI supply chain capability.",
+          "source": "https://help.hcl-software.com/appscan/ASoC/appseccloud_whats_new_cm.html"
+        },
         {
           "date": "2026-11-04",
           "type": "Release",
