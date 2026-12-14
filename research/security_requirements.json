@@ -28,7 +28,7 @@
       "indicative_cost_usd": "Enterprise 'starting at $75K annually' (vendor pricing page, North America); federal editions custom",
       "pricing_confidence": "High",
       "best_fit_for": "Large regulated enterprises needing auditable, deterministic requirements pushed into Jira/ADO with compliance evidence; organizations governing AI coding agents with a policy layer",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "sources": "https://www.securitycompass.com/sdelements/|https://www.securitycompass.com/sdelements/pricing/|https://docs.sdelements.com/master/guide/docs/whatsnew.html|https://www.helpnetsecurity.com/2026/02/20/security-compass-sd-elements-for-agentic-ai-workflow/|https://www.businesswire.com/news/home/20240710201204/en/Security-Compass-Expands-Industry-Leading-AI-Security-Content-and-Introduces-AI-Powered-Navigator-Beta|https://www.securitycompass.com/sdelements/navigator/",
       "recent_updates": [
         {
@@ -146,7 +146,7 @@
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "Enterprises with cloud/OT/product-security scope wanting requirements bound to a governed design graph",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "sources": "https://www.threatmodeler.ai/platform|https://www.helpnetsecurity.com/2026/06/26/threatmodeler-introduces-nexus-to-automate-threat-modeling-with-ai-governance/|https://www.threatmodeler.ai/resources/white-paper/2026-buyers-guide",
       "recent_updates": [
         {
@@ -458,7 +458,7 @@
       "indicative_cost_usd": "$0",
       "pricing_confidence": "High",
       "best_fit_for": "Guidance layer attached to each requirement; design-review checklist source",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-12-14",
       "sources": "https://cheatsheetseries.owasp.org/|https://top10proactive.owasp.org/|https://owasp.org/projects/secure-by-design-framework|https://github.com/OWASP/www-project-secure-by-design-framework"
     },
     {
@@ -592,7 +592,7 @@
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "Closing the loop from requirements to verified findings at enterprise scale",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "sources": "https://www.armorcode.com/platform",
       "recent_updates": [
         {
@@ -615,7 +615,7 @@
       "product_url": "https://www.invicti.com/",
       "is_new_entrant": false,
       "type": "Commercial",
-      "deployment": "Hybrid (on-prem historically a Kondukto strength; SaaS)",
+      "deployment": "Hybrid (on-prem historically a Kondukto strength; SaaS); FedRAMP Class D (High) authorised instance of the Invicti AppSec Platform available inside Project Hosts' GSSOne AWS environment for US federal agencies (announced 10 Dec 2026)",
       "languages_coverage": "Compliance reporting against OWASP Top 10, PCI, NIST (historical Kondukto feature; current Invicti packaging not verified)",
       "key_features": "AST orchestration and normalisation|AI remediation guidance|Workflow automation to developers|Proof-based ASPM with Invicti DAST",
       "ai_capabilities": {
@@ -630,15 +630,27 @@
       "ai_verified_source": "https://www.invicti.com/blog/news/invicti-acquires-kondukto-to-deliver-proof-based-aspm",
       "integrations": "Jira, Azure DevOps, SCM, 100+ scanners",
       "sectors_reference_customers": "Not publicly disclosed",
-      "analyst_position": "Mid-tier ASPM absorbed into Invicti",
+      "analyst_position": "Mid-tier ASPM absorbed into Invicti; Invicti named a Visionary in the 2026 Gartner Magic Quadrant for Application Security Testing (report dated 30 Nov 2026, vendor post 8 Dec 2026), with the platform's ASPM capability attributed to the Kondukto acquisition",
       "cons_known_gaps": "Product roadmap post-acquisition unclear; kondukto.io now redirects to invicti.com|No requirements module|Pricing undisclosed",
       "pricing_model": "Subscription",
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "Invicti customers needing orchestration",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-12-14",
       "sources": "https://www.invicti.com/blog/news/invicti-acquires-kondukto-to-deliver-proof-based-aspm|https://www.invicti.com/blog/",
       "recent_updates": [
+        {
+          "date": "2026-12-10",
+          "type": "Feature launch",
+          "summary": "Invicti announced (vendor blog, 10 Dec 2026) that its AppSec Platform, which combines application security testing with the ASPM capability built on the Kondukto acquisition, achieved FedRAMP Class D (High) certification as a service inside Project Hosts' GSSOne AWS environment, via an agency authorisation path tied to HHS and NHLBI. The platform is now available in that environment for US federal agencies and is offered as a cloud path for existing on-premises customers. The post does not name Kondukto, give pricing, or describe agentic features; the claim of being 'the industry's most accurate application security platform' is a vendor claim.",
+          "source": "https://www.invicti.com/blog/news/invicti-fedramp-class-d-certification-unified-devsecops-offensive-security-testing-platform"
+        },
+        {
+          "date": "2026-12-08",
+          "type": "Feature launch",
+          "summary": "Invicti published (8 Dec 2026) that Gartner placed Invicti Security as a Visionary in the 2026 Magic Quadrant for Application Security Testing (report dated 30 Nov 2026), citing its Application Security Platform. The post states the platform's ASPM capability was built on the 2025 acquisition of Kondukto. Analyst placement item; no product or pricing change stated.",
+          "source": "https://www.invicti.com/blog/news/invicti-visionary-gartner-magic-quadrant-2026-application-security-testing"
+        },
         {
           "date": "2026-10-28",
           "type": "Release",
@@ -705,18 +717,18 @@
       "type": "Commercial",
       "deployment": "Hybrid (SaaS; self-hosted option)",
       "languages_coverage": "Requirements management with templates for ISO 21434, IEC 62443, ISO 26262, DO-178C, FDA; no AppSec-specific library (ASVS must be imported)",
-      "key_features": "Live traceability requirements-tests-risks|Review Center workflows; approval reviews with group participants and sequential stages, Restricted Access Mode, reviews started from a baseline (9.41.1 Customer-Validated Cloud, 23 Oct 2026)|Cybersecurity/TARA templates for automotive and medical|Jama Connect Advisor (requirement-quality AI: EARS/INCOSE Quality Analysis, one-click Requirement Refinement, Relationship Discovery; PDF parsing in preview)|Jama Intelligence (launched in 9.41 Cloud, 16 Oct 2026): conversational assistant that searches and summarises project data, finds traceability gaps and proposes items, relationships and baselines with user confirmation; admin AI consumption dashboard with annual credits, overage usage and a monthly overage cap; vendor states it will replace Advisor over time|Live Compliance: configurable checklists grouped into reusable frameworks with a compliance dashboard and permissions (9.41)|Real-time HTTPS webhooks for items, reviews, relationships, baselines and test data (9.41.1)|Trace View Canvas interactive relationship graph (beta) and customisable Live Trace Explorer diagrams (9.41.1)|Jira/Azure DevOps sync",
+      "key_features": "Live traceability requirements-tests-risks|Review Center workflows; approval reviews with group participants and sequential stages, Restricted Access Mode, reviews started from a baseline (9.41.1 Customer-Validated Cloud, 23 Oct 2026)|Cybersecurity/TARA templates for automotive and medical|Jama Connect Advisor (requirement-quality AI: EARS/INCOSE Quality Analysis, one-click Requirement Refinement, Relationship Discovery; PDF parsing in preview)|Jama Intelligence (launched in 9.41 Cloud, 16 Oct 2026): conversational assistant that searches and summarises project data, finds traceability gaps and proposes items, relationships and baselines with user confirmation; admin AI consumption dashboard with annual credits, overage usage and a monthly overage cap; vendor states it will replace Advisor over time|Live Compliance: configurable checklists grouped into reusable frameworks with a compliance dashboard and permissions (9.41)|Real-time HTTPS webhooks for items, reviews, relationships, baselines and test data (9.41.1)|Trace View Canvas interactive relationship graph (beta) and customisable Live Trace Explorer diagrams (9.41.1)|Jira/Azure DevOps sync|Jama Connect MCP administration: org admins register AI apps (ChatGPT, Microsoft Copilot Studio) with OAuth credentials and redirect URIs, assign Read-only or Read-write MCP access policies to users and groups separately from REST API access, with changes logged in Activity history (9.43 Cloud, 11 Dec 2026)|Jama Intelligence Lexicon: organisation-wide glossary of approved, prohibited and deprecated terms with replacements, enforced through Quality Analysis defined-terms findings (9.43)|Quality Analysis: INCOSE and EARS analyses selectable separately, Gherkin scenario generation and validation, split compound requirements into separate items, saved results shown in List, Document and Single Item Views and exportable (9.43)|Parallel Development (branch and merge) generally available in Jama Connect Cloud 9.43|MCP exposes item version history, test case steps and project hierarchy manifests; Assistant panel dockable with suggested prompts and reads up to 10 items per request; PDF import preview lets users split, merge, re-categorise or exclude content blocks (9.42 Cloud, 13 Nov 2026)",
       "ai_capabilities": {
         "ai_generated_requirements": "Jama Connect Advisor evaluates requirement quality (EARS/INCOSE) and, since 9.41.1 (23 Oct 2026), applies suggested Requirement Refinement rewrites with one click and suggests candidate relationships (Relationship Discovery); Jama Intelligence Assistant (9.41 Cloud, 16 Oct 2026) can suggest and add items, relationships and baselines, with proposed changes requiring user confirmation; credit-based consumption; no security-specific requirement generation documented",
         "ai_assistant_over_standards": "No",
         "ai_mapping_findings_to_requirements": "No",
         "automated_design_review": "No",
-        "agent_mcp_integration": "Yes: Jama Connect MCP server (search_jama_entities tool referenced in 9.41 resolved issues; approval reviews can be created through MCP and image retrieval is supported in 9.41.1); custom MCP setup available in Root Admin using Jama's OAuth service or the organisation's identity provider (release notes 9.41 Cloud, 16 Oct 2026, and 9.41.1 Customer-Validated Cloud, 23 Oct 2026)",
+        "agent_mcp_integration": "Yes: Jama Connect MCP server (search_jama_entities tool referenced in 9.41 resolved issues; approval reviews can be created through MCP and image retrieval is supported in 9.41.1); custom MCP setup available in Root Admin using Jama's OAuth service or the organisation's identity provider (release notes 9.41 Cloud, 16 Oct 2026, and 9.41.1 Customer-Validated Cloud, 23 Oct 2026); 9.42 Cloud (13 Nov 2026) adds item version history, test case steps and project hierarchy manifests to the MCP tools; 9.43 Cloud (11 Dec 2026) adds admin registration of AI apps (ChatGPT, Microsoft Copilot Studio) with OAuth credentials and Read-only or Read-write MCP access policies per user and group, managed separately from REST API access",
         "model_used": "Not publicly disclosed"
       },
       "ai_maturity": "GA (Advisor; Jama Intelligence launched in 9.41 Cloud, 16 Oct 2026, credit-based, vendor warns output can be inaccurate); MCP server available",
-      "ai_verified_source": "https://support.jamasoftware.com/hc/en-us/articles/49399270304013-Version-9-41-Cloud",
-      "integrations": "Jira, Azure DevOps, TestRail, Xray, LDRA, Polarion via ReqIF",
+      "ai_verified_source": "https://support.jamasoftware.com/hc/en-us/articles/50772551392781-Version-9-43",
+      "integrations": "Jira, Azure DevOps, TestRail, Xray, LDRA, Polarion via ReqIF, ChatGPT and Microsoft Copilot Studio registered as MCP clients through Jama Connect MCP administration (9.43 Cloud, Dec 2026)",
       "sectors_reference_customers": "Automotive, medical devices, aerospace, semiconductor",
       "analyst_position": "Leader in engineering requirements management (not AppSec)",
       "cons_known_gaps": "No AppSec content; release notes fetched 23 Nov 2026 from the vendor support site, but product and pricing pages still not fetched|Per-user cost high for dev teams|Overkill for web/API AppSec|Jama Intelligence is credit-metered with overage charges; credit pricing not public|Vendor release notes state AI output can be inaccurate and all Assistant changes need user confirmation",
@@ -724,8 +736,22 @@
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "Product-security (automotive/medical) clients already regulated by ISO 21434/IEC 62443",
-      "last_verified": "2026-11-23",
-      "sources": "https://www.jamasoftware.com/platform/jama-connect/|https://www.jamasoftware.com/"
+      "last_verified": "2026-12-14",
+      "sources": "https://www.jamasoftware.com/platform/jama-connect/|https://www.jamasoftware.com/",
+      "recent_updates": [
+        {
+          "date": "2026-12-11",
+          "type": "Release",
+          "summary": "Jama Connect Cloud 9.43 (release date US and AU/EU 11 Dec 2026) adds MCP administration: org admins register AI apps such as ChatGPT and Microsoft Copilot Studio with OAuth credentials, and assign Read-only or Read-write MCP access policies to users and groups, separate from REST API access, with changes in Activity history. It also adds the Jama Intelligence Lexicon (organisation-wide approved, prohibited and deprecated terms enforced through Quality Analysis), separate INCOSE and EARS analyses, a Gherkin scenario analysis, splitting of compound requirements, and makes Parallel Development (branch and merge) generally available. Read from a cached copy of the release notes dated 13 Dec 2026; no pricing change stated.",
+          "source": "https://support.jamasoftware.com/hc/en-us/articles/50772551392781-Version-9-43"
+        },
+        {
+          "date": "2026-11-13",
+          "type": "Release",
+          "summary": "Backfilled, outside the window: Jama Connect Cloud 9.42 (released 13 Nov 2026) extends the Jama Connect MCP server with item version history, test case steps and project hierarchy manifests, lets the Jama Intelligence Assistant be docked or floated with suggested prompts and read up to 10 items per request, and adds a PDF import preview in which content blocks can be split, merged, re-categorised or excluded. Other items are smaller features and bug fixes.",
+          "source": "https://support.jamasoftware.com/hc/en-us/articles/50254563065613-Version-9-42"
+        }
+      ]
     },
     {
       "tool": "IBM DOORS Next / Siemens Polarion ALM (general RM with security use)",
@@ -828,9 +854,15 @@
       "indicative_cost_usd": "GitLab Ultimate list ~$99/user/month (unverified this session); Snyk Learn $0",
       "pricing_confidence": "Low",
       "best_fit_for": "Enforcing verification of requirements in CI and training developers",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-14",
       "sources": "https://docs.gitlab.com/user/application_security/|https://learn.snyk.io/",
       "recent_updates": [
+        {
+          "date": "2026-12-09",
+          "type": "Release",
+          "summary": "GitLab patch release 19.6.3, 19.5.10 and 19.4.12 (9 Dec 2026) fixes 30 CVEs, including two High-severity authorization flaws in merge request pipelines and composite identity tokens, and several Medium issues directly relevant to policy enforcement: scan execution policies bypassed through unvalidated input (CVE-2026-13349), pipeline execution policy jobs tampered with (CVE-2026-92884), and limited users able to remove compliance pipelines from compliance frameworks (CVE-2026-102494). Non-security fixes include approval policies selecting the correct target pipeline, policy index realignment on reorder, and emails to owners when scheduled policy runs are skipped for quota reasons. Read from a cached copy of the GitLab docs page dated 13 Dec 2026.",
+          "source": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/"
+        },
         {
           "date": "2026-11-19",
           "type": "Release",

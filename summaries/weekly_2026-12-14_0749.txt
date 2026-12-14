@@ -1,0 +1,57 @@
+Subject: AppSec tooling landscape weekly update 2026-12-14: 1 new tools, 105 updates
+Run: weekly sweep, window 2026-12-01 to 2026-12-14, run started 2026-12-14 07:49 IST
+Headline: 250 tools tracked, 1 new tool added, 71 tool rows updated with 105 dated updates, 178 unchanged (30 checked with no change, 36 could not be verified, 112 not reached this run).
+
+New tools added:
+SecureDesignStudio (Microsoft, open source), Threat Modeling, a free MIT-licensed privacy and security design tool that Microsoft launched publicly at SecureWorld Seattle 2026 (coverage dated 2 Dec 2026); it offers data-flow and sequence diagramming, privacy data classification, local consistency checks, review snapshots, TMT .tm7 import and export, and an optional bring-your-own AI assistant (Azure OpenAI, Claude CLI or Codex CLI). The repository was already public in early November, so a reviewer may prefer to treat it as a November backfill. https://github.com/microsoft/SecureDesignStudio
+Rejected candidates this week: Zast.AI, Datadog open-source AI-native SAST and Wiz AI SAST (outside the window or existing vendors), TuxCare SecureChain (May 2026), Trusera ai-bom (Feb 2026), Crenox and SecretScout (older Product Hunt launches), attasec/tmdd, Dam Secure, Symbiotic Security and Vero Security (outside the window or wrong category). Leads for next run: Threat Forge (Exit Zero Labs), DataParade, SecureSketch, TARAFlow.
+
+AI maturity changes:
+None
+Wording added with the level unchanged on four rows: GitHub Advanced Security (Copilot code review dependency and licence scans in public preview), Cycode platform and Cycode Secrets Detection (Cycode Red agentic pentesting in private access), Semgrep AppSec Platform (Guardian Supply Chain scanning GA, hosted MCP server public beta).
+
+Notable updates:
+Cursor Security Review, SAST, 2026-08-14 and 2026-11-30 (both backfilled): secondary sources (The New Stack, Wikipedia citing the SEC filing) say SpaceX completed its $60 billion all-stock acquisition of Anysphere (Cursor) on 14 Aug 2026 and renamed Cursor to Grok Build on 30 Nov 2026. The Bugbot release-notes page now redirects to grok.com and the status of Security Review is undocumented. Vendor column annotated, not renamed; please confirm.
+Checkmarx One, five categories, 2026-12-06 to 2026-12-13: release 3.72 lists Checkmarx Fusion (LLM scanning alongside rule-based SAST) as GA on 6 Dec with a Harness code repository integration and MCP OAuth sign-in from Visual Studio; 13 Dec items add Jira links in Risk Orchestration, an ROI KPI and more scanners in the Global Report. Anthropic Claude Mythos became available as a Fusion model on 8 Dec, a week after GPT-6 Astra.
+GitHub, five categories, 2026-12-03 to 2026-12-10: secret scanning of Actions workflow logs is GA for Enterprise Cloud (8 Dec, off by default); Copilot code review now scans added packages for vulnerabilities and licence issues in public preview, billed in AI credits (3 Dec); Dependabot alerts pause on inactive repositories (GA 8 Dec); CodeQL 2.27.5 and 2.27.6 follow model-generated input into MCP server handlers and fix Java4Shell (4 Dec).
+Snyk, five categories, 2026-12-03 to 2026-12-10: Evo Dependency Firewall is in open preview for all Evo customers from 7 Dec and gained automatic cooldown exceptions for security patches on about 10 Dec; post-quantum cryptography rules for Snyk Code (21 languages) and Snyk API & Web (4 Dec); Target Readiness GA in Evo Continuous Offensive Security (3 Dec); .NET 11, PHP 8.6, Swift 6.4 and sbt 2 support in Snyk Open Source.
+Invicti (Kondukto row), Security Requirements, 2026-12-08 and 2026-12-10: Visionary in the 2026 Gartner Magic Quadrant for Application Security Testing (vendor statement) and FedRAMP High authorisation for the Invicti AppSec Platform inside Project Hosts' GSSOne AWS environment.
+OWASP Dependency-Track, SBOM and AI BOM, 2026-12-09: v4.14.8 is the final v4 release and v4 is end of life, with an OIDC token-confusion fix and no in-place upgrade to v5. Row kept, known gaps updated.
+Veracode, five categories, 2026-11-30 to 2026-12-10: CLI v2.59.0 ships the first official Veracode MCP Server for Static Analysis and Veracode Fix (10 Dec); Veracode Fix for SAST from pull request comments in the GitHub integration (4 Dec); VS Code plugin scans Java and C# source without a build (7 Dec); Veracode joined the NVIDIA Nemotron Coalition (30 Nov, title only read).
+Black Duck Polaris, five categories, December 2026 (day not stated): a new Polaris MCP Server for AI clients replaces the earlier Findings and Issue Management MCP and adds test management and SCM connectivity checks.
+GitGuardian, Secret Scanning, 2026-12-08 and 2026-12-10: date-based NHI policies (rotation due, credential expiring, scheduled deletion) that can open secret incidents, and per-incident due dates for SLA tracking.
+Cycode, four categories, 2026-12-02: Offensive Security module with attack surface monitoring, deterministic DAST, agentic remediation and Cycode Red agentic pentesting (private access).
+Wiz Code, Platforms and ASPM, 2026-12-09 to 2026-12-11: Wiz Vulnerability Intel Exchange built on OpenVEX for vendor-published exploitability data; launch posts for Wiz Dev Companion (public preview, checks code written by coding agents) and Wiz Supply Chain Gateway (blog index only read).
+GitLab, five categories, 2026-12-09: patch 19.6.3 fixes 30 vulnerabilities including merge request pipelines reaching protected-branch secrets and a bypass of enforced scan execution policies; upgrade recommended.
+Jama Connect, Security Requirements, 2026-12-11: Cloud 9.43 adds MCP administration with OAuth-registered AI apps and read-only or read-write MCP access policies per user and group, plus Jama Intelligence Lexicon and Gherkin analysis.
+SonarQube Cloud, SAST, 2026-12-07 and 2026-12-10: architecture assertions (dependency rules enforced through quality gates) in open beta for Enterprise, and support for self-managed GitLab instances on custom domains.
+Threat modeling long tail, 2026-12-02 to 2026-12-14: Microsoft SecureDesignStudio recorded as a succession risk on the Microsoft Threat Modeling Tool row; Precogly v0.5.0 makes CycloneDX 2.0 TM-BOM the only interchange format; ThreatModeler documented its MCP Server with Claude Code and a GitHub Actions agent for pull request checks, with MCP needing to be in the licence.
+Also recorded: Semgrep week of 30 Nov (Guardian Supply Chain scanning GA, hosted MCP server tools); Mend AI agent discovery GA and Mend Platform 26.11.1 (29 Nov, backfilled); Sonatype IQ Cloud 3 Dec on the SBOM row; Endor Labs December notes (approximate dependencies in SBOM exports, Package Firewall curate action); JFrog Xray self-managed patches (1 and 6 Dec); HCL AppScan on Cloud IAST agents (10 Dec); Contrast hosted platform 2 Dec; Aikido $370M Series C on the SCA row; Arnica Package Cooldown Monitoring (backfilled); cdxgen 13.7 to 13.9 (backfilled); Trivy v0.77.0; Anchore Data Service 0.44.0; agent-bom 0.115.9; Betterleaks 2.0.0 release candidates; ggshield 1.57.0, Nightfall November notes, Legit VibeGuard 2.0 and PMD 7.30.0 (all backfilled). No shutdowns were found.
+
+Other updates recorded:
+All dated updates per category, including the ones listed above: SAST 18, SCA 20, Secret Scanning 17, SBOM and AI BOM 23, Threat Modeling 3, Security Requirements 5, Platforms and ASPM 19.
+The same news item is counted once on each row it applies to. 83 of the 105 entries are dated inside the window; the rest are older items that earlier runs had missed, recorded with their real dates.
+
+Checked with no change:
+SAST 3, SCA 5, Secret Scanning 5, SBOM and AI BOM 3, Threat Modeling 7, Security Requirements 4, Platforms and ASPM 3
+
+Could not be verified this run:
+36 rows had no dated vendor page in the window that could be read:
+SAST (4): Opengrep; OpenText Fortify; Endor Labs; Mobb
+SCA (4): OpenText Core SCA (Debricked); Xygeni; Scantist; AIR
+Secret Scanning (3): OpenText Fortify secrets detection; Kingfisher; Arnica
+SBOM and AI BOM (3): OpenText Core SCA SBOM; Chainloop; Syft and Grype
+Threat Modeling (8): Seezo; Devici; DevArmor; AWS Threat Composer; Amazon Q and Bedrock threat modeling; STRIDE GPT; CAIRIS; LLM prompt-based threat modeling
+Security Requirements (11): Devici; IriusRisk; RequirementONE; Remy Security; OWASP DSOMM; Conviso Platform; Tromzo ASPM; Seezo; Aptori; Secure Code Warrior; Prime Security
+Platforms and ASPM (3): Mobb; OpenText Application Security; Apiiro
+A further 112 rows were not reached before the web search allowance ran out:
+SAST 14, SCA 14, Secret Scanning 7, SBOM and AI BOM 21, Threat Modeling 20, Security Requirements 10, Platforms and ASPM 26.
+They keep their old check date and go first next week. Names are in CHANGELOG.md under 2026-12-14.
+Main reasons: each of the seven category agents had about 26 web searches and 45 page fetches; the page fetch tool refused every address that had not first appeared in a search result; GitHub release pages and several vendor homepages were refused or served stale copies; and GitHub API access for repositories other than this one is not enabled for the scheduled session.
+
+Where to look:
+Sheet tabs changed: Feature Updates (now 743 dated rows), New Entrants (SecureDesignStudio added), SAST, SCA, Secret Scanning, SBOM & AI BOM, Threat Modeling, Security Requirements, Platforms & ASPM, AI Capabilities, Scoring Matrix, Executive Summary (totals moved from 249 to 250 tools; AI maturity GA 165, Beta or Preview 15, Marketing claim 15, None 55).
+Commit: COMMIT_LINK_PLACEHOLDER
+Workbook: https://github.com/yashwanthgk88/appsec-tooling-landscape/blob/main/AppSec_Tooling_Landscape_2026.xlsx
+
+Email to yashwanth.k@gds.ey.com was not sent: no Gmail or Outlook mail tool is connected in this session (the Gmail connector is installed but not connected). The summary was delivered through the run notification with the workbook and this file attached.

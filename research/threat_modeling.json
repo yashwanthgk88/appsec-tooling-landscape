@@ -22,7 +22,7 @@
       "indicative_cost_usd": "Not publicly disclosed; enterprise deals commonly reported in the mid five to six figures per year (unverified)",
       "pricing_confidence": "Low",
       "best_fit_for": "Regulated enterprises wanting library-driven, compliance-mapped threat models with an AI on-ramp; teams already on IriusRisk Community",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "sources": "https://www.iriusrisk.com/ai-threat-modeling | https://www.iriusrisk.com/documentation/use-our-ai-assistant-jeff | https://www.iriusrisk.com/threat-modeling-platform | https://siliconangle.com/2026/01/08/threatmodeler-acquires-competing-threat-modeling-startup-iriusrisk/ | https://www.gartner.com/reviews/market/threat-modeling-automation | https://www.iriusrisk.com/resources-blog/product-release-4-54 | https://www.iriusrisk.com/resources-blog/ai-development-incoming-smarter-jeffai-haven-rag-and-scalable-ai-infrastructure",
       "recent_updates": [
         {
@@ -51,17 +51,23 @@
       "ai_capabilities": "AI-generated threat model from documents, diagrams, IaC and cloud context (System Mapping Agent; NexusAI, launched Oct 2026, adds natural-language and documentation inputs, vendor claim) | AI assistant for threats and mitigations (Graph Agent enrichment, Reporting Agent; NexusAI AI-generated recommendations) | LLM-based diagram creation (system map generated from inputs) | AI threat libraries for AI/agentic systems (MAESTRO support, EU AI Act mapping) | Agent/MCP integration (ThreatModeler MCP Server, GA per product pages) | Continuous maintenance: NexusAI detects architectural changes and proposes threat model updates for human review (vendor claim, Oct 2026) | Model used: not publicly disclosed; BYO-LLM not documented | On-prem AI option: not publicly disclosed",
       "ai_maturity": "GA (Nexus agents and MCP server are marketed as shipping; independent validation of agent quality limited to 1 Gartner PI review)",
       "ai_verified_source": "https://www.threatmodeler.ai/products/cloudmodeler",
-      "integrations": "Jira and ticketing, CI/CD, GitHub, IDEs, diagram and EA import, AWS/Azure/GCP connectors, MCP server, REST API, Wiz (certified Wiz Integration Network partner since 2 Dec 2026: read-only sync of Wiz configuration findings that sets security requirement status in threat models, vendor claim), HashiCorp Terraform (partner blog)",
+      "integrations": "Jira and ticketing, CI/CD, GitHub, IDEs, diagram and EA import, AWS/Azure/GCP connectors, MCP server, REST API, Wiz (certified Wiz Integration Network partner since 2 Dec 2026: read-only sync of Wiz configuration findings that sets security requirement status in threat models, vendor claim), HashiCorp Terraform (partner blog), Claude Code and GitHub Actions agents via the ThreatModeler MCP Server (vendor blog 10 Dec 2026: repository-driven threat model creation and PR checks against security requirements; MCP must be included in the licence)",
       "sectors_reference_customers": "Deloitte, Dollar General, IBM Security, Santander, Raiffeisen Bank International, Medtronic, KPMG, Athenahealth, 74 Software (per vendor site); US federal via FedRAMP",
       "analyst_position": "Gartner Peer Insights: 5.0/5 (1 review); raised $60M from Invictus (2024); acquired IriusRisk Jan 2026; no MQ/Wave",
       "cons_known_gaps": "Post-merger portfolio overlap with IriusRisk; consolidation plan not published | Product pages are marketing-heavy; IaC-Assist and deployment specifics moved behind sales | LLM provider, data handling and on-prem AI not disclosed | Very thin public review base (1 Gartner PI review) | Historically premium enterprise pricing with per-model/per-user structures (Devici explicitly markets against this)",
-      "pricing_model": "Enterprise subscription; historically per user and per threat model tiers",
+      "pricing_model": "Enterprise subscription; historically per user and per threat model tiers | MCP Server access must be included in the licence (vendor blog, 10 Dec 2026), suggesting it is a licensed add-on or tier feature rather than included by default",
       "indicative_cost_usd": "Not publicly disclosed; enterprise deals typically six figures per year (unverified)",
       "pricing_confidence": "Low",
       "best_fit_for": "Large enterprises and US federal agencies needing cloud-native, portfolio-scale threat modeling with FedRAMP and MCP-driven automation",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "sources": "https://www.threatmodeler.ai/ | https://www.threatmodeler.ai/products/cloudmodeler | https://www.threatmodeler.ai/platform | https://siliconangle.com/2026/01/08/threatmodeler-acquires-competing-threat-modeling-startup-iriusrisk/ | https://finance.yahoo.com/news/threatmodeler-raises-60-million-invictus-133000790.html",
       "recent_updates": [
+        {
+          "date": "2026-12-10",
+          "type": "Feature launch",
+          "summary": "ThreatModeler blog post (10 December 2026) 'How to Make Claude Ship Faster, Safer, and Cheaper with Threat Modeling' describes the ThreatModeler MCP Server working with Claude Code and other MCP clients so developers can create and update threat models from their repositories, query threats and countermeasures, and check pull requests against security requirements; it includes a demo of an AI agent in GitHub Actions using the MCP Server to review a pull request (vendor claim). The only stated prerequisite is that MCP must be included in the ThreatModeler licence; no GA, beta or preview label is given for the MCP Server. A separate blog post dated 9 December 2026 covers EU CRA compliance positioning (content only, no product change).",
+          "source": "https://www.threatmodeler.ai/resources/blog/using-claude-ship-with-threat-modeling"
+        },
         {
           "date": "2026-12-02",
           "type": "Feature launch",
@@ -102,7 +108,7 @@
       "indicative_cost_usd": "Not publicly disclosed; enterprise deals commonly six figures per year (unverified)",
       "pricing_confidence": "Low",
       "best_fit_for": "Compliance-driven organisations that need traceable security requirements and audit evidence, and want agents to consume them via MCP",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "sources": "https://www.securitycompass.com/sdelements/ | https://www.securitycompass.com/sdelements/navigator/ | https://docs.sdelements.com/release/latest/guide/docs/whatsnew.html | https://finance.yahoo.com/news/security-compass-releases-solution-address-133000786.html | https://www.gartner.com/reviews/market/threat-modeling-automation/vendor/security-compass/product/sd-elements",
       "recent_updates": [
         {
@@ -213,20 +219,28 @@
       "type": "Free (proprietary)",
       "deployment": "Desktop (Windows 10+, .NET 4.7.1+)",
       "languages_coverage": "Diagrams (DFD drawn in tool), templates (Azure, generic, medical device, custom stencils)",
-      "key_features": "STRIDE-per-element auto threat generation | Custom templates and stencils (.tb7) | Reports (HTML) | Part of Microsoft SDL guidance | Click-to-download auto-updates",
+      "key_features": "STRIDE-per-element auto threat generation | Custom templates and stencils (.tb7) | Reports (HTML) | Part of Microsoft SDL guidance | Click-to-download auto-updates | Microsoft now also publishes SecureDesignStudio (MIT open source, github.com/microsoft/SecureDesignStudio, launched at SecureWorld Seattle 2026 and covered 2 Dec 2026): a browser-based privacy and security design tool with .tm7 import/export, privacy data-flow classification, local consistency analysis and an optional bring-your-own AI design assistant; the learn.microsoft.com TMT page title now reads 'Microsoft threat modeling tools - SecureDesignStudio and Threat Modeling Tool' (search result title)",
       "ai_capabilities": "None built in. No AI generation, no assistant, no MCP. Microsoft's AI/ML threat modeling guidance is documentation, not tooling.",
       "ai_maturity": "None",
       "ai_verified_source": "https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-releases",
       "integrations": "None native (file-based .tm7; no Jira/ADO/SCM connectors)",
       "sectors_reference_customers": "Widely used baseline in Microsoft-centric enterprises and medical device programmes",
       "analyst_position": "Gartner Peer Insights lists 'Microsoft Azure' in the market at 4.0/5 (14 reviews)",
-      "cons_known_gaps": "Windows desktop only; no collaboration or web | Release cadence slow (v7.3.51110.1 Nov 2025 followed a 2-year gap) | No AI, no IaC/code ingestion | No workflow or ticket integration | Generic threat text needs heavy manual editing",
+      "cons_known_gaps": "Windows desktop only; no collaboration or web | Release cadence slow (v7.3.51110.1 Nov 2025 followed a 2-year gap) | No AI, no IaC/code ingestion | No workflow or ticket integration | Generic threat text needs heavy manual editing | Succession risk: Microsoft positions the open-source SecureDesignStudio alongside TMT from late 2026 and its README targets teams 'moving beyond' TMT; no TMT retirement date is published, so plan for a possible shift of investment (observed Dec 2026)",
       "pricing_model": "Free",
       "indicative_cost_usd": "$0",
       "pricing_confidence": "High",
       "best_fit_for": "Quick STRIDE DFD exercises, training, Microsoft-stack teams with no budget",
-      "last_verified": "2026-11-30",
-      "sources": "https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-releases | https://versprite.com/threat-modeling-tools/threat-modeling-tools-compared/ | https://www.gartner.com/reviews/market/threat-modeling-automation"
+      "last_verified": "2026-12-14",
+      "sources": "https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-releases | https://versprite.com/threat-modeling-tools/threat-modeling-tools-compared/ | https://www.gartner.com/reviews/market/threat-modeling-automation",
+      "recent_updates": [
+        {
+          "date": "2026-12-02",
+          "type": "Feature launch",
+          "summary": "SecureWorld News (2 December 2026) interviewed Microsoft's Frank Simorjay on launching SecureDesignStudio at SecureWorld Seattle 2026: a free, MIT-licensed open-source 'Privacy and Security Design tool' at github.com/microsoft/SecureDesignStudio (aka.ms/securedesignstudio) that maps components, connections, boundaries and data flows, adds a privacy data-classification workflow, local 'Analyze' consistency checks and an optional bring-your-own AI design assistant (Azure OpenAI/Foundry, Claude CLI or Codex CLI). It imports and exports TMT .tm7 files and the README frames it as a starting point for 'teams moving beyond Microsoft Threat Modeling Tool'. The learn.microsoft.com TMT page now carries the title 'Microsoft threat modeling tools - SecureDesignStudio and Threat Modeling Tool' (title seen in a search result only; the fetched copy dated 2026-11-20 did not yet mention SecureDesignStudio). No TMT retirement date is stated. The repository was already public in early November 2026 (PR #40 merged 9 Nov 2026 took the app version to 1.0.45), so the tool predates the window; the 2 December article is the first launch coverage read.",
+          "source": "https://www.secureworld.io/industry-news/frank-simorjay-on-launching-securedesignstudio"
+        }
+      ]
     },
     {
       "tool": "OWASP Threat Dragon",
@@ -248,7 +262,7 @@
       "indicative_cost_usd": "$0",
       "pricing_confidence": "High",
       "best_fit_for": "Teams needing a free, auditable diagram-based tool with Git-native storage and Cornucopia gameplay",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "sources": "https://github.com/owasp/threat-dragon/releases | https://owasp.org/www-project-threat-dragon/ | https://github.com/OWASP/threat-dragon"
     },
     {
@@ -644,7 +658,7 @@
       "ai_capabilities": "AI-generated threat model from code: yes | AI assistant: findings in PR/IDE | LLM-based diagram creation: architecture map inferred | AI threat libraries for agentic systems: yes (agent tools, MCP threats) | Agent/MCP: yes | Model: not disclosed | On-prem AI: no",
       "ai_maturity": "Beta or Preview (free trial; limited public evidence)",
       "ai_verified_source": "https://www.oplane.com/",
-      "integrations": "GitHub, GitLab, IDE, MCP; Claude Code, Cursor and GitHub Copilot integrations announced as planned (June 2026)",
+      "integrations": "GitHub, GitLab, IDE, MCP; Claude Code, Cursor and GitHub Copilot integrations announced as planned (June 2026); Miro marketplace app (free listing, 5.0 rating from 4 ratings, undated; listing read as a stored copy from 2026-10-19)",
       "sectors_reference_customers": "Miro and Tandem Health named as production users in June 2026 funding coverage",
       "analyst_position": "not rated",
       "cons_known_gaps": "No pricing disclosure | No design-doc or diagram input; code-only | Unproven at enterprise scale | Seed-stage vendor (EUR 4.5M seed, June 2026)",
@@ -652,8 +666,9 @@
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "AI-first engineering teams wanting always-on architecture threat findings from code",
-      "last_verified": "2026-10-05",
-      "sources": "https://www.oplane.com/ | https://cybersectools.com/categories/threat-modeling"
+      "last_verified": "2026-12-14",
+      "sources": "https://www.oplane.com/ | https://cybersectools.com/categories/threat-modeling",
+      "recent_updates": []
     },
     {
       "tool": "Prime Security (AI Security Architect)",
@@ -735,7 +750,7 @@
       "indicative_cost_usd": "GitHub Copilot Business ~$19/user/month; M365 Copilot ~$30/user/month (list prices, subject to change)",
       "pricing_confidence": "Medium",
       "best_fit_for": "Microsoft-centric teams using Copilot in IDE with the AI/ML SDL guidance as a checklist",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-14",
       "sources": "https://learn.microsoft.com/en-us/security/engineering/threat-modeling-aiml | https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-releases"
     },
     {
@@ -801,7 +816,7 @@
       "indicative_cost_usd": "Free to several thousand USD per training seat (unverified)",
       "pricing_confidence": "Low",
       "best_fit_for": "Building the human practice and culture before or alongside tooling",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-14",
       "sources": "https://shostack.org/resources/threat-modeling | https://shostack.org/blog | https://owasp.org/www-project-cumulus/ | https://owasp.org/www-project-cornucopia/",
       "recent_updates": [
         {
@@ -892,7 +907,7 @@
       "indicative_cost_usd": "$0",
       "pricing_confidence": "High",
       "best_fit_for": "Baseline threat checklist for any LLM-integrated feature",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-14",
       "sources": "https://genai.owasp.org/llm-top-10/ | https://genai.owasp.org/ | https://github.com/OWASP/pytm"
     },
     {
@@ -915,7 +930,7 @@
       "indicative_cost_usd": "$0",
       "pricing_confidence": "High",
       "best_fit_for": "Primary threat catalogue for agentic and MCP-based systems",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-14",
       "sources": "https://genai.owasp.org/initiatives/agentic-security-initiative/ | https://genai.owasp.org/initiatives/ | https://genai.owasp.org/",
       "recent_updates": [
         {
@@ -1027,21 +1042,27 @@
       "type": "Open source (Apache-2.0)",
       "deployment": "Self-hosted via Docker Compose (Django + PostgreSQL + React); shared hosted demo at app.precogly.org (data resets periodically); no commercial SaaS",
       "languages_coverage": "Input types: DFD diagrams (drag-and-drop editor, DFD3 / Yourdon-DeMarco notation, nested components, trust zones); architecture diagram images (AI DFD generation, vendor-stated); TM-BOM JSON (CycloneDX TM-BOM import/export); REST API with OpenAPI spec",
-      "key_features": "Advanced DFD editor with nested components and trust zones | Community library packs: MITRE ATT&CK, CAPEC, CWE, STRIDE, LINDDUN, OWASP LLM Top 10 | Compliance mapping to DORA, EU CRA, ASVS, NIST CSF, SOC 2 | CycloneDX TM-BOM import/export, CSV and Word report generation (threat model as code) | Workspace-based team collaboration | OAuth 2.1, REST API, GitHub Actions CI/CD examples",
-      "ai_capabilities": "AI-generated threat model from diagram/code/IaC/description: LLM-powered threat suggestion against the DFD and library packs; DFD generation from architecture diagram images (website claim, v0.4.0) | AI assistant for threats and mitigations: threat suggestions only, no documented mitigation assistant | LLM-based diagram creation: image-to-DFD (vendor-stated) | AI threat libraries for AI/ML/LLM/agentic systems: OWASP LLM Top 10 pack included; no MAESTRO or agentic pack documented | Agent / MCP integration: built-in MCP server (v0.4.0 per website) | Model used or BYO-LLM: bring-your-own-model; no vendor-hosted model | On-prem AI option: yes, self-hosted with a local or private LLM endpoint",
+      "key_features": "Advanced DFD editor with nested components and trust zones | Community library packs: MITRE ATT&CK, CAPEC, CWE, STRIDE, LINDDUN, OWASP LLM Top 10 | Compliance mapping to DORA, EU CRA, ASVS, NIST CSF, SOC 2 | CycloneDX TM-BOM import/export, CSV and Word report generation (threat model as code) | Workspace-based team collaboration | OAuth 2.1, REST API, GitHub Actions CI/CD examples | v0.5.0 (December 2026): CycloneDX 2.0 TM-BOM is the sole interchange format, multi-target threats with per-model T and C numbering, unified rating scheme, risk lifecycle and two scoring methods, assumptions and business objectives, review and approval workflow with change-detection digest, blueprints for multiple structural views, Compliance Matrix report section, Assumptions CSV export, OT/ICS pack with Purdue-style model",
+      "ai_capabilities": "AI-generated threat model from diagram/code/IaC/description: LLM-powered threat suggestion against the DFD and library packs; DFD generation from architecture diagram images (website claim, v0.4.0); v0.5.0 AI DFD generation also proposes boundaries, data store types and trust levels (changelog) | AI assistant for threats and mitigations: threat suggestions only, no documented mitigation assistant | LLM-based diagram creation: image-to-DFD (vendor-stated) | AI threat libraries for AI/ML/LLM/agentic systems: OWASP LLM Top 10 pack included; no MAESTRO or agentic pack documented | Agent / MCP integration: built-in MCP server (v0.4.0 per website; v0.5.0 replaces the tool set with whoami, search and execute over HTTP, stdio removed) | Model used or BYO-LLM: bring-your-own-model; no vendor-hosted model | On-prem AI option: yes, self-hosted with a local or private LLM endpoint",
       "ai_maturity": "Beta or Preview (AI features and MCP server announced in v0.4.0 on the website; GitHub Releases showed v0.2.0 dated 26 May 2026 at fetch time; pre-1.0 project)",
       "ai_verified_source": "https://www.precogly.org/",
-      "integrations": "Docker Compose; REST API / OpenAPI; MCP server for AI agents; GitHub Actions; TM-BOM JSON exchange with other tools; no Jira, Azure DevOps or SCM integration documented",
+      "integrations": "Docker Compose; REST API / OpenAPI; MCP server for AI agents (v0.5.0: HTTP transport at /mcp with whoami, search and execute tools; stdio transport removed); GitHub Actions; TM-BOM JSON exchange with other tools; no Jira, Azure DevOps or SCM integration documented (GitHub and DefectDojo integrations listed as planned for v0.8 on the website)",
       "sectors_reference_customers": "None named; community project advised by unnamed Fortune 500 practitioners (vendor-stated); Threat Modeling Connect community",
       "analyst_position": "Not rated",
-      "cons_known_gaps": "Pre-1.0 and very young (first public release 0.1.0 on 2026-04-28; 173 GitHub stars, 39 forks and 158 open issues at 19 Oct 2026); single primary maintainer risk | No Jira / ADO / SCM integration, no IaC or code ingestion | AI threat suggestion quality unbenchmarked; depends on the LLM you bring | CHANGELOG lists 0.4.0 (2026-09-15) as latest; GitHub Releases lagged the changelog at earlier checks, so verify the tag before relying on AI or MCP features | No enterprise support, SSO beyond OAuth 2.1, or audit features documented",
+      "cons_known_gaps": "Pre-1.0 and very young (first public release 0.1.0 on 2026-04-28; 173 GitHub stars, 39 forks and 158 open issues at 19 Oct 2026); single primary maintainer risk | No Jira / ADO / SCM integration, no IaC or code ingestion | AI threat suggestion quality unbenchmarked; depends on the LLM you bring | CHANGELOG lists 0.4.0 (2026-09-15) as latest; GitHub Releases lagged the changelog at earlier checks, so verify the tag before relying on AI or MCP features | No enterprise support, SSO beyond OAuth 2.1, or audit features documented | v0.5.0 (Dec 2026) is a breaking upgrade: earlier exports do not import, the TM-Library format and MCP stdio transport are removed, API paths renamed and local databases must be recreated; exact release day not published on the changelog page",
       "pricing_model": "Free (Apache-2.0)",
       "indicative_cost_usd": "Free; self-hosting infrastructure and LLM token costs only",
       "pricing_confidence": "High",
       "best_fit_for": "Teams wanting a free, self-hosted, AI-assisted successor to Threat Dragon with TM-BOM portability; pilots and internal accelerators; not yet for regulated client delivery",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "sources": "https://www.precogly.org/ | https://github.com/precogly/precogly | https://github.com/OWASP/Precogly | https://precogly.github.io/precogly/concepts/threat-model-as-code/",
       "recent_updates": [
+        {
+          "date": "2026-12-14",
+          "type": "Release",
+          "summary": "Precogly v0.5.0 is listed on precogly.org as released in December 2026 (exact day not shown on the website or the changelog page; observed 2026-12-14). Per the project changelog it is a breaking release: CycloneDX 2.0 TM-BOM becomes the only interchange format (the TM-Library format is removed and library packs move to a separate repository per the website), many API paths are renamed, local dev databases must be recreated and files exported by earlier versions no longer import. The MCP server is reworked to three tools (whoami, search, execute) over HTTP at /mcp with the stdio transport removed; threats can target multiple components, flows, zones or boundaries; a unified rating scheme replaces severities; risks gain lifecycle status and two scoring methods; AI DFD generation now proposes boundaries, data store types and trust levels; review and approval replace the scope lock; reports gain a Compliance Matrix section. Website also lists v0.6 as in progress and GitHub and DefectDojo integrations planned for v0.8.",
+          "source": "https://precogly.github.io/precogly/changelog/"
+        },
         {
           "date": "2026-09-27",
           "type": "New entrant",
@@ -1146,6 +1167,37 @@
           "type": "Release",
           "summary": "OWASP AppSec Agent, an Apache-2.0 TypeScript library and CLI with Code Reviewer, Threat Modeler (ASCII DFD, STRIDE analysis, risk registry), Code Fixer, QA Verifier and Simple Query agents, is listed as an OWASP Lab project led by Sam Li. The project page is undated and shows no release version; the date here is approx. the date the page was verified, not a launch date. Added as a regular row because it was absent from the landscape.",
           "source": "https://owasp.org/www-project-appsec-agent/"
+        }
+      ]
+    },
+    {
+      "tool": "SecureDesignStudio (Microsoft, open source)",
+      "vendor": "Microsoft (open-source project on github.com/microsoft; originated by Jeffrey Raj, launched publicly by Frank Simorjay)",
+      "product_url": "https://github.com/microsoft/SecureDesignStudio",
+      "is_new_entrant": true,
+      "type": "Open source (MIT)",
+      "deployment": "Self-hosted browser-based workspace run locally (Node.js 24 LTS, Vite dev server at localhost:5173, PowerShell launcher on Windows 10/11; macOS and Linux launchers and CI added in PR #40, 9 Nov 2026); no hosted SaaS; optional Azure Functions Core Tools only for the Azure AI option",
+      "languages_coverage": "Diagram-driven (DFD and sequence views, cloud node catalog, security and privacy boundaries); imports TMT .tm7, JSON scenario/DFD structure and local PMEXP inventory data; exports .tm7, Visio, HTML review report and PNG",
+      "key_features": "Architecture and data-flow diagramming with cloud node catalog, boundaries and shared components | Scenarios with Diagram and Sequence views | Privacy data-flow tracking with data classifications and retention | Local 'Analyze' checks that flag missing information and inconsistencies, with findings, comments and work items | Named .tma review snapshots with 'Compare to previous' and change review | Exports to Visio, TM7, HTML review reports and PNG | Editable Authentication, Classification and Custom Libraries | Optional bring-your-own AI design assistant (off by default) | Tag-triggered draft releases with checksums, SBOM and build provenance attestation (PR #40)",
+      "ai_capabilities": "AI-generated threat model from diagram/code: no automatic generation documented; deterministic local Analyze checks instead | AI assistant for threats and mitigations: optional AI design assistant that helps users challenge assumptions in the active scenario (sends scenario context to the chosen provider) | LLM-based diagram creation: not documented | AI threat libraries for AI/ML/LLM/agentic systems: not documented | Agent/MCP integration: none documented | Model used or BYO-LLM: bring your own provider, Azure OpenAI/Foundry deployment (Azure CLI sign-in), Claude CLI or Codex CLI with an eligible subscription; no model service bundled, user covers provider cost | On-prem AI option: provider dependent; no local model documented",
+      "ai_maturity": "Beta or Preview",
+      "ai_verified_source": "https://github.com/microsoft/SecureDesignStudio",
+      "integrations": "File-based: TMT .tm7 import/export, Visio export, JSON import, PMEXP inventory import; GitHub Actions CI in the repository; no Jira, Azure DevOps, SCM or MCP connectors documented",
+      "sectors_reference_customers": "not publicly disclosed (origin described as frustration felt inside Microsoft; community contributor added Mac and Linux support per SecureWorld interview)",
+      "analyst_position": "None (no Gartner Peer Insights reviews, no analyst coverage); GitHub showed 3 stars and 1 fork on a 2026-11-06 stored copy; Hacker News submission around 7 Dec 2026 drew 2 points",
+      "cons_known_gaps": "Very early: application version 1.0.45 with no published GitHub release at the copies read; tiny community | Runs as a local dev-server style browser app rather than an installer or SaaS; no collaboration server | No STRIDE-style automatic threat generation documented, unlike TMT | AI assistant requires separately licensed Azure, Claude or Codex access and sends design context to the provider | No ticketing, SCM or MCP integrations | Relationship to TMT (successor or complement) not stated by Microsoft; TMT has no retirement notice",
+      "pricing_model": "Free (MIT open source); bring-your-own AI provider costs apply",
+      "indicative_cost_usd": "$0 (plus any Azure OpenAI, Claude or Codex usage you arrange)",
+      "pricing_confidence": "High",
+      "best_fit_for": "Microsoft-stack and TMT teams that want a free, cross-platform, git-friendly design and privacy review workspace with .tm7 continuity and optional AI review",
+      "last_verified": "2026-12-14",
+      "sources": "https://github.com/microsoft/SecureDesignStudio | https://www.secureworld.io/industry-news/frank-simorjay-on-launching-securedesignstudio | https://github.com/microsoft/SecureDesignStudio/pull/40 | https://news.ycombinator.com/item?id=50783941 | https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool",
+      "recent_updates": [
+        {
+          "date": "2026-12-02",
+          "type": "New entrant",
+          "summary": "Added to the landscape after SecureWorld News (2 December 2026) covered Microsoft's Frank Simorjay launching SecureDesignStudio at SecureWorld Seattle 2026: a free MIT-licensed open-source privacy and security design tool with diagramming, privacy data classification, local consistency analysis, TMT .tm7 import/export and an optional bring-your-own AI design assistant (Azure OpenAI/Foundry, Claude CLI, Codex CLI). The GitHub repository was already public in early November 2026 (PR #40 merged 9 Nov 2026, app version 1.0.45, cross-platform CI for Windows, macOS and Linux), so the exact launch day precedes the first coverage read; no GitHub release had been published on the copies read. Hacker News submission around 7 Dec 2026.",
+          "source": "https://www.secureworld.io/industry-news/frank-simorjay-on-launching-securedesignstudio"
         }
       ]
     }

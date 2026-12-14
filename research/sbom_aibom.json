@@ -10,7 +10,7 @@
       "type": "Open source",
       "deployment": "CLI / library / container / self-hosted server mode (cdxgen REST)",
       "languages_coverage": "cdxgen: npm/yarn/pnpm, Maven/Gradle/SBT, pip/poetry/uv, Go, Rust/Cargo, PHP, Ruby, .NET, C/C++ (via atom; v13.3.0 also resolves from CMake caches and compilation databases), Kotlin (native evidence via kosi, v13.2.0), Swift, Dart, Elm, Svelte/SvelteKit and more; containers/OCI images (Windows containers via WSL from v13.3.0), rootfs, Docker archives, binaries, OS (OBOM), hardware hosts (HBOM), SaaS (SaaSBOM), cryptographic assets (CBOM); AI-BOM: prompt files, ML models (Hugging Face URLs, GGUF, safetensors, ONNX, PyTorch pickle checkpoints flagged for unsafe deserialization), MCP client configs (Cursor, Windsurf, Zed, Codex and others), MCP Registry server.json manifests, MCPB/DXT bundles, agent frameworks and inference providers, local runtimes (Ollama, LM Studio); 'agentic' project type inventories installed coding assistants",
-      "key_features": "CycloneDX JSON/XML/protobuf 1.0-1.7 (cdxgen targets 1.6/1.7 and downgrades to 1.4/1.5; cdx-convert to SPDX 3.0.1 JSON-LD) | CycloneDX CLI: convert, merge, diff, validate, analyze, sign/verify, SPDX 2.3 JSON conversion | Evidence/usage detection via AST (required/optional scopes), BOM auditing rules | JSF signing with component-level signatures; cdx-verify requires keys and a root signature since v13.4.0 (GHSA-gph2-38gw-42hr); runtime tracing via tracebom, whose CBOM output validates against CycloneDX 1.6 and 1.7 (v13.4.0) | Terraform module inventory with dependency graphs (v13.4.0); Windows hardware BOM via the hbom command and CBOM certificates keyed by DER SHA-256 with issuer links (v13.5.0); IDE and VS Code extension inventory with audit rules VSC-010 to VSC-012 and Brotli decoder detection for CVE-2026-111497 (v13.6.0, 31 Oct 2026) | Native VEX/VDR object model in spec; no VEX authoring UI | Regulatory: spec is ECMA-424 2nd ed. (Dec 2025); CISA 2026 minimum elements name CycloneDX as an accepted format; libraries for Java, .NET, Python, Go, JS, PHP, Ruby, Rust, Perl",
+      "key_features": "CycloneDX JSON/XML/protobuf 1.0-1.7 (cdxgen targets 1.6/1.7 and downgrades to 1.4/1.5; cdx-convert to SPDX 3.0.1 JSON-LD) | CycloneDX CLI: convert, merge, diff, validate, analyze, sign/verify, SPDX 2.3 JSON conversion | Evidence/usage detection via AST (required/optional scopes), BOM auditing rules | JSF signing with component-level signatures; cdx-verify requires keys and a root signature since v13.4.0 (GHSA-gph2-38gw-42hr); runtime tracing via tracebom, whose CBOM output validates against CycloneDX 1.6 and 1.7 (v13.4.0) | Terraform module inventory with dependency graphs (v13.4.0); Windows hardware BOM via the hbom command and CBOM certificates keyed by DER SHA-256 with issuer links (v13.5.0); IDE and VS Code extension inventory with audit rules VSC-010 to VSC-012 and Brotli decoder detection for CVE-2026-111497 (v13.6.0, 31 Oct 2026) | CycloneDX 2.0 preview output via --spec-version 2.0 (default stays 1.7), gradle.lockfile and GitHub Actions lockfile readers, cdxgen plugin for Claude Code, OpenAI Codex and GitHub Copilot, AI-BOM mapping to CISA/G7 minimum elements for AI SBOMs (v13.7.0, 7 Nov 2026); hardening pass closing 26 advisories plus pkg:conda purls and Cargo 1.100 layouts (v13.8.0, 14 Nov 2026); repository now hosted at github.com/cdxgen/cdxgen | Native VEX/VDR object model in spec; no VEX authoring UI | Regulatory: spec is ECMA-424 2nd ed. (Dec 2025); CISA 2026 minimum elements name CycloneDX as an accepted format; libraries for Java, .NET, Python, Go, JS, PHP, Ruby, Rust, Perl",
       "ai_capabilities": "AI BOM / ML-BOM generation: yes (cdxgen emits machine-learning-model and data components, prompts, MCP server configs, agent frameworks; governance analysis; v13.2.0 adds agentic-assistant inventory and MCP Registry/MCPB/DXT manifest parsing; v13.6.0 (31 Oct 2026) extends agentic scans to more AI editors, counts MCP servers in more config files, and inventories IDE and VS Code extensions including a check for the modified Claude Code build reported in Cursor's marketplace) | AI model file scanning (pickle/safetensors malware): no (PyTorch pickle checkpoints are flagged cdx:ai:unsafeDeserialization=true but not scanned) | AI license/provenance analysis: partial (model metadata from Hugging Face; CycloneDX 1.7 citations for provenance) | AI-assisted enrichment/VEX: no | Natural-language query: no | MCP/agent integration: cdxgen detects MCP client and server configs; server mode exists; dedicated cdxgen MCP server unverified",
       "ai_maturity": "GA",
       "ai_verified_source": "https://github.com/CycloneDX/cdxgen/releases/latest",
@@ -29,8 +29,26 @@
       "pricing_confidence": "High",
       "best_fit_for": "Teams standardising on CycloneDX who want the widest ecosystem and AI-BOM coverage in an OSS generator, feeding Dependency-Track or a commercial manager",
       "sources": "https://cyclonedx.org/news/cyclonedx-v1.7-released/|https://github.com/CycloneDX/cdxgen|https://github.com/CycloneDX/cyclonedx-cli|https://ecma-international.org/publications-and-standards/standards/ecma-424/|https://cyclonedx.org/tool-center/",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-12-14",
       "recent_updates": [
+        {
+          "date": "2026-11-30",
+          "type": "Release",
+          "summary": "cdxgen 13.9.0 is the latest version on jsr.io, shown as 'Published 2 weeks ago' on a page read 14 Dec 2026, so the date here is approximate (about 30 Nov 2026). Per the v12.9.3 backport notes it ships the fix for GHSA-qp92-6qfc-m3qp, where scanned content could run project tooling even with installs disabled. The package now points to github.com/cdxgen/cdxgen and describes itself as an OWASP Foundation production project.",
+          "source": "https://jsr.io/@cdxgen/cdxgen@13.9.0"
+        },
+        {
+          "date": "2026-11-14",
+          "type": "Release",
+          "summary": "Backfilled, outside the window. cdxgen v13.8.0 (14 Nov 2026) is a security-focused release closing 26 advisories from a hardening pass, with cryptographic inventory name fixes for DSA and RSA, Deno child-process environment fixes, Rust deep scans for Cargo 1.100 build layouts and pkg:conda purls; v12.9.2 (13 Nov) and v12.9.3 (19 Nov) backport critical fixes (ASAR path traversal GHSA-72jc-54pr-qq5w, shell injection via .cdxgen.json GHSA-mh5c-4cv8-gh6c) to the 12.x LTS line.",
+          "source": "https://www.github.com/CycloneDX/cdxgen/releases"
+        },
+        {
+          "date": "2026-11-07",
+          "type": "Feature launch",
+          "summary": "Backfilled, outside the window. cdxgen v13.7.0 (7 Nov 2026) adds a preview of CycloneDX 2.0 output via --spec-version 2.0 (default remains 1.7), reads gradle.lockfile and GitHub Actions lockfiles, adds audit rule INT-016, ships a cdxgen plugin that loads in Claude Code, OpenAI Codex, GitHub Copilot and other coding agents, records declared coding-agent behaviour in the AI-BOM and maps it to the CISA/G7 minimum elements for AI SBOMs, and fixes four advisories (CrewAI parsing slowdown, bom.json symlink overwrite, git redirect allowlist bypass, config-file command patterns). The releases page shows the repository at github.com/cdxgen/cdxgen.",
+          "source": "https://www.github.com/CycloneDX/cdxgen/releases"
+        },
         {
           "date": "2026-10-31",
           "type": "Release",
@@ -57,9 +75,9 @@
       "product_url": "https://dependencytrack.org/",
       "is_new_entrant": false,
       "type": "Open source",
-      "deployment": "Self-hosted (Docker/Kubernetes); v5.x microservice architecture (Kafka-based) and v4.14.x monolith maintenance line",
+      "deployment": "Self-hosted (Docker/Kubernetes); v5.x microservice architecture (Kafka-based) and v4.14.x monolith maintenance line (v4 end of life after v4.14.8, 9 Dec 2026)",
       "languages_coverage": "Any ecosystem represented in an ingested CycloneDX SBOM (source, containers, services); ML-BOM components ingested as CycloneDX component types; no native generation",
-      "key_features": "Ingests CycloneDX SBOM/VEX/VDR (v4.14.4 and 5.x accept CycloneDX 1.7); SPDX not ingested natively (convert first) | Continuous vulnerability analysis: NVD, OSV, GitHub Advisories, Sonatype OSS Index, Snyk, Trivy, Checkmarx SCA (5.x), JVN (5.x); CISA KEV (5.1), EPSS, CVSSv4 | VEX import/export (CycloneDX VEX), policy engine (licence, security, operational), audit workflow | v4.14.0 (Mar 2026): ecosystem-aware and distro-aware version matching; v4.14.7 (18 Nov 2026) adds Red Hat to distro-aware matching | Notifications: Slack, Teams, Jira, DefectDojo, webhooks; OIDC, RBAC, REST API | Regulatory: supports NTIA/CISA element tracking via BOM metadata; no built-in CRA/PCI report mapping",
+      "key_features": "Ingests CycloneDX SBOM/VEX/VDR (v4.14.4 and 5.x accept CycloneDX 1.7); SPDX not ingested natively (convert first) | Continuous vulnerability analysis: NVD, OSV, GitHub Advisories, Sonatype OSS Index, Snyk, Trivy, Checkmarx SCA (5.x), JVN (5.x); CISA KEV (5.1), EPSS, CVSSv4 | VEX import/export (CycloneDX VEX), policy engine (licence, security, operational), audit workflow | v4.14.0 (Mar 2026): ecosystem-aware and distro-aware version matching; v4.14.7 (18 Nov 2026) adds Red Hat to distro-aware matching; v4.14.8 (9 Dec 2026) is the final v4 release and fixes OIDC login accepting access tokens issued to other clients (GHSA-58v4-33qg-wxj8) | Notifications: Slack, Teams, Jira, DefectDojo, webhooks; OIDC, RBAC, REST API | Regulatory: supports NTIA/CISA element tracking via BOM metadata; no built-in CRA/PCI report mapping",
       "ai_capabilities": "AI BOM / ML-BOM generation: no (ingests ML-BOM components produced elsewhere) | AI model file scanning: no | AI license/provenance analysis: licence policy applies to model components if licence data present | AI-assisted enrichment/VEX: no | Natural-language query: no | MCP/agent integration: none official (community MCP servers exist, unverified)",
       "ai_maturity": "None",
       "ai_verified_source": "https://docs.dependencytrack.org/changelog/",
@@ -71,15 +89,22 @@
         "v5 (Kafka-based) has higher operational footprint; v4 to v5 migration effort",
         "No SBOM quality scoring or supplier-portal features out of the box",
         "Limited regulatory reporting (CRA, PCI DSS 6.3.2) without custom work",
-        "No commercial support unless via third parties"
+        "No commercial support unless via third parties",
+        "v4 line reached end of life with v4.14.8 (9 Dec 2026): no further v4 releases, no in-place v4 to v5 upgrade, latest tag may break unpinned deployments, dependencytrack/bundled image has no v5 equivalent"
       ],
       "pricing_model": "Free (Apache-2.0)",
       "indicative_cost_usd": "$0 licence; hosting and one to two FTE-equivalents for platform operations at enterprise scale",
       "pricing_confidence": "High",
       "best_fit_for": "Best OSS SBOM management platform for organisations willing to self-host and pair with cdxgen/Syft",
       "sources": "https://github.com/DependencyTrack/dependency-track/releases/latest|https://docs.dependencytrack.org/changelog/|https://owasp.org/www-project-dependency-track/|https://dependencytrack.org/",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-14",
       "recent_updates": [
+        {
+          "date": "2026-12-09",
+          "type": "Release",
+          "summary": "Dependency-Track v4.14.8 (9 Dec 2026) is the final v4 release and v4 is now end of life. It fixes OpenID Connect login accepting access tokens issued to other clients (GHSA-58v4-33qg-wxj8): OIDC login now requires an ID token (idToken form parameter for direct API clients) and alpine.oidc.client.id becomes mandatory when OIDC is enabled. Dependencies and base images are bumped for unnamed CVEs. There is no in-place v4 to v5 upgrade, the snapshot tag is discontinued, 4-snapshot is frozen and the dependencytrack/bundled image has no v5 equivalent, so deployments should pin 4.14.8 or migrate to 5.x.",
+          "source": "https://docs.dependencytrack.org/2026/12/09/v4.14.8/"
+        },
         {
           "date": "2026-11-18",
           "type": "Release",
@@ -200,7 +225,15 @@
       "pricing_confidence": "Low",
       "best_fit_for": "Regulated and public-sector container platforms needing SBOM-driven policy and air-gapped deployment",
       "sources": "https://anchore.com/platform/|https://anchore.com/blog/extending-supply-chain-security-to-ai-models-with-anchore-enterprise-v6-2/|https://anchore.com/blog/",
-      "last_verified": "2026-10-05"
+      "last_verified": "2026-12-14",
+      "recent_updates": [
+        {
+          "date": "2026-12-03",
+          "type": "Release",
+          "summary": "Anchore Data Service 0.44.0 was published on 3 Dec 2026 (title and date only read from the release notes index), following 0.43.1 (17 Nov) and 0.43.0 (11 Nov). The index shows Anchore Enterprise 6.3.3 as the current release and an Enterprise Virtual Appliance v6.3.2 build of 25 Nov 2026, but the Enterprise release pages carry no dates on the index and the 6.3.3 page could not be fetched in this run, so its contents and date are unverified.",
+          "source": "https://docs.anchore.com/current/docs/release_notes/"
+        }
+      ]
     },
     {
       "tool": "Trivy (SBOM and VEX)",
@@ -229,8 +262,20 @@
       "pricing_confidence": "High (OSS) / None (Aqua)",
       "best_fit_for": "Teams already using Trivy for image scanning who want SBOM plus VEX filtering in CI with minimal tooling",
       "sources": "https://trivy.dev/latest/docs/supply-chain/sbom/|https://trivy.dev/latest/docs/supply-chain/vex/|https://github.com/aquasecurity/trivy/releases",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-14",
       "recent_updates": [
+        {
+          "date": "2026-12-01",
+          "type": "Release",
+          "summary": "Trivy v0.77.0 was released on 1 Dec 2026 per the releasebot.io feed, which carries only a generic summary; the GitHub releases page returned a stale cached copy (28 Oct 2026) so the feature list, SBOM, VEX or CBOM changes in v0.77.0 were not read in this run. Only the version and date are verified.",
+          "source": "https://releasebot.io/updates/aquasecurity/trivy"
+        },
+        {
+          "date": "2026-11-05",
+          "type": "Release",
+          "summary": "Backfilled, outside the window. Trivy v0.76.2 (5 Nov 2026) is a security release with no new features: official container images rebuilt on Alpine 3.24.3 (musl fix, libcurl and brotli-libs updates), golang.org/x/net bumped to v0.62.0 for CVE-2026-78661 and CVE-2026-97045 in its HTML package, go-jose/v4 bumped to v4.1.6 for GHSA-mgcc-cww5-fp2q, plus backported dependency bumps.",
+          "source": "https://releasebot.io/updates/aquasecurity/trivy"
+        },
         {
           "date": "2026-10-21",
           "type": "Release",
@@ -272,7 +317,7 @@
       "pricing_confidence": "High",
       "best_fit_for": "Microsoft-stack shops needing an SPDX generator with SPDX 3.0 output in Azure DevOps",
       "sources": "https://github.com/microsoft/sbom-tool|https://docs.github.com/en/code-security/supply-chain-security/understanding-your-software-supply-chain/exporting-a-software-bill-of-materials-for-your-repository",
-      "last_verified": "2026-10-19"
+      "last_verified": "2026-12-14"
     },
     {
       "tool": "SPDX tools (tools-python, tools-java, SPDX Online Tools; spdx-sbom-generator archived)",
@@ -338,7 +383,7 @@
       "pricing_confidence": "Low",
       "best_fit_for": "Licence-compliance-driven organisations needing SBOM export plus third-party SBOM intake with regulatory mapping",
       "sources": "https://fossa.com/product/sbom-management/|https://fossa.com/blog/cisa-releases-2026-minimum-sbom-elements/|https://www.gartner.com/reviews/market/software-supply-chain-security",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-14",
       "recent_updates": [
         {
           "date": "2026-11-19",
@@ -382,13 +427,31 @@
       "pricing_confidence": "Medium",
       "best_fit_for": "Developer-first enterprises on Snyk wanting a GA, code-level AI-BOM that maps MCP dependencies",
       "sources": "https://docs.snyk.io/developer-tools/snyk-cli/commands/aibom.md|https://docs.snyk.io/developer-tools/snyk-cli/commands/sbom|https://labs.snyk.io/resources/mcps-snyk-ai-bom/|https://labs.snyk.io/resources/aibom-cli-snyk/",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "recent_updates": [
+        {
+          "date": "2026-12-10",
+          "type": "Feature launch",
+          "summary": "Evo Dependency Firewall (preview, Application Supply Chain) adds automatic cooldown exceptions: a newly published package version that patches a known vulnerability can bypass the cooldown hold unless Snyk flags it as malicious, so developers and coding agents can take security fixes without manual exceptions (vendor claim). Ecosystems covered are not named on the page. Date is derived from 'Updated 4 days ago' on the updates page read on 2026-12-14; the post carries no absolute date.",
+          "source": "https://updates.snyk.io/evo-dependency-firewall-now-supports-automatic-cooldown-exceptions-for-security-patches/"
+        },
+        {
+          "date": "2026-12-07",
+          "type": "Feature launch",
+          "summary": "Evo Dependency Firewall is live in Open Preview for all Evo customers (Evo > Preview > Application Supply Chain), confirming the 7 Dec 2026 date announced on 1 Dec. It routes npm, PyPI, Go and NuGet install traffic through Snyk, which allows or blocks each install against supply chain policies including known malware, with new registry releases assessed within minutes of publication (vendor claim); it can run on developer machines, agent sandboxes, CI/CD and private repositories. The post shows 'Updated 7 days ago' on a page read 14 Dec 2026 rather than an absolute date. Pricing and SBOM output are not mentioned.",
+          "source": "https://updates.snyk.io/evo-dependency-firewall-is-now-available-in-open-preview/"
+        },
         {
           "date": "2026-12-04",
           "type": "Feature launch",
           "summary": "Snyk Labs published a CBOM Agentic Toolkit, described as an experiment, that inventories cryptography via a coding agent skill (Claude Code named) with scan, explore and simulate-compromise steps. Snyk Code also adds a rule flagging public-key algorithms NSA lists as post-quantum migration targets. No GA or preview label given (vendor claim).",
           "source": "https://snyk.io/blog/nsa-post-quantum-cryptography-inventory-cbom/"
+        },
+        {
+          "date": "2026-12-04",
+          "type": "Release",
+          "summary": "Snyk CLI v1.1309.1 is a fix release that patches nine listed CVEs in the CLI's dependencies; no SBOM, aibom or container feature changes are described. The same week Snyk Code added a low-severity rule (available from 4 Dec 2026 for 21 languages) that reports public-key cryptography needing a post-quantum migration plan, described by Snyk as not a full cryptographic inventory. CLI v1.1310.0 was slated for 7 Dec 2026 to honour a new org-level .snyk exclusion setting.",
+          "source": "https://updates.snyk.io/announcing-snyk-cli-v1-1309-1/"
         },
         {
           "date": "2026-12-01",
@@ -425,24 +488,6 @@
           "type": "Shutdown",
           "summary": "Snyk Kubernetes connector (kubernetes-scanner agent) reached end of life effective 2 Nov 2026: Snyk stops accepting data from the connector and advises uninstalling it from clusters. Affects container workload import only, not SBOM or AI-BOM features.",
           "source": "https://updates.snyk.io/"
-        },
-        {
-          "date": "2026-10-29",
-          "type": "Feature launch",
-          "summary": "Snyk added support for Python 3.15 (released 9 Oct 2026) across CLI and SCM integrations; projects without a declared Python version must set it in the UI. Same day, Snyk API & Web security checks (headers, cookies, TLS) were extended to configured Extra Hosts. No SBOM, AI-BOM, MCP or CLI release changes in the window after 23 Oct; a Broadcom Tanzu Spring entry on the updates page carries no date.",
-          "source": "https://updates.snyk.io/"
-        },
-        {
-          "date": "2026-10-23",
-          "type": "Release",
-          "summary": "Snyk CLI v1.1308.3 is a security release that blocks trust in the compromised eMudhra intermediate certificate authorities and updates the embedded Node.js runtime and the toml library; v1.1308.2 (21 Oct 2026) fixed .NET, 'snyk test' and IDE authentication issues and patched several vulnerabilities. No SBOM or AI-BOM command changes in either release.",
-          "source": "https://updates.snyk.io/"
-        },
-        {
-          "date": "2026-10-14",
-          "type": "Release",
-          "summary": "Snyk CLI v1.1308.1: 'snyk test --html' and '--html-file-output' no longer require preview features, project name shown consistently in the snyk test summary, several CVE fixes. No SBOM or AI-BOM changes.",
-          "source": "https://updates.snyk.io"
         }
       ]
     },
@@ -473,8 +518,14 @@
       "pricing_confidence": "Low",
       "best_fit_for": "Large enterprises needing binary/firmware SBOMs plus licence compliance and CRA-grade reporting",
       "sources": "https://www.blackduck.com/software-composition-analysis-tools/black-duck-sca.html|https://news.blackduck.com/2026-06-22-Black-Duck-Named-a-Leader-in-the-Inaugural-2026-Gartner-R-Magic-Quadrant-TM-for-Software-Supply-Chain-Security|https://www.blackduck.com/resources/analyst-reports/gartner-magic-quadrant-software-supply-chain-security.html",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "recent_updates": [
+        {
+          "date": "2026-12-14",
+          "type": "Feature launch",
+          "summary": "Polaris December 2026 release notes (page carries month only, exact day not stated; verified 14 Dec) introduce a Polaris MCP Server for AI client integration that covers the functions of the earlier Findings / Issue Management MCP plus test management and SCM connectivity checks; the older server stays supported for three months after launch. The same notes warn that Azure DevOps global personal access tokens retire on 27 Jan 2027 with OAuth support promised later. No availability label is given.",
+          "source": "https://docs.blackduck.com/r/polaris/black-duck-polaris-platform/polaris-release-notes.html"
+        },
         {
           "date": "2026-12-04",
           "type": "Feature launch",
@@ -534,8 +585,14 @@
       "pricing_confidence": "None",
       "best_fit_for": "Enterprises on Nexus/Lifecycle wanting SBOM lifecycle management with regulatory mapping and AI component visibility",
       "sources": "https://www.sonatype.com/products/sbom-manager|https://www.sonatype.com/press-releases/sonatype-named-a-leader-in-the-2026-gartner-magic-quadrant|https://www.sonatype.com/products/open-source-security-dependency-management",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "recent_updates": [
+        {
+          "date": "2026-12-03",
+          "type": "Feature launch",
+          "summary": "IQ Server Cloud release of 3 Dec 2026 (no version number on the page): license policies now evaluate components using SBOM-declared licenses, including components Sonatype identifies, and SBOM and Lifecycle exports keep multi-license choices that include non-SPDX licenses by writing them as standard OR expressions so third-party tools can read them and re-imports retain the choice. Various bug fixes also shipped. No CycloneDX, VEX, AI model or Nexus One changes are listed in the window.",
+          "source": "https://help.sonatype.com/en/2026-iq-server-cloud-release-notes.html"
+        },
         {
           "date": "2026-12-02",
           "type": "Release",
@@ -595,8 +652,14 @@
       "pricing_confidence": "Low",
       "best_fit_for": "Enterprises standardised on Artifactory wanting SBOM, attestations and AI model governance in one control plane",
       "sources": "https://jfrog.com/blog/jfrog-named-a-leader-in-the-gartner-magic-quadrant/|https://jfrog.com/gartner-magic-quadrant/|https://investors.jfrog.com/news/news-details/2026/JFrog-Positioned-as-a-Leader-in-the-First-Gartner-Magic-Quadrant-for-Software-Supply-Chain-Security/default.aspx",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "recent_updates": [
+        {
+          "date": "2026-12-06",
+          "type": "Release",
+          "summary": "Self-managed Xray patch releases: 3.156.37 and 3.150.64 (1 Dec 2026) and 3.143.51 (6 Dec 2026) carry security bug fixes, an Echo-patched RabbitMQ image, more reliable startup when DNS does not answer during Router registration, more reliable known-malicious package identification, configurable expiry for Frogbot GitHub App tokens, and a Curation change that denies access by default when user group information cannot be retrieved. 3.156.37 also fixes XRAY-168603 (Conda builds failing pending catalog update) and XRAY-167867 (Terraform curation waivers). No SBOM, AI Catalog or AppTrust changes listed.",
+          "source": "https://docs.jfrog.com/releases/docs/security-self-managed-releases"
+        },
         {
           "date": "2026-11-29",
           "type": "Release",
@@ -680,8 +743,20 @@
       "pricing_confidence": "High",
       "best_fit_for": "Baseline repo-level SBOM for inventory and open-source hygiene, not for regulatory submission",
       "sources": "https://docs.github.com/en/code-security/supply-chain-security/understanding-your-software-supply-chain/exporting-a-software-bill-of-materials-for-your-repository|https://www.gartner.com/reviews/market/software-supply-chain-security",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-12-14",
       "recent_updates": [
+        {
+          "date": "2026-12-08",
+          "type": "Feature GA",
+          "summary": "Dependabot alerts now pause on inactive repositories on GitHub.com (general availability, announced 10 Nov 2026 as upcoming). Only the changelog title and category were read in this run; details of the inactivity threshold were not verified. A same-day entry states Dependabot self-hosted runners will require Docker 23 or higher (title only read).",
+          "source": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/"
+        },
+        {
+          "date": "2026-12-03",
+          "type": "Feature launch",
+          "summary": "Copilot code review gains two optional scans in public preview: a dependency vulnerability scan that checks packages added or updated in a pull request against the GitHub Advisory Database (naming advisories, severity and first patched version; low severity not reported) and a license compliance scan that flags licenses outside a built-in allowed set. Both are off by default, configured under Settings > Copilot > Code review, available on Copilot Pro, Pro+, Max, Business and Enterprise, and consume AI credits. The page does not state supported ecosystems or any link to the dependency graph or SBOM export.",
+          "source": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/"
+        },
         {
           "date": "2026-11-03",
           "type": "Feature launch",
@@ -729,12 +804,6 @@
           "type": "Feature launch",
           "summary": "GitHub agentic autofix now uses Copilot Memory to review stored context when resolving security alerts and to persist fix patterns for reuse across autofix and other Copilot capabilities.",
           "source": "https://github.blog/changelog/2026-09-25-agentic-autofix-now-uses-copilot-memory"
-        },
-        {
-          "date": "2026-09-18",
-          "type": "Feature launch",
-          "summary": "GitHub-owned npm added a 'Read and write (stage only)' granular access token permission so CI can stage package versions via npm stage publish without direct publish rights, ahead of the January 2027 removal of bypass-2FA publish tokens.",
-          "source": "https://github.blog/changelog/2026-09-18-stage-only-npm-tokens-for-safer-automation"
         }
       ]
     },
@@ -765,8 +834,14 @@
       "pricing_confidence": "Medium",
       "best_fit_for": "GitLab Ultimate shops wanting pipeline-native CycloneDX SBOMs feeding an external manager",
       "sources": "https://docs.gitlab.com/user/application_security/dependency_scanning/|https://docs.gitlab.com/user/application_security/dependency_scanning/dependency_scanning_sbom/",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "recent_updates": [
+        {
+          "date": "2026-12-09",
+          "type": "Release",
+          "summary": "GitLab patch release 19.6.3, 19.5.10 and 19.4.12 (CE and EE) fixes about 35 CVEs plus bugs. Relevant to security governance: CVE-2026-13349 (EE, medium) let an authenticated user bypass enforced scan execution policies and CVE-2026-92884 (EE, medium) allowed tampering with jobs enforced by pipeline execution policies; CVE-2026-109113 (high, CVSS 8.5) let an authenticated user run code in merge request pipelines with protected-branch secrets. No dependency scanning, SBOM or CycloneDX changes. Patch releases 19.6.1 and 19.6.2 also exist but their dates were not read.",
+          "source": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/"
+        },
         {
           "date": "2026-12-04",
           "type": "Feature launch",
@@ -813,8 +888,8 @@
       "type": "Commercial",
       "deployment": "SaaS; on-premises agent options",
       "languages_coverage": "200+ languages/package managers claimed, containers, images; Mend AI: AI models, frameworks, datasets, agents, MCP servers, RAG components discovered in code",
-      "key_features": "SBOM export SPDX and CycloneDX; import third-party SBOMs; continuously regenerated | Aggregated SBOM: one combined CycloneDX or SPDX file for application and multi-project scopes with deduplicated components (26.9.3, 18 Oct 2026); SPDX and CycloneDX import fixes for circular relationships and newer SPDX licence identifiers | VEX exploitability context embedded per component | EO 14028 and EU CRA positioning; CISA-compatible formatting claims | Reachability analysis, malicious package detection | Mend AI: AI-BOM, policy engine, system prompt hardening, AI red teaming, runtime protection | Regulatory: EU AI Act and NIST AI RMF alignment claims",
-      "ai_capabilities": "AI BOM / ML-BOM generation: GA (models, frameworks, datasets, agents, MCP connections; export format not documented, CycloneDX unverified) | AI model file scanning: not documented | AI license/provenance: model licence policy enforcement | AI-assisted enrichment/VEX: Mend AI remediation features (marketing) | NL query: Mend Intelligent Agent (26.10.1, Nov 2026) answers natural-language questions and gives risk summaries inside the platform; enabled only for organisations with signed AI consent | MCP/agent: agent and MCP discovery GA",
+      "key_features": "SBOM export SPDX and CycloneDX; import third-party SBOMs; continuously regenerated | Aggregated SBOM: one combined CycloneDX or SPDX file for application and multi-project scopes with deduplicated components (26.9.3, 18 Oct 2026); SPDX and CycloneDX import fixes for circular relationships and newer SPDX licence identifiers | VEX exploitability context embedded per component | EO 14028 and EU CRA positioning; CISA-compatible formatting claims | Reachability analysis, malicious package detection | Mend AI: AI-BOM, policy engine, system prompt hardening, AI red teaming, runtime protection | Regulatory: EU AI Act and NIST AI RMF alignment claims | SPDX 2.3 Excel report gains a Primary Purpose column matching the SPDX JSON export; SBOM import CSV log adds root element and relationship warnings for partial hierarchies (26.11.1, 29 Nov 2026) | Mend AI Tools & MCPs page: central table to review and suppress tools and MCP servers found in code (29 Nov 2026)",
+      "ai_capabilities": "AI BOM / ML-BOM generation: GA (models, frameworks, datasets, agents, MCP connections; export format not documented, CycloneDX unverified) | AI model file scanning: not documented | AI license/provenance: model licence policy enforcement | AI-assisted enrichment/VEX: Mend AI remediation features (marketing) | NL query: Mend Intelligent Agent (26.10.1, Nov 2026) answers natural-language questions and gives risk summaries inside the platform; enabled only for organisations with signed AI consent | MCP/agent: agent and MCP discovery GA; Agents page and framework-based agent discovery (agents plus their connected tools and MCPs) moved from beta to GA, new Tools & MCPs review page (Mend AI release notes, 29 Nov 2026)",
       "ai_maturity": "GA",
       "ai_verified_source": "https://www.mend.io/mend-ai/",
       "integrations": "GitHub, GitLab, Bitbucket, Azure DevOps, Jenkins, Artifactory, Jira, IDEs, ServiceNow; Bun package manager (GA, Oct 2026); GitHub repository-level security advisories as an import source (Oct 2026)",
@@ -832,8 +907,20 @@
       "pricing_confidence": "None",
       "best_fit_for": "Mend SCA customers wanting AI component discovery and governance inside the existing AppSec platform",
       "sources": "https://www.mend.io/mend-ai/|https://www.mend.io/sbom/|https://www.mend.io/blog/the-vision-behind-mends-recognition/",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "recent_updates": [
+        {
+          "date": "2026-11-29",
+          "type": "Feature GA",
+          "summary": "Backfilled, outside the window. Mend AI release notes dated 29 Nov 2026 remove the beta label from the Agents page and move framework-based agent discovery (AI agents with their connected tools and MCP servers) from open beta to general availability, add a Tools & MCPs page that centrally lists and lets users suppress tools and MCP servers found in code, and extend the Activity Log report to all Mend AI artifacts. No AI-BOM export changes.",
+          "source": "https://docs.mend.io/platform/latest/mend-ai-release-notes"
+        },
+        {
+          "date": "2026-11-29",
+          "type": "Release",
+          "summary": "Backfilled, outside the window. Mend Platform 26.11.1 (29 Nov 2026) adds a Primary Purpose column to the SPDX 2.3 Package Info Excel sheet, aligning it with the SPDX JSON export, corrects the spreadsheet version cell to 2.3.0 in SPDX 2.2 and 2.3 Excel reports, and adds detailed root element and relationship warnings to the CSV log when an SBOM import produces a partial project hierarchy. The platform release notes page (read 13 Dec stored copy) shows no entry dated 1 to 14 Dec 2026.",
+          "source": "https://docs.mend.io/platform/latest/mend-platform-release-notes"
+        },
         {
           "date": "2026-11-15",
           "type": "Feature launch",
@@ -1136,8 +1223,14 @@
       "pricing_confidence": "None",
       "best_fit_for": "Engineering orgs that want reachability-driven SBOM/VEX plus governance of AI coding agents and MCP servers",
       "sources": "https://www.endorlabs.com/|https://www.endorlabs.com/learn/endor-labs-is-a-visionary-in-the-2026-gartner-r-magic-quadrant-tm-for-software-supply-chain-security",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "recent_updates": [
+        {
+          "date": "2026-12-14",
+          "type": "Feature launch",
+          "summary": "December 2026 release notes (page carries month only, exact day not stated; verified 14 Dec): SBOM exports now include approximate dependencies by default with an option to exclude them; Package Firewall policy moves to a separate PackageFirewallPolicy API resource (breaking change for REST and endorctl scripts), gains a 'curate' action that removes vulnerable or malicious versions so clients resolve a safe one (npm first, extended to Maven and Go and to minimum package age on Maven Central), adds Google Maven, Confluent and Gradle Plugin Portal registries, token authentication for Maven, PyPI, NuGet and RubyGems, and user attribution for VS Code extensions. Coding Agent Governance renames Auto Mode to AI Review, scopes policies to users by regex, shows LLM verdict details (model, rubric version, response time) in violations and can use an LLM to judge prompt injection findings. Vulnerability findings now cover Echo Containers and Echo Libraries against Echo advisories. No Beta or GA labels on the page.",
+          "source": "https://docs.endorlabs.com/releasenotes/_print"
+        },
         {
           "date": "2026-12-01",
           "type": "Feature launch",
@@ -1284,7 +1377,7 @@
       "pricing_confidence": "High",
       "best_fit_for": "Producing standards-aligned AIBOMs for third-party models during intake reviews",
       "sources": "https://github.com/aetheris-ai/aibom-generator|https://genai.owasp.org/initiatives/|https://cyclonedx.org/tool-center/",
-      "last_verified": "2026-11-23"
+      "last_verified": "2026-12-14"
     },
     {
       "tool": "agent-bom",
@@ -1312,8 +1405,14 @@
       "pricing_confidence": "High",
       "best_fit_for": "Pilots that need an MCP/agent inventory now, ahead of vendor tooling",
       "sources": "https://github.com/msaad00/agent-bom|https://www.pulsemcp.com/servers/msaad00-agent-bom|https://github.com/CycloneDX/specification/issues/895|https://pypi.org/project/agent-bom|https://github.com/koda-ai-studio/agent-bom",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-14",
       "recent_updates": [
+        {
+          "date": "2026-12-07",
+          "type": "Release",
+          "summary": "agent-bom 0.115.9 was published to PyPI on 7 Dec 2026 and 0.115.7 on 1 Dec 2026, continuing the project's rapid patch cadence after 0.115.6 (23 Nov). The PyPI feed description is unchanged: 'AI supply-chain BOM: supported agents, MCP servers and AI packages, and what each one can reach.' Release notes were not read, so the content of these patch releases is unverified.",
+          "source": "https://pypi.org/rss/project/agent-bom/releases.xml"
+        },
         {
           "date": "2026-11-23",
           "type": "Release",
@@ -1685,8 +1784,14 @@
       "pricing_confidence": "Low",
       "best_fit_for": "Existing Checkmarx One customers who want SBOM export and AI asset inventory from the same SCA scans without adding a separate SBOM tool",
       "sources": "https://checkmarx.com/product/sbom/|https://checkmarx.com/solutions/ai-supply-chain-security/|https://vmblog.com/news/checkmarx-delivers-complete-ai-asset-visibility-and-governance-for-the-software-supply-chain-closing-the-shadow-ai-gap/|https://github.com/Checkmarx/ast-cli/blob/main/internal/commands/result.go|https://checkmarx.com/blog/sbom-how-to-create-one-using-checkmarx-sca/|https://checkmarx.com/solutions/checkmarx-mcp/|https://checkmarx.com/packaging/|https://docs.checkmarx.com/en/34965-388392-checkmarx-one-sbom-reports.html",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "recent_updates": [
+        {
+          "date": "2026-12-13",
+          "type": "Release",
+          "summary": "Checkmarx One multi-tenant version 3.72 (features labelled 'General availability' 6 and 13 Dec 2026): Checkmarx Fusion reaches GA on 6 Dec 2026 (section body not read in this run; Fusion was earlier described by the vendor as a deterministic engine paired with Claude), Harness Code Repository integration (6 Dec), SCA unpacks uncompressed .tar archives in cloud scans and SCA Resolver (6 Dec), SCA data is deleted automatically with its project (13 Dec), Jira ticket links in Risk Orchestration, an ROI KPI in the Analytics executive overview, DAST, secret detection and repository health added to the Global Report, non-administrators can onboard Azure DevOps repositories (all 13 Dec). Also listed: CLI 2.3.72 (Nov 2026) adds LLM-based scanning file extensions and the Visual Studio extension 4.4.19 adds OAuth sign-in for the Checkmarx MCP server. No SBOM report or AI-BOM changes in the sections read.",
+          "source": "https://docs.checkmarx.com/en/34965-281369-multi-tenant-current.html"
+        },
         {
           "date": "2026-11-30",
           "type": "Feature launch",
@@ -1734,8 +1839,14 @@
       "pricing_confidence": "None",
       "best_fit_for": "Veracode SCA customers who need CycloneDX/SPDX SBOMs from existing policy scans or container images and prefer a single AST vendor over a dedicated SBOM manager",
       "sources": "https://docs.veracode.com/r/Generate_an_SBOM_with_the_REST_API|https://docs.veracode.com/r/veracode_sbom|https://docs.veracode.com/r/veracode_scan|https://docs.veracode.com/r/Supply_chain_management_and_SBOMs|https://docs.veracode.com/updates/r/Veracode_CLI_Updates|https://www.businesswire.com/news/home/20260128773416/en/Veracode-Releases-Platform-Enhancements-as-Software-Supply-Chain-Attacks-Surge",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "recent_updates": [
+        {
+          "date": "2026-12-10",
+          "type": "Release",
+          "summary": "Veracode updates 1 to 10 Dec 2026 are integration and IDE maintenance: GitHub Workflow Integration adds Veracode Fix for SAST requested from pull request comments (4 Dec, commercial region only) and v2.2.6 runs the SCA workflow best-effort for unsupported languages (10 Dec); Azure DevOps Workflow Integration v2.4.6 limits PR scans to the target branch (8 Dec); Veracode Scan for VS Code 1.16.6 scans Java and C# source without compiling (7 Dec); Eclipse v1.4.2 and JetBrains v1.8.2 fix Java4Shell and bump the SCA agent to 3.8.126 (10 Dec). No CLI, sbom command, SBOM API or Package Firewall updates were listed (stored copy of 13 Dec, first part of the page).",
+          "source": "https://docs.veracode.com/updates"
+        },
         {
           "date": "2026-12-01",
           "type": "Release",
@@ -1856,8 +1967,14 @@
       "pricing_confidence": "None",
       "best_fit_for": "HCL AppScan customers, especially regulated or air-gapped environments on AppScan 360, who need CycloneDX/SPDX SBOM exports from SCA without a separate SBOM platform",
       "sources": "https://help.hcl-software.com/appscan/ASoC/ent_generate_report.html|https://help.hcl-software.com/appscan/360/2.1.0/360_whats_new.html|https://www.helpnetsecurity.com/2025/09/12/hclsoftware-hclsoftware-appscan-360o-v2/|https://www.hcl-software.com/appscan/products/rapidfix|https://www.hcl-software.com/appscan/products/supply-chain-security|https://www.hcl-software.com/blog/appscan/how-software-bill-of-materials-sboms-reduce-risk-in-your-software-supply-chain",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "recent_updates": [
+        {
+          "date": "2026-12-10",
+          "type": "Release",
+          "summary": "AppScan on Cloud 10 Dec 2026 deployment contains IAST agent updates only: PHP agent 1.3.5 supports PHP 8.5.x on Ubuntu, Node.js agent 1.15.11 can connect through a proxy (HTTP_PROXY/HTTPS_PROXY or IAST_PROXY_HOST/PORT), Java agent 1.23.6 and .NET agent 1.17.6 carry security updates. No SCA, SBOM, supply chain or AI changes in the window.",
+          "source": "https://help.hcl-software.com/appscan/ASoC/appseccloud_whats_new_cm.html"
+        },
         {
           "date": "2026-11-29",
           "type": "Feature launch",

@@ -20,7 +20,7 @@
       },
       "ai_maturity": "GA",
       "ai_verified_source": "https://www.globenewswire.com/news-release/2026/03/16/3256259/0/en/Checkmarx-Redefines-Application-Security-for-the-Age-of-Agentic-Development.html",
-      "integrations": "IDE: VS Code, JetBrains, Visual Studio, Eclipse, Cursor, Windsurf | CI/CD: Jenkins, GitHub Actions, GitLab CI, Azure DevOps, Bamboo, CircleCI, TeamCity | SCM: GitHub, GitLab, Bitbucket, Azure Repos | Ticketing: Jira, ServiceNow, Azure Boards | Slack/Teams | Marketplaces: Claude Marketplace listing for Fusion, Triage Assist and Remediation Assist (US customers, Oct 2026)",
+      "integrations": "IDE: VS Code, JetBrains, Visual Studio, Eclipse, Cursor, Windsurf | CI/CD: Jenkins, GitHub Actions, GitLab CI, Azure DevOps, Bamboo, CircleCI, TeamCity | SCM: GitHub, GitLab, Bitbucket, Azure Repos | Ticketing: Jira, ServiceNow, Azure Boards | Slack/Teams | Marketplaces: Claude Marketplace listing for Fusion, Triage Assist and Remediation Assist (US customers, Oct 2026) | SCM: Harness Code Repository (GA 6 Dec 2026, SaaS Harness only, manual scans, no PR decoration) | MCP: OAuth sign-in for the Checkmarx MCP server from the Visual Studio plugin (Nov 2026)",
       "sectors_reference_customers": "Vendor claims 850+ enterprise customers; named: Best Buy (Gartner PR 2025); sectors: financial services, healthcare, government, telecom, retail (vendor site)",
       "analyst_position": "Gartner MQ AST 2026: Leader (8th time; report dated 30 Nov 2026, vendor page updated 4 Dec 2026); Gartner MQ AST 2025: Leader (7th time, furthest on Completeness of Vision; Oct 2025); Forrester Wave SAST Q3 2025: Leader (highest Current Offering score)",
       "cons_known_gaps": "Historically high false-positive volume without tuning; AI triage is the mitigation but is an Enterprise/add-on cost | Pricing opaque, sales-led; Vendr median ~$61k/yr with wide range | Remediation Assist and AI SAST are add-ons to Essentials/Professional editions | Full on-prem/air-gap only via legacy CxSAST; Checkmarx One is cloud-first | Private-equity owned; platform sprawl and licensing complexity reported by users | AI triage/remediation actions consume Checkmarx Credits; burn rate must be monitored and credit pricing is not published",
@@ -28,12 +28,24 @@
       "indicative_cost_usd": "Not published. Vendr: median $60,950/yr, range $26,400 to $205,350/yr (Checkmarx One contracts); roughly $600 to $1,500 per dev/yr implied at mid-market volumes (third-party estimate)",
       "pricing_confidence": "Medium",
       "best_fit_for": "Large enterprises wanting a single AST platform with mature SAST, strong analyst standing, and agentic remediation; consulting teams delivering multi-client managed AppSec on one console",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "sources": "https://checkmarx.com/blog/checkmarx-named-a-leader-for-the-7th-time-in-the-2025-gartner-magic-quadrant-for-application-security-testing/ | https://www.businesswire.com/news/home/20251008500376/en/Checkmarx-Named-a-Leader-in-the-2025-Gartner-Magic-Quadrant-for-Application-Security-Testing-for-Seventh-Time | https://checkmarx.com/blog/checkmarx-named-a-leader-in-the-forrester-wave-static-application-security-testing-solutions-q3-2025/ | https://www.globenewswire.com/news-release/2026/03/16/3256259/0/en/Checkmarx-Redefines-Application-Security-for-the-Age-of-Agentic-Development.html | https://www.vendr.com/marketplace/checkmarx | https://docs.checkmarx.com/en/34965-201743-deployment-guide.html",
       "product_url": "https://checkmarx.com/product/cxone-sast/",
       "is_new_entrant": false,
       "is_new_entrant_basis": "Established vendor; AI Assist agents launched 2025-2026 but not a new entrant",
       "recent_updates": [
+        {
+          "date": "2026-12-13",
+          "type": "Release",
+          "summary": "Checkmarx One 3.72 items dated 13 Dec 2026: Jira ticket links shown with findings in Risk Orchestration, ROI KPI in the Analytics executive overview, secret detection and repository health added to the Global Report, non-administrator onboarding of Azure DevOps repositories (service hooks plus PAT or Entra ID sign-in). Direct project-to-application association is listed for 17 Dec 2026 (after this window). IDE plugins released in Nov 2026: Visual Studio adds OAuth sign-in for the Checkmarx MCP server and uv.lock support; VS Code adds Checkmarx Self-Healing for Copilot Chat generated code.",
+          "source": "https://docs.checkmarx.com/en/34965-281369-multi-tenant-current.html"
+        },
+        {
+          "date": "2026-12-06",
+          "type": "Feature GA",
+          "summary": "Checkmarx One 3.72 multi-tenant release notes (page last modified 9 Dec 2026) list Checkmarx Fusion as GA on 6 Dec 2026: LLM-based scanning runs alongside rule-based SAST and returns one deduplicated result set. The Latest Innovations page earlier listed Fusion SAST as GA on 25 Oct 2026, so the 3.72 date likely reflects the multi-tenant rollout. The same release adds a Harness Code Repository integration (GA 6 Dec 2026, SaaS Harness only, no automatic scans on push or PR and no PR decoration) and SCA .tar archive unpacking.",
+          "source": "https://docs.checkmarx.com/en/34965-281369-multi-tenant-current.html"
+        },
         {
           "date": "2026-12-04",
           "type": "Feature launch",
@@ -72,10 +84,10 @@
       "type": "Commercial",
       "deployment": "SaaS only (US, EU, FedRAMP regions); no on-prem; air-gap not supported",
       "languages_coverage": "Binary/bytecode analysis: Java, .NET, JavaScript/TypeScript, Python, PHP, Ruby, Go, Kotlin, Swift, Objective-C, C/C++, Scala (3.10 from engine v2026.11, Nov 2026), COBOL, ABAP, Apex, PL/SQL and more (30+ languages); JavaScript frameworks Angular 21, NestJS 11.1.x, Node.js 24.x (Nov 2026); Veracode Fix covers 10 languages (vendor)",
-      "key_features": "Binary SAST (compiled artefact upload) with low FP policy scan | Pipeline Scan (fast, CI-friendly) and IDE Scan | Veracode Fix AI remediation for SAST and (Mar 2026) SCA | Veracode Risk Manager (ASPM, ex-Longbow) | Policy and compliance reporting, eLearning | Unified platform: SAST, DAST, SCA, container, IaC, Phylum malicious-package protection | Veracode CLI 'scan static' and 'findings static' commands for static scanning in Git workflows (CLI v2.53.0, Oct 2026) | Static Analysis Engine v2026.10 (28 Oct 2026): C# source-code scanning, JDK 27, Scala 3.9, Spring AI LLM-application analysis, improved PL/SQL, RPG and T-SQL parsing | Static Analysis Engine v2026.11 (18 Nov 2026): Angular 21, NestJS 11.1.x, Node.js 24.x, Scala 3.10, improved hard-coded credential detection (CWE-259, CWE-798) across languages with fewer false positives, .NET, COBOL, Java, Kotlin and Python detection improvements | Integration with DryRun Security (Sep 2026): Veracode findings feed DryRun's contextual AI analysis and PR review while Veracode remains the authoritative source",
+      "key_features": "Binary SAST (compiled artefact upload) with low FP policy scan | Pipeline Scan (fast, CI-friendly) and IDE Scan | Veracode Fix AI remediation for SAST and (Mar 2026) SCA | Veracode Risk Manager (ASPM, ex-Longbow) | Policy and compliance reporting, eLearning | Unified platform: SAST, DAST, SCA, container, IaC, Phylum malicious-package protection | Veracode CLI 'scan static' and 'findings static' commands for static scanning in Git workflows (CLI v2.53.0, Oct 2026) | Static Analysis Engine v2026.10 (28 Oct 2026): C# source-code scanning, JDK 27, Scala 3.9, Spring AI LLM-application analysis, improved PL/SQL, RPG and T-SQL parsing | Static Analysis Engine v2026.11 (18 Nov 2026): Angular 21, NestJS 11.1.x, Node.js 24.x, Scala 3.10, improved hard-coded credential detection (CWE-259, CWE-798) across languages with fewer false positives, .NET, COBOL, Java, Kotlin and Python detection improvements | Integration with DryRun Security (Sep 2026): Veracode findings feed DryRun's contextual AI analysis and PR review while Veracode remains the authoritative source | Veracode Scan for VS Code 1.16.6 (7 Dec 2026): source-code Static Analysis for Java and C# without a build",
       "ai_capabilities": {
         "ai_triage_false_positive_reduction": "ML-based flaw confidence and policy tuning; AI triage marketed as part of Risk Manager prioritisation (limited public detail)",
-        "ai_autofix": "Veracode Fix: suggested fixes for SAST flaws (IDE/CLI, developer selects a fix, covers >70% of detected flaws in 10 languages); Veracode Fix for SCA (Mar 2026) produces multi-file, ready-to-merge PRs (auto-PR); 'veracode fix sca' gains asynchronous Fire-and-Forget mode in CLI v2.54.0 (Oct 2026)",
+        "ai_autofix": "Veracode Fix: suggested fixes for SAST flaws (IDE/CLI, developer selects a fix, covers >70% of detected flaws in 10 languages); Veracode Fix for SCA (Mar 2026) produces multi-file, ready-to-merge PRs (auto-PR); 'veracode fix sca' gains asynchronous Fire-and-Forget mode in CLI v2.54.0 (Oct 2026); Veracode Fix for SAST can be requested from GitHub PR comments and returns a separate fix PR (GitHub Workflow Integration, 4 Dec 2026, commercial region)",
         "ai_generated_custom_rules": "Not offered",
         "ai_reachability_or_dataflow_explanation": "Data-path/call-stack detail is native; AI explanation of flaws in IDE (Veracode Fix)",
         "natural_language_query": "Not documented",
@@ -85,7 +97,7 @@
       },
       "ai_maturity": "GA",
       "ai_verified_source": "https://www.helpnetsecurity.com/2026/03/18/veracode-fix-for-sca/",
-      "integrations": "IDE: VS Code, IntelliJ/JetBrains, Visual Studio, Eclipse | CLI: Veracode CLI (package, scan static, findings static, fix) | CI/CD: Jenkins, GitHub Actions, GitLab CI, Azure DevOps, Bamboo, CircleCI | SCM: GitHub, GitLab, Bitbucket, Azure Repos | Ticketing: Jira, Azure Boards, ServiceNow | Partner: DryRun Security integration brings Veracode Static Analysis findings into DryRun's AI-native PR and code review workflows (release note 16 Sep 2026, availability label not stated)",
+      "integrations": "IDE: VS Code, IntelliJ/JetBrains, Visual Studio, Eclipse | CLI: Veracode CLI (package, scan static, findings static, fix) | CI/CD: Jenkins, GitHub Actions, GitLab CI, Azure DevOps, Bamboo, CircleCI | SCM: GitHub, GitLab, Bitbucket, Azure Repos | Ticketing: Jira, Azure Boards, ServiceNow | Partner: DryRun Security integration brings Veracode Static Analysis findings into DryRun's AI-native PR and code review workflows (release note 16 Sep 2026, availability label not stated) | GitHub Workflow Integration: Veracode Fix for SAST requested from PR comments, fix delivered as a separate PR (4 Dec 2026, commercial region)",
       "sectors_reference_customers": "Vendor: 'thousands' of teams; sectors: financial services, government/public sector (FedRAMP), healthcare, technology; named customers not listed in 2025-2026 analyst PRs",
       "analyst_position": "Gartner MQ AST 2025: Leader (11th consecutive time); Forrester Wave SAST Q3 2025: Leader; GigaOm Radar for Application Security Testing v4 (Nov 2026): Leader and Foundation Builder (vendor release 30 Nov 2026); Gartner MQ AST 2026 (30 Nov 2026) placement not yet confirmed in public sources",
       "cons_known_gaps": "SaaS-only; no on-prem or air-gapped option (blocker for regulated/sovereign clients) | Binary analysis needs compiled artefacts; slower full policy scans vs source-based tools | Per-application pricing punishes microservice estates; overage fees per extra app | Pricing opaque; Vendr median ~$24k/yr but enterprise six figures | Veracode Fix limited to 10 languages and subset of CWEs",
@@ -93,12 +105,24 @@
       "indicative_cost_usd": "Not published. Vendr: median $23,774/yr, range $9,840 to $143,693/yr; third-party estimates $50k to $120k/yr for 5 to 20 apps",
       "pricing_confidence": "Medium",
       "best_fit_for": "Regulated enterprises standardising on a SaaS AST platform with policy-driven compliance reporting and low-FP binary SAST; not for on-prem mandates",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "sources": "https://www.businesswire.com/news/home/20251010276937/en/Veracode-Named-a-Leader-in-the-Gartner-Magic-Quadrant-Application-Security-Testing-for-11th-Consecutive-Time | https://www.veracode.com/blog/leader-in-sast-forrester-wave-2025/ | https://www.helpnetsecurity.com/2026/03/18/veracode-fix-for-sca/ | https://www.vendr.com/marketplace/veracode | https://www.businesswire.com/news/home/20260728207685/en/",
       "product_url": "https://www.veracode.com/products/static-analysis/",
       "is_new_entrant": false,
       "is_new_entrant_basis": "Established vendor",
       "recent_updates": [
+        {
+          "date": "2026-12-07",
+          "type": "Release",
+          "summary": "Veracode Scan for VS Code 1.16.6 adds Static Analysis source-code scanning for Java and C# without compiling the application. On 10 Dec 2026 Veracode Scan for Eclipse 1.4.2 and JetBrains 1.8.2 shipped Java4Shell mitigations and SCA agent 3.8.126 (eMudhra certificate issue), with Eclipse also fixing missing Static Analysis results after a scan. Azure DevOps Workflow Integration 2.4.6 (8 Dec) limits PR-triggered Static, SCA and IaC scans to the PR target branch; GitHub Workflow Integration 2.2.6 (10 Dec) fixes proxy account support.",
+          "source": "https://docs.veracode.com/updates"
+        },
+        {
+          "date": "2026-12-04",
+          "type": "Feature launch",
+          "summary": "Veracode Fix for SAST in the GitHub Workflow Integration: developers can request fixes for supported Static Analysis findings from pull request comments, and the fix is opened as a separate pull request for review. Commercial region only; availability label not stated beyond the release note.",
+          "source": "https://docs.veracode.com/updates"
+        },
         {
           "date": "2026-11-30",
           "type": "Feature launch",
@@ -146,12 +170,6 @@
           "type": "Release",
           "summary": "Veracode CLI v2.53.0 adds 'scan static' and 'findings static' commands for running static scans and retrieving static findings inside Git workflows, and improves 'veracode package' for Java and C# source packaging plus a BitBake Ninja issue. No other Static Analysis or Veracode Fix entries were posted in the window.",
           "source": "https://docs.veracode.com/updates"
-        },
-        {
-          "date": "2026-09-23",
-          "type": "Release",
-          "summary": "Veracode CLI update: the 'veracode fix sca' command gets performance improvements for JavaScript projects. Same-day DAST update allows multiple teams to be assigned to a DAST target. No Static Analysis changes were listed in the window.",
-          "source": "https://docs.veracode.com/updates"
         }
       ]
     },
@@ -161,7 +179,7 @@
       "type": "Commercial (free tier)",
       "deployment": "SaaS (multi-region incl. EU, AU, US Gov); Snyk Broker for private SCM connectivity; no full on-prem; air-gap not supported",
       "languages_coverage": "Java (incl. Java SE 25 support, Sep 2026), JavaScript/TypeScript (current syntax incl. 'using' declarations, Nov 2026), Python, C#, Go, PHP (up to 8.5, Nov 2026), Ruby, Kotlin, Swift (up to 6.4, Nov 2026), Scala, C/C++, Apex, VB.NET, Groovy, Rust (beta) and others (~19 languages, vendor docs); Kong Gateway plugins in Python, JS/TS and Go analysed from Nov 2026",
-      "key_features": "Fast symbolic-AI SAST engine (DeepCode) with real-time IDE scanning | Snyk Agent Fix: verified AI fixes in IDE with re-scan loop | Snyk Studio / MCP server for AI coding assistants | Unified developer platform: Code, Open Source, Container, IaC, AppRisk (ASPM) | PR checks and security gates | Evo AI security products (AI-SPM, Continuous Offensive Security, Agentic Development Security) | CLI 'snyk studio' command (experimental, Sep 2026) wires Snyk scanning into AI coding tools; 'snyk fix --agentic' with severity/breakability filters and, from CLI v1.1309.0 (Nov 2026), '--asr' options to fix Agentic Security Review findings with per-issue outcome reporting | October 2026 engine update (announced 12 Oct, live 26 Oct 2026 per vendor post): config-aware import resolution (go.mod, tsconfig paths), broader Java/PHP/Go/Ruby/C# detection, new Mass Assignment (Spring) and SSRF (Ruby) rules, Mako template engine support removed | November 2026 engine update (live 23 Nov 2026): PHP 8.5, Swift 6.4, JS/TS 'using' declarations, Kong Gateway plugin analysis, new Django CSRF, Flask, JWT, JS command injection and prototype pollution, PHP cookie and Java SQLi detections, cross-module data flow for Go/TS/JS | HTML reports for 'snyk code test' (CLI v1.1308.0) and for 'snyk test' without preview flags (v1.1308.1, Oct 2026) | ADS installer ships Snyk Studio through the Snyk CLI as one package (Nov 2026)",
+      "key_features": "Fast symbolic-AI SAST engine (DeepCode) with real-time IDE scanning | Snyk Agent Fix: verified AI fixes in IDE with re-scan loop | Snyk Studio / MCP server for AI coding assistants | Unified developer platform: Code, Open Source, Container, IaC, AppRisk (ASPM) | PR checks and security gates | Evo AI security products (AI-SPM, Continuous Offensive Security, Agentic Development Security) | CLI 'snyk studio' command (experimental, Sep 2026) wires Snyk scanning into AI coding tools; 'snyk fix --agentic' with severity/breakability filters and, from CLI v1.1309.0 (Nov 2026), '--asr' options to fix Agentic Security Review findings with per-issue outcome reporting | October 2026 engine update (announced 12 Oct, live 26 Oct 2026 per vendor post): config-aware import resolution (go.mod, tsconfig paths), broader Java/PHP/Go/Ruby/C# detection, new Mass Assignment (Spring) and SSRF (Ruby) rules, Mako template engine support removed | November 2026 engine update (live 23 Nov 2026): PHP 8.5, Swift 6.4, JS/TS 'using' declarations, Kong Gateway plugin analysis, new Django CSRF, Flask, JWT, JS command injection and prototype pollution, PHP cookie and Java SQLi detections, cross-module data flow for Go/TS/JS | HTML reports for 'snyk code test' (CLI v1.1308.0) and for 'snyk test' without preview flags (v1.1308.1, Oct 2026) | ADS installer ships Snyk Studio through the Snyk CLI as one package (Nov 2026) | Post-quantum cryptography rule flagging public-key algorithms needing migration (low severity, 21 languages, 4 Dec 2026) | Admin setting for .snyk exclusions in Code scans (Dec 2026)",
       "ai_capabilities": {
         "ai_triage_false_positive_reduction": "ML-driven prioritisation; DeepCode engine trained on curated dataset; explicit 'AI triage' agent not documented as separate product",
         "ai_autofix": "Snyk Agent Fix (ex-DeepCode AI Fix): agentic loop (generate, verify by re-scan, retry) suggests fixes in IDE plugin; developer applies; no auto-PR for SAST fixes (docs, May 2026); CLI 'snyk fix --agentic' gains '--asr --asr-report' options to fix Agentic Security Review findings, per-issue outcome reporting and partial-fix exit code 0 (CLI v1.1309.0, 19 Nov 2026)",
@@ -182,12 +200,24 @@
       "indicative_cost_usd": "Team $25/dev/month list (max 10 devs, 1,000 Code tests/mo); Enterprise custom, third-party median ~$45k/yr; ~$1,000 to $1,300 per dev/yr commonly cited (Low confidence)",
       "pricing_confidence": "High (Team list) / Medium (Enterprise)",
       "best_fit_for": "Developer-first organisations on cloud SCMs wanting fast IDE/PR feedback plus SCA and container in one tool; teams heavy on AI coding assistants",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "sources": "https://snyk.io/blog/snyk-named-a-leader-in-the-2025-gartner-r-magic-quadrant-tm-for-application/ | https://snyk.io/blog/snyk-named-a-leader-in-the-2025-forrester-sast-wave-sast-solutions-q3-2025/ | https://docs.snyk.io/scan-fix-and-prevent/scan-with-snyk/snyk-code/manage-code-vulnerabilities/fix-code-vulnerabilities-automatically | https://snyk.io/plans/ | https://siliconangle.com/2026/06/23/snyk-launches-evo-agentic-development-security-police-ai-coding-agents/",
       "product_url": "https://snyk.io/product/snyk-code/",
       "is_new_entrant": false,
       "is_new_entrant_basis": "Established vendor",
       "recent_updates": [
+        {
+          "date": "2026-12-03",
+          "type": "Feature launch",
+          "summary": "Snyk Code adds a low-severity rule that flags public-key cryptography needing a post-quantum migration plan (short RSA keys, DSA, some elliptic curves), live from 4 Dec 2026 across 21 languages. A companion Snyk API & Web check (4 Dec) raises a Medium finding when a target does not negotiate the hybrid X25519MLKEM768 key exchange.",
+          "source": "https://updates.snyk.io/"
+        },
+        {
+          "date": "2026-12-03",
+          "type": "Release",
+          "summary": "New admin setting controls whether .snyk file exclusions apply to Snyk Code scans (enabled by default); disabling it scans all files and also turns off .dcignore rules in the CLI and IDEs. Snyk CLI v1.1309.1 (4 Dec) is a maintenance release patching several CVEs in bundled components. ADS installer v1.99.0 (3 Dec) adds a 24-hour sync job that updates ADS components without an MDM push.",
+          "source": "https://updates.snyk.io/"
+        },
         {
           "date": "2026-12-01",
           "type": "Feature launch",
@@ -235,18 +265,6 @@
           "type": "Release",
           "summary": "Analyst placement: Snyk is named a Leader in The Forrester Wave: Agentic Development Security Tools, Q4 2026, with the highest score in the Strategy category and highest possible scores in the vision, roadmap and partner-ecosystem criteria and in AI dynamic testing, AI coding guardrails, autonomous proprietary code remediation and developer experience (vendor blog quoting Forrester; vendor count and other placements not stated). Dated before the window but not previously recorded.",
           "source": "https://snyk.io/blog/snyk-named-leader-forrester-wave-agentic-development-security-tools-q4-2026/"
-        },
-        {
-          "date": "2026-10-29",
-          "type": "Feature GA",
-          "summary": "Snyk now supports Python 3.15 at general availability for projects scanned through the CLI and SCM integrations; projects that do not declare a Python version must be set to 3.15 in the UI. Same day, Snyk API & Web checks extended to Extra Hosts (DAST, not SAST). The Kubernetes connector reached end of life on 2 Nov 2026 (container module). No Snyk Code engine, Agent Fix, Studio or MCP posts were published in the window.",
-          "source": "https://updates.snyk.io/python-3-15-support-is-now-available/"
-        },
-        {
-          "date": "2026-10-26",
-          "type": "Release",
-          "summary": "Snyk Code October 2026 engine update went live on 26 Oct 2026 as scheduled in the vendor post (post dated 12 Oct 2026): deeper analysis across Java, Kotlin, Go, TypeScript/JavaScript, Python, C#, PHP and Ruby, config-aware import resolution (go.mod, tsconfig/jsconfig path aliases), a PHP boolean-typing fix that surfaces previously skipped XSS, path traversal and SQLi findings, new Spring Mass Assignment and Ruby SSRF rules, and new library coverage (Spring Data MongoDB, AWS SDK DynamoDB, Apache Commons FileUpload, Google BigQuery, Bootbox, d3). Snyk warns projects may see a jump in findings on their next scan (vendor claim). Mako is dropped as a supported Python template engine.",
-          "source": "https://updates.snyk.io/snyk-code-october-update/"
         }
       ]
     },
@@ -277,12 +295,18 @@
       "indicative_cost_usd": "Code Security $30/active committer/month ($360/yr) list; Secret Protection $19/month; Code Quality $10/month plus usage-based AI billing (effective Apr 2025 / Jul 2026)",
       "pricing_confidence": "High",
       "best_fit_for": "GitHub-centric engineering organisations wanting zero-friction SAST in PRs with transparent per-committer pricing and an open query language for custom rules",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-12-14",
       "sources": "https://github.blog/changelog/2025-03-04-introducing-github-secret-protection-and-github-code-security/ | https://docs.github.com/en/code-security/code-scanning/managing-code-scanning-alerts/responsible-use-autofix-code-scanning | https://github.blog/changelog/2026-07-20-github-code-quality-is-now-generally-available/ | https://www.forrester.com/blogs/announcing-the-forrester-wave-static-application-security-testing-solutions-and-buyers-guide-ai-brings-opportunity-to-sast-solutions",
       "product_url": "https://github.com/security/advanced-security",
       "is_new_entrant": false,
       "is_new_entrant_basis": "Established; Code Security SKU re-packaged Apr 2025",
       "recent_updates": [
+        {
+          "date": "2026-12-04",
+          "type": "Release",
+          "summary": "CodeQL 2.27.5 and 2.27.6 shipped to github.com code scanning. 2.27.5 adds a Rust unsafe-deserialization query, tracks model-generated arguments to MCP server tool, resource and prompt handlers in the official MCP SDKs and fastmcp (JS/TS and Python, under the opt-in 'ai' threat model), follows Zod parse results, Reactor Mono in Java and property patterns in C#, and raises precision in Java weak-crypto, SSRF and redirect queries and the Python tarslip query. 2.27.6 updates the bundled JDK to Temurin 25.0.5.1 to mitigate the Java4Shell issue (CVE-2026-114938). Included in a future GHES 3.24 release; older GHES can upgrade CodeQL manually.",
+          "source": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/"
+        },
         {
           "date": "2026-11-04",
           "type": "Release",
@@ -336,12 +360,6 @@
           "type": "Feature launch",
           "summary": "Security overview now shows code scanning AI Scan metrics (13 Oct) and AI Scan enablement status per repository (6 Oct), giving admins visibility of AI Scan rollout ahead of its GA. Same week: GitHub Code Quality finding dismissals and reopenings are now written to the audit log.",
           "source": "https://github.blog/changelog/2026-10-13-code-scanning-ai-scan-metrics-in-security-overview"
-        },
-        {
-          "date": "2026-10-09",
-          "type": "Release",
-          "summary": "CodeQL 2.27.2 improves C++, Go, Rust and JavaScript analysis (changelog title; per-language query details not read).",
-          "source": "https://github.blog/changelog/2026-10-09-codeql-2-27-2-improves-c-go-rust-and-javascript-analysis"
         }
       ]
     },
@@ -372,17 +390,29 @@
       "indicative_cost_usd": "Ultimate: custom pricing as of Sep 2026 (historically $99/user/month, ~$1,188/user/yr list); Premium $29/user/month does not include Advanced SAST",
       "pricing_confidence": "Medium",
       "best_fit_for": "GitLab-standardised enterprises, sovereign/air-gapped environments needing on-prem SAST plus AI with self-hosted models",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "sources": "https://docs.gitlab.com/user/application_security/sast/gitlab_advanced_sast/ | https://softprom.com/the-forrester-wave-sast-analyzing-the-positions-of-veracode-opentext-and-gitlab | https://about.gitlab.com/pricing/ | https://about.gitlab.com/blog/quick-vulnerability-remediation-with-gitlab-advanced-sast-duo-ai/",
       "product_url": "https://about.gitlab.com/solutions/application-security-testing/",
       "is_new_entrant": false,
       "is_new_entrant_basis": "Established vendor",
       "recent_updates": [
         {
+          "date": "2026-12-09",
+          "type": "Release",
+          "summary": "Patch release 19.6.3, 19.5.10 and 19.4.12 fixes 30 vulnerabilities (2 High, 22 Medium, 6 Low), including CVE-2026-109113 (CVSS 8.5, authenticated user could run code in MR pipelines and reach protected-branch secrets and runners), CVE-2026-137111 (CVSS 7.6, composite identity token running pipelines on protected branches) and CVE-2026-13349 (CVSS 6.5, bypass of scan execution policies). Five CVEs affect GitLab Duo Agent Platform access controls. No SAST analyzer changes listed.",
+          "source": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/"
+        },
+        {
           "date": "2026-11-30",
           "type": "Feature launch",
           "summary": "Analyst placement: GitLab states it was named a Leader in the 2026 Gartner Magic Quadrant for Application Security Testing (report dated 2026-11-30, authors Jason Gross, Aaron Lord, Jeff Arias), recognised for Ability to Execute and Completeness of Vision (vendor claim). The GitLab resource page is undated; the entry uses the report date.",
           "source": "https://about.gitlab.com/resources/gartner-mq-appsec/"
+        },
+        {
+          "date": "2026-11-20",
+          "type": "Release",
+          "summary": "Backfilled, outside the window: critical patch release 19.6.1, 19.5.8 and 19.4.10 (backported to 19.3.10, 19.2.11, 19.1.11, 19.0.12 and 18.11.15 on 25 Nov) fixes CVE-2026-132825, a heap buffer overflow in Ruby string case conversion rated Critical by the Ruby security team (MITRE CVSS 7.4) with possible remote code execution. No SAST or Duo changes.",
+          "source": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-1-released"
         },
         {
           "date": "2026-11-19",
@@ -447,7 +477,7 @@
       },
       "ai_maturity": "GA",
       "ai_verified_source": "https://www.sonarsource.com/company/press-releases/sonarqube-server-2026-5-lta-release/",
-      "integrations": "IDE: VS Code, JetBrains, Visual Studio, Eclipse (SonarQube for IDE) | CI/CD: Jenkins, GitHub Actions, GitLab CI, Azure DevOps, Bitbucket Pipelines; OIDC-based analysis without stored tokens for GitHub Actions and GitLab CI on SonarQube Cloud (Nov 2026) | SCM: GitHub, GitLab, Bitbucket, Azure DevOps (PR decoration); bulk organisation-wide repository import on SonarQube Cloud for GitHub, GitLab, Azure DevOps and Bitbucket (Oct 2026); native GitHub Enterprise Server integration on SonarQube Cloud (GA, EU and US, 20 Nov 2026); automatic analysis for Bitbucket Cloud without pipelines (18 Nov 2026) | Ticketing: Jira (Enterprise), webhooks",
+      "integrations": "IDE: VS Code, JetBrains, Visual Studio, Eclipse (SonarQube for IDE) | CI/CD: Jenkins, GitHub Actions, GitLab CI, Azure DevOps, Bitbucket Pipelines; OIDC-based analysis without stored tokens for GitHub Actions and GitLab CI on SonarQube Cloud (Nov 2026) | SCM: GitHub, GitLab, Bitbucket, Azure DevOps (PR decoration); bulk organisation-wide repository import on SonarQube Cloud for GitHub, GitLab, Azure DevOps and Bitbucket (Oct 2026); native GitHub Enterprise Server integration on SonarQube Cloud (GA, EU and US, 20 Nov 2026); automatic analysis for Bitbucket Cloud without pipelines (18 Nov 2026) | Ticketing: Jira (Enterprise), webhooks | SonarQube Cloud support for self-managed GitLab instances on custom domains (GitLab Managed Server: auth, org binding, onboarding, MR decoration; 10 Dec 2026)",
       "sectors_reference_customers": "Vendor: 7M+ developers, 500k+ organisations; named on site: Barclays, IBM, Samsung, Cognizant (historical); broad sectors",
       "analyst_position": "Forrester Wave SAST Q3 2025: evaluated (Sonar one of 10; placement not disclosed publicly, unverified); Gartner MQ AST 2025: not included (third-party report)",
       "cons_known_gaps": "Security depth still behind dedicated SAST leaders (fewer sinks/sources, no binary analysis) | Taint analysis only in Developer edition and above; Advanced Security is an extra SKU | LoC-based pricing scales steeply on large monoliths | AI features on Server still need an LLM endpoint (cloud provider, proxy or BYO), which complicates fully air-gapped use; agents limited to Enterprise and Data Center editions | Vortex is consumption-priced (metered by tool calls), adding a variable cost line | Rapid AI product churn (Gitar, Vortex, agents) with limited independent validation | Security Hotspots deprecation (2026.5) requires an admin-run migration of hotspot findings",
@@ -455,12 +485,24 @@
       "indicative_cost_usd": "Cloud Team from $34/month (promo, list $68) for 100k LoC incl. Advanced Security; Server Developer historically from ~$750/yr (100k LoC) to Enterprise ~$20k+/yr (1M LoC); Data Center from ~$130k/yr (third-party figures)",
       "pricing_confidence": "High (Cloud list) / Medium (Server)",
       "best_fit_for": "Teams that want quality and security in one gate, on-prem friendly, cost-effective for smaller codebases; complement rather than replacement for enterprise SAST",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-14",
       "sources": "https://www.sonarsource.com/products/sonarqube/advanced-security/ | https://www.sonarsource.com/plans-and-pricing/ | https://www.prnewswire.com/news-releases/sonar-launches-sonar-vortex-and-sonarqube-remediation-agent-to-improve-agentic-effectiveness-302814173.html | https://www.sonarsource.com/company/press-releases/sonar-acquires-gitar/ | https://appsecsanta.com/sonarqube",
       "product_url": "https://www.sonarsource.com/products/sonarqube/",
       "is_new_entrant": false,
       "is_new_entrant_basis": "Established vendor",
       "recent_updates": [
+        {
+          "date": "2026-12-10",
+          "type": "Feature launch",
+          "summary": "SonarQube Cloud now supports self-managed GitLab instances on custom domains (GitLab Managed Server): authentication, organisation binding, repository onboarding and merge request decoration with CI status checks. Listed as available now on the Cloud what's new page.",
+          "source": "https://www.sonarsource.com/products/sonarqube/cloud/whats-new/"
+        },
+        {
+          "date": "2026-12-07",
+          "type": "Feature launch",
+          "summary": "SonarQube Cloud Enterprise: architecture assertions entered open beta at no extra cost. Architects define Deny and Exclusive-allow dependency rules at organisation level; deviations surface as standard coding issues that can affect pull request quality gates. Covers Java, C#, JavaScript, TypeScript and Python. A governance feature rather than SAST.",
+          "source": "https://www.sonarsource.com/products/sonarqube/cloud/whats-new/"
+        },
         {
           "date": "2026-11-20",
           "type": "Feature GA",
@@ -508,18 +550,6 @@
           "type": "Feature launch",
           "summary": "Sonar joined the OpenAI Daybreak Defense Network (cyber partner programme), gaining access to OpenAI GPT Cyber Models, which it says expand the guided reasoning behind the SonarQube Hunter Agent for logic and access-control flaw detection. Sonar states it can now deploy the models across multiple products but gives no availability dates; Remediation Agent and Vortex are not named.",
           "source": "https://www.sonarsource.com/company/press-releases/sonar-joins-openai-daybreak-cyber-partner-program/"
-        },
-        {
-          "date": "2026-10-13",
-          "type": "Feature launch",
-          "summary": "SonarQube Cloud: bulk import for Azure DevOps and Bitbucket lets administrators import every repository in an organisation in one action with live progress and a downloadable summary report, matching the existing bulk import for GitHub and GitLab.",
-          "source": "https://www.sonarsource.com/products/sonarqube/cloud/whats-new/"
-        },
-        {
-          "date": "2026-09-29",
-          "type": "Release",
-          "summary": "SonarQube Server 2026.5 LTA brings the agentic features previously limited to SonarQube Cloud to self-managed deployments: Sonar Vortex, Remediation Agent and Hunter Agent are GA for Enterprise and Data Center editions (vendor press release), with central LLM provider configuration (AWS Bedrock, Azure AI Foundry, custom gateway or proxy). Release notes for 2026.5 also list C/C++ taint analysis reaching GA, SCA reachability for Java, C# and Python, new R and MuleSoft DataWeave analysis, and Security Hotspots replaced by standard security issues. As a long-term release it also rolls up earlier 2026 features such as the embedded MCP server (2026.3).",
-          "source": "https://www.sonarsource.com/company/press-releases/sonarqube-server-2026-5-lta-release/"
         }
       ]
     },
@@ -536,7 +566,7 @@
         "ai_generated_custom_rules": "Assistant can generate custom Semgrep rules from natural-language prompts and from triage patterns (vendor docs)",
         "ai_reachability_or_dataflow_explanation": "Assistant explains dataflow and why a finding matters; taint trace native in Pro",
         "natural_language_query": "Rule generation from NL; no free-form query over findings documented",
-        "agent_mcp_ide_agent_integration": "Semgrep MCP server (open source) for Cursor/Claude Code/Copilot; hosted MCP server for the Semgrep AppSec Platform in public beta (week of 2 Nov 2026) for Claude Code, Codex, Cursor, VS Code and other MCP clients to search and triage findings, run scans and manage policies, honouring platform permissions, with a read-only URL and bundled in the Guardian plugin; IDE extensions; Semgrep Guardian runs inside Claude Code and Codex with the fixed guardian-default ruleset on a Semgrep-hosted server (Codex support week of 5 Oct 2026) and in GitHub Copilot CLI (public beta, macOS and Linux, Nov 2026); Guardian Policies and local developer rules GA for all organisations (week of 26 Oct 2026, up to 1,000 organisation rules and 50 local rules per scan) and Guardian warns about known-malicious IDE extensions; Cursor Origin support in public beta (week of 28 Sep 2026); Semgrep plugin for ChatGPT and Codex connects to the hosted MCP server, and projects can be archived from an MCP client (public beta, week of 16 Nov 2026); Semgrep Guardian reporting (public beta) and org-wide observe-only mode (week of 16 Nov 2026)",
+        "agent_mcp_ide_agent_integration": "Semgrep MCP server (open source) for Cursor/Claude Code/Copilot; hosted MCP server for the Semgrep AppSec Platform in public beta (week of 2 Nov 2026) for Claude Code, Codex, Cursor, VS Code and other MCP clients to search and triage findings, run scans and manage policies, honouring platform permissions, with a read-only URL and bundled in the Guardian plugin; IDE extensions; Semgrep Guardian runs inside Claude Code and Codex with the fixed guardian-default ruleset on a Semgrep-hosted server (Codex support week of 5 Oct 2026) and in GitHub Copilot CLI (public beta, macOS and Linux, Nov 2026); Guardian Policies and local developer rules GA for all organisations (week of 26 Oct 2026, up to 1,000 organisation rules and 50 local rules per scan) and Guardian warns about known-malicious IDE extensions; Cursor Origin support in public beta (week of 28 Sep 2026); Semgrep plugin for ChatGPT and Codex connects to the hosted MCP server, and projects can be archived from an MCP client (public beta, week of 16 Nov 2026); Semgrep Guardian reporting (public beta) and org-wide observe-only mode (week of 16 Nov 2026); hosted MCP server adds admin tools (project tags, user roles, AI credit usage) and permission-aware error messages, available to self-service Guardian trials (week of 30 Nov 2026, public beta)",
         "llm_generated_code_scanning": "Marketed for scanning AI-generated code in PRs",
         "model_used_or_byo_llm": "OpenAI / Anthropic via Semgrep cloud; AI provider settings offer Automatic (Semgrep-managed provider list incl. Amazon Bedrock, Cloudflare Workers AI and OpenAI; organisations on default providers moved to Automatic mode week of 12 Oct 2026) or Manual selection; direct Anthropic API key connections for Autotriage and Autofix added (bring-your-own-key, week of 12 Oct 2026); from week of 2 Nov 2026 Agentic Workflows and AI-powered detection can run entirely on customer keys for OpenAI, Anthropic, Google Gemini, xAI and Microsoft Foundry (Autofix not yet); Azure OpenAI setups require a Base model field; xAI provider renamed SpaceXAI"
       },
@@ -550,7 +580,7 @@
       "indicative_cost_usd": "Third-party: Teams Code ~$30 to $40/contributor/month ($360 to $480/yr); Vendr list range $40 to $80/dev/month, median contract $54k/yr",
       "pricing_confidence": "Medium",
       "best_fit_for": "AppSec teams that want to write and own rules, fast PR feedback, and AI triage to keep noise down; consulting teams building reusable client-specific rule packs",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "sources": "https://semgrep.dev/blog/2025/announcing-ai-noise-filtering-and-triage-memories/ | https://www.prnewswire.com/news-releases/semgrep-recognized-in-the-2025-gartner-magic-quadrant-for-application-security-testing-302583749.html | https://www.vendr.com/marketplace/semgrep | https://github.com/semgrep/semgrep | https://www.augmentcode.com/tools/best-ai-sast-tools",
       "product_url": "https://semgrep.dev/products/semgrep-code/",
       "is_new_entrant": false,
@@ -561,6 +591,12 @@
           "type": "Feature launch",
           "summary": "Analyst placement: Semgrep says it was recognized in the 2026 Gartner Magic Quadrant for Application Security Testing (report dated 2026-11-30). The blog does not state the quadrant placement. Semgrep frames its position around Semgrep Multimodal (deterministic rules plus AI reasoning) and Semgrep Guardian for AI coding workflows (vendor claim).",
           "source": "https://semgrep.dev/blog/2026/semgrep-recognized-in-2026-gartner-magic-quadrant/"
+        },
+        {
+          "date": "2026-11-30",
+          "type": "Feature launch",
+          "summary": "Week of 30 Nov 2026 release notes (items not individually dated): the hosted MCP server (public beta) gains tools to rename or delete project tags, list users and change roles and check AI credit usage, is opened to self-service Guardian trials, and returns explanatory errors naming missing permissions instead of unknown-tool or 403 responses. Semgrep CE 1.187.0 reduces scan overhead with faster taint-rule evaluation and better prefilters for case-insensitive regexes. Private GitHub Apps created from 4 Dec 2026 request issue read and issue-comment permissions. Supply Chain scanning in Guardian is GA (flags vulnerable dependency versions when an AI agent changes a lockfile).",
+          "source": "https://docs.semgrep.dev/release-notes"
         },
         {
           "date": "2026-11-16",
@@ -609,12 +645,6 @@
           "type": "Release",
           "summary": "Week of 21 Sep 2026 release notes: SCIM provisioning of users and groups from identity providers such as Okta and Microsoft Entra ID is in public beta, the billing interface was redesigned, and Supply Chain now shows active or recent incidents at the top of the Advisories page. No Semgrep Code or Assistant changes listed.",
           "source": "https://docs.semgrep.dev/release-notes/2026-09-21"
-        },
-        {
-          "date": "2026-09-14",
-          "type": "Release",
-          "summary": "Week of 14 Sep 2026 release notes: Semgrep Guardian now reports setup, scan summary and sign-in status inside AI coding agents; Agentic Workflows issues exportable as CSV via UI and API; AI-Powered Detection scheduled scans now honour configured branches.",
-          "source": "https://docs.semgrep.dev/release-notes/2026-09-14"
         }
       ]
     },
@@ -702,7 +732,7 @@
         "ai_generated_custom_rules": "AI-powered checker for IDOR in JS/TS (Jul 2026); user AI-generated custom checkers not documented",
         "ai_reachability_or_dataflow_explanation": "Coverity path/event trace native; Assist explains findings",
         "natural_language_query": "Not documented",
-        "agent_mcp_ide_agent_integration": "Coverity MCP server lets agents trigger local scans and pull findings; Signal integrates with AI coding agents",
+        "agent_mcp_ide_agent_integration": "Coverity MCP server lets agents trigger local scans and pull findings; Signal integrates with AI coding agents; Polaris MCP Server (Dec 2026) supersedes the Findings/Issue Management MCP and adds test management and SCM connectivity checks",
         "llm_generated_code_scanning": "Signal is explicitly positioned to secure AI-generated code; Rapid Scan Static adds security analysis for code using the Anthropic and OpenAI SDKs and LangChain (Oct 2026)",
         "model_used_or_byo_llm": "Customer's choice of LLM (BYO) for Coverity AI triage; Signal agents can run on customer infrastructure or Black Duck-managed endpoints with a different provider/model per agent, results uploaded to Polaris as SARIF (Sep 2026); Assist model not disclosed"
       },
@@ -716,12 +746,18 @@
       "indicative_cost_usd": "Not publicly disclosed; third-party estimates typically $50k+/yr entry for enterprise Coverity",
       "pricing_confidence": "Low",
       "best_fit_for": "Embedded, automotive, medical device and safety-critical C/C++ estates needing coding-standard compliance and on-prem/air-gap; not the fastest choice for web-app dev teams",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "sources": "https://news.blackduck.com/2025-10-14-Black-Duck-Named-a-Leader-in-the-2025-Gartner-R-Magic-Quadrant-TM-for-Application-Security-Testing-for-Eighth-Consecutive-Time | https://www.itsecurityguru.org/2026/07/14/black-duck-adds-ai-powered-triage-and-cra-ready-checks-to-coverity-static-analysis/ | https://news.blackduck.com/2026-03-23-Black-Duck-Signal-Sets-a-New-Standard-for-Securing-AI-Generated-Code | https://www.prnewswire.com/news-releases/introducing-black-duck-signal-agentic-ai-application-security-for-modern-development-302637175.html",
       "product_url": "https://www.blackduck.com/static-analysis-tools-sast/coverity.html",
       "is_new_entrant": false,
       "is_new_entrant_basis": "Established; Black Duck spun out of Synopsys Oct 2024",
       "recent_updates": [
+        {
+          "date": "2026-12-14",
+          "type": "Feature launch",
+          "summary": "Polaris platform release notes, December 2026 section (month-level date, entries not individually dated; verified 14 Dec 2026): a new Polaris MCP Server replaces the Findings/Issue Management MCP, adding test management and SCM connectivity checks (old MCP supported for three months); Coverity 2026.9.1 supported with security hardening (untrusted intermediate CAs removed, Tomcat upgrade, action required) and a fix for the SAST duration slowdown in 2026.9.0, Coverity 2025.9.1 support removed; Bridge CLI 4.6.1 uses the correct Rapid Scan Static binary on macOS ARM64, drops macOS Intel, fixes SAST fix PRs on CRLF files; OWASP Top 10 2025 supported in filters, policies, reports and dashboards; Azure DevOps issue tracking gains field mapping; Azure DevOps global PATs retire 27 Jan 2027 with OAuth planned.",
+          "source": "https://docs.blackduck.com/r/polaris/black-duck-polaris-platform/polaris-release-notes.html"
+        },
         {
           "date": "2026-12-04",
           "type": "Feature launch",
@@ -775,7 +811,7 @@
       "indicative_cost_usd": "Not publicly disclosed (sales-led)",
       "pricing_confidence": "None",
       "best_fit_for": "Enterprises with existing IBM/HCL estates, on-prem mandates, and combined SAST+DAST needs; lower-cost Leader alternative in RFPs",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "sources": "https://www.hcl-software.com/appscan/gartner-application-security-testing-report-2025 | https://www.hcl-software.com/appscan/products/rapidfix | https://help.hcl-software.com/appscan/360/2.1.0/360_whats_new.html | https://github.com/marketplace/actions/hcl-appscan-codesweep",
       "product_url": "https://www.hcl-software.com/appscan",
       "is_new_entrant": false,
@@ -911,12 +947,18 @@
       "indicative_cost_usd": "Not publicly disclosed; third-party median ~$36,000/yr",
       "pricing_confidence": "Low",
       "best_fit_for": "Java/.NET-heavy enterprises that want runtime-verified findings (IAST) plus SAST for pipelines, and a managed option (Contrast One) for lean security teams",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "sources": "https://www.contrastsecurity.com/security-influencers/visionary-2025-gartner-magic-quadrant-for-application-security-testing | https://docs.contrastsecurity.com/en/contrast-ai-smartfix.html | https://www.helpnetsecurity.com/2025/06/09/contrast-security-northstar/ | https://appsecsanta.com/application-security/appsec-pricing-guide",
       "product_url": "https://www.contrastsecurity.com/contrast-scan",
       "is_new_entrant": false,
       "is_new_entrant_basis": "Established vendor",
       "recent_updates": [
+        {
+          "date": "2026-12-02",
+          "type": "Release",
+          "summary": "Hosted platform release notes, 2 Dec 2026 (Northstar and .NET agent): role-based permissions for editing CVE Shield application and default policies, per-application and per-CVE policy overrides from the detail drawers, a new platform licence model with contract and usage reporting including add-ons, a redesigned Observations, Issues and Incidents layout, and CVE Shield support in the .NET agent. No Contrast Scan (SAST) or AI SmartFix changes; the Scan release notes page shows no entry after 9 Sep 2026.",
+          "source": "https://docs.contrastsecurity.com/en/release-hosted.html"
+        },
         {
           "date": "2026-10-07",
           "type": "Feature launch",
@@ -952,7 +994,7 @@
       "indicative_cost_usd": "Basic $300/month (10 users, ~$360/user/yr), Pro $600/month, Advanced from $600/month; Enterprise custom; 10% off annual (published Sep 2026)",
       "pricing_confidence": "High",
       "best_fit_for": "Mid-market and scale-ups that want one affordable console with AI autofix and transparent pricing; consulting teams servicing SMB clients",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "sources": "https://www.aikido.dev/pricing | https://www.aikido.dev/features/autofix | https://www.aikido.dev/blog/launching-opengrep-why-we-forked-semgrep | https://appsecsanta.com/aikido",
       "product_url": "https://www.aikido.dev/",
       "is_new_entrant": false,
@@ -1079,7 +1121,7 @@
       "type": "Open-core (Bearer CLI OSS; Cycode platform commercial)",
       "deployment": "Cycode SaaS (multi-region) with hybrid scanning agents; on-prem: Cycode offers self-hosted options for regulated clients (unverified detail); Bearer CLI runs anywhere incl. air-gap",
       "languages_coverage": "Bearer CLI: Ruby, JavaScript/TypeScript, Java, PHP, Go, Python (plus C# beta); Cycode SAST expands via additional engines to 20+ languages (vendor)",
-      "key_features": "Bearer: privacy/data-flow aware SAST (sensitive data detection) with fast CLI | Cycode Complete ASPM: SAST, SCA, secrets, IaC, CI/CD posture, pipeline security in one graph | Sep 2026: Agentic Code Scanning and Attack Chaining (LLM plans from threat model, validates exploitability) | AI-generated rule configuration and AI exploitability triage | Cygives free OSS tools (Bearer, Raven, Cimon) | Workstation Protection: real-time package-install interception and cooldown policies on developer machines (early access, Sep 2026) | Cycode MCP Server bringing security intelligence into AI-native development tools and Cycode AI / Maestro for automated security investigations (named in Oct 2026 press release, vendor claim) | Citizen Developer Security: inventory of citizen developers, their unmanaged codebases and AI tools, guardrails and code/dependency/secret/cloud-config checks on agent-generated code (private preview, 4 Nov 2026)",
+      "key_features": "Bearer: privacy/data-flow aware SAST (sensitive data detection) with fast CLI | Cycode Complete ASPM: SAST, SCA, secrets, IaC, CI/CD posture, pipeline security in one graph | Sep 2026: Agentic Code Scanning and Attack Chaining (LLM plans from threat model, validates exploitability) | AI-generated rule configuration and AI exploitability triage | Cygives free OSS tools (Bearer, Raven, Cimon) | Workstation Protection: real-time package-install interception and cooldown policies on developer machines (early access, Sep 2026) | Cycode MCP Server bringing security intelligence into AI-native development tools and Cycode AI / Maestro for automated security investigations (named in Oct 2026 press release, vendor claim) | Citizen Developer Security: inventory of citizen developers, their unmanaged codebases and AI tools, guardrails and code/dependency/secret/cloud-config checks on agent-generated code (private preview, 4 Nov 2026) | Offensive Security module with Cycode Red agentic pentesting (private access), DAST and exploit-verified remediation PRs (2 Dec 2026)",
       "ai_capabilities": {
         "ai_triage_false_positive_reduction": "AI exploitability triage and ranking; agentic scanning 'disproves' findings before developer review (GA Sep 2026 per PR)",
         "ai_autofix": "AI-powered code resolution / fix suggestions in PR (suggested); auto-PR not confirmed",
@@ -1100,12 +1142,18 @@
       "indicative_cost_usd": "Not publicly disclosed (Cycode); $0 for Bearer CLI",
       "pricing_confidence": "None",
       "best_fit_for": "Teams wanting ASPM with pipeline/CI security plus SAST in one graph; Bearer CLI for privacy-aware scanning in Ruby/JS/Java/Go/Python projects",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "sources": "https://cycode.com/press/cycode-completes-acquisition-of-bearer-and-announces-new-cygives-developer-initiative/ | https://techcrunch.com/2024/03/05/cycode-acquires-bearer-to-accelerate-its-move-into-ai-enhanced-security-remediation/ | https://www.prnewswire.com/news-releases/cycode-releases-agentic-code-scanning-and-attack-chaining-post-mythos-eras-answer-to-cost-vs-precision-tradeoff-302866093.html | https://cycode.com/blog/ai-sast/",
       "product_url": "https://cycode.com/platform/sast/",
       "is_new_entrant": false,
       "is_new_entrant_basis": "Bearer acquired 2024; Cycode established ASPM vendor",
       "recent_updates": [
+        {
+          "date": "2026-12-02",
+          "type": "Feature launch",
+          "summary": "Cycode launched an Offensive Security module in its Complete platform: attack surface monitoring, deterministic DAST, Cycode Red (agentic white-box pentesting in private access) and agentic remediation in a scope, attack, remediate, verify loop. Cycode Red agents read the code behind a finding, attempt the exploit on the running app and return a reproducible request; proven exploits go to a Remediation agent that opens a PR, and a finding closes only after the attack fails twice after the fix (vendor description). Offensive Security is available to all customers; Cycode Red is private access. Vendor claims 61 previously unknown vulnerabilities in three OSS projects. Runtime-side feature adjacent to the SAST row.",
+          "source": "https://www.financialcontent.com/article/gnwcq-2026-12-2-cycode-adds-offensive-security-to-platform-ensuring-exploits-are-fixed-and-verified-in-todays-ai-attack-landscape"
+        },
         {
           "date": "2026-12-01",
           "type": "Feature launch",
@@ -1484,7 +1532,7 @@
       "type": "Open source (BSD-style)",
       "deployment": "On-prem / CLI, Maven/Gradle; air-gap supported",
       "languages_coverage": "Java, Apex, JavaScript, Kotlin, Swift, PL/SQL, Visualforce, XML, Scala, Modelica and more (PMD 7.x); CPD copy-paste detector for 20+ languages",
-      "key_features": "PMD 7.29.0 (30 Oct 2026) with monthly releases | Rule categories incl. security (limited), best practices, error-prone | XPath-based custom rules | Apex security rules valued in Salesforce shops | CPD duplicate detection | SARIF output | Type-aware Kotlin XPath rules (7.28.0) | 7.29.0 hardens PMD itself (CPD symlink handling, report escaping, XXE in XML parsing)",
+      "key_features": "PMD 7.29.0 (30 Oct 2026) with monthly releases | Rule categories incl. security (limited), best practices, error-prone | XPath-based custom rules | Apex security rules valued in Salesforce shops | CPD duplicate detection | SARIF output | Type-aware Kotlin XPath rules (7.28.0) | 7.29.0 hardens PMD itself (CPD symlink handling, report escaping, XXE in XML parsing) | PMD 7.30.0 (27 Nov 2026): Java ControlFlowInTest rule, Kotlin '..<' operator support",
       "ai_capabilities": {
         "ai_triage_false_positive_reduction": "Not offered / not documented",
         "ai_autofix": "Not offered / not documented",
@@ -1505,12 +1553,18 @@
       "indicative_cost_usd": "$0",
       "pricing_confidence": "High",
       "best_fit_for": "Salesforce Apex security checks and Java code-quality gates; complement, not SAST",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-12-14",
       "sources": "https://github.com/pmd/pmd/releases/tag/pmd_releases/7.27.0 | https://pmd.github.io/pmd/pmd_release_notes_pmd7.html | https://github.com/pmd/pmd/releases",
       "product_url": "https://pmd.github.io/",
       "is_new_entrant": false,
       "is_new_entrant_basis": "Mature OSS",
       "recent_updates": [
+        {
+          "date": "2026-11-27",
+          "type": "Release",
+          "summary": "Backfilled, outside the window: PMD 7.30.0 was published to Maven Central on 27 Nov 2026 (pmd-cli artefact date). Based on the 7.30.0-SNAPSHOT release notes (final notes not read): new Java rule ControlFlowInTest flags control flow in test methods that can hide which assertions run; Kotlin gains the '..<' range operator and type-name attributes on variable declarations; Java AddEmptyString and several lexer classes are deprecated; about 20 fixed issues. No security rules added.",
+          "source": "https://repo1.maven.org/maven2/net/sourceforge/pmd/pmd-cli/7.30.0/"
+        },
         {
           "date": "2026-10-30",
           "type": "Release",
@@ -1831,11 +1885,11 @@
     },
     {
       "tool": "Cursor Security Review (companion to Bugbot)",
-      "vendor": "Anysphere (Cursor)",
+      "vendor": "Anysphere (Cursor); acquired by SpaceX (closed 14 Aug 2026) and Cursor rebranded Grok Build on 30 Nov 2026, per secondary sources (The New Stack, Wikipedia citing SEC Form 8-K); primary announcement not read",
       "type": "Commercial",
       "deployment": "SaaS (Cursor cloud, GitHub app)",
       "languages_coverage": "Language-agnostic LLM review (not enumerated)",
-      "key_features": "PR-time security review launched 23 Sep 2026 for Teams and Enterprise | Traces user input through code to find SQL/command/template injection, authn/authz bypass, SSRF, unsafe deserialisation, unvalidated redirects, committed secrets, dependency vulns | Each finding has severity, attack path and proposed fix | Dismiss-with-reason suppresses re-raising | Custom enforcement rules in natural language | Bugbot retains style/quality review",
+      "key_features": "PR-time security review launched 23 Sep 2026 for Teams and Enterprise | Traces user input through code to find SQL/command/template injection, authn/authz bypass, SSRF, unsafe deserialisation, unvalidated redirects, committed secrets, dependency vulns | Each finding has severity, attack path and proposed fix | Dismiss-with-reason suppresses re-raising | Custom enforcement rules in natural language | Bugbot retains style/quality review | Product now ships as Grok Build desktop app and Grok Build TUI after the 30 Nov 2026 rebrand (SpaceX); IDE, agent sessions and model choice stated as unchanged",
       "ai_capabilities": {
         "ai_triage_false_positive_reduction": "Severity and attack-path reasoning; dismissal memory per PR",
         "ai_autofix": "Proposed fix per finding, applied via Cursor editor or Background Agent (suggested, not auto-PR)",
@@ -1851,17 +1905,23 @@
       "integrations": "IDE: Cursor | CI/CD: PR checks | SCM: GitHub, GitLab and Bitbucket referenced in Bugbot release notes (Oct 2026); Security Review availability per SCM unverified | Ticketing: none native",
       "sectors_reference_customers": "Not disclosed for Security Review; Bugbot used by 'thousands of teams' (vendor)",
       "analyst_position": "Not rated",
-      "cons_known_gaps": "Days old (Sep 2026); no benchmarks | Consumes usage credits; cost per PR not published | Cursor-only ecosystem, GitHub-first | No compliance reporting, SBOM, or dashboards | Not a substitute for enterprise SAST evidence",
+      "cons_known_gaps": "Days old (Sep 2026); no benchmarks | Consumes usage credits; cost per PR not published | Cursor-only ecosystem, GitHub-first | No compliance reporting, SBOM, or dashboards | Not a substitute for enterprise SAST evidence | Vendor change: Anysphere acquired by SpaceX (closed 14 Aug 2026, $60B all-stock) and Cursor rebranded to Grok Build on 30 Nov 2026; Bugbot and Security Review naming, roadmap and availability under Grok Build are not yet documented, and OpenAI models may no longer be available after OpenAI moved to cut Cursor's API access (Nov 2026) | Bundling into The X Subscription (Oct 2026) may change how Teams and Enterprise credits are priced",
       "pricing_model": "Usage credits within Cursor Teams ($40/user/month) and Enterprise plans",
       "indicative_cost_usd": "Included via credits; trial credits at launch; net cost not publicly disclosed",
       "pricing_confidence": "Low",
       "best_fit_for": "Cursor-standardised engineering teams wanting a lightweight security gate on PRs before enterprise SAST",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-14",
       "sources": "https://cursor.com/changelog | https://cursor.com/bugbot",
       "product_url": "https://cursor.com/bugbot",
       "is_new_entrant": true,
       "is_new_entrant_basis": "Security Review launched 2026-09-23; Bugbot launched mid-2025",
       "recent_updates": [
+        {
+          "date": "2026-11-30",
+          "type": "Rebrand",
+          "summary": "Backfilled, one day outside the window: on Monday 30 Nov 2026 SpaceX announced that Cursor is now Grok Build. The Cursor desktop app becomes the Grok Build desktop app and the existing Grok Build terminal UI becomes its companion, gaining Cursor's agent harness and third-party model support; the redesigned Agents Window is in open beta. SpaceX says plans, prices and usage limits are unchanged; from 7 Dec users tag @Build instead of @Cursor in Slack, GitHub, Linear and Jira. OpenAI model availability is unclear after OpenAI said it would cut Cursor's API access (deadline extended to 25 Nov). Neither the announcement coverage nor The New Stack mention Bugbot or Security Review by name, so their naming and availability under Grok Build are unverified. The cursor.com Bugbot release-notes URL now redirects to grok.com/product/build/changelog.",
+          "source": "https://thenewstack.io/spacex-cursor-grok-build/"
+        },
         {
           "date": "2026-10-12",
           "type": "Release",
@@ -1873,6 +1933,12 @@
           "type": "Feature launch",
           "summary": "Cursor launched Security Review (with Rollouts) for Teams and Enterprise: reads each PR in codebase context and posts one review comment listing exploitable bugs (injection, authn/authz bypass, SSRF, unsafe deserialisation, committed secrets, vulnerable dependencies) with severity, attack path and proposed fix; Bugbot keeps style/quality.",
           "source": "https://cursor.com/changelog/rollouts-and-security-reviewer"
+        },
+        {
+          "date": "2026-08-14",
+          "type": "Acquisition",
+          "summary": "Backfilled, outside the window and not previously recorded: SpaceX completed its all-stock acquisition of Anysphere (Cursor) on 14 Aug 2026 at an implied equity value of $60 billion (389,289,254 SpaceX Class A shares per the Form 8-K cited by Wikipedia). The option to acquire was announced 21 Apr 2026 and exercised 16 Jun 2026. Cursor continues as a wholly owned subsidiary being integrated into the SpaceXAI team. Secondary source (Wikipedia citing the 8-K and Bloomberg Law); primary filing not read.",
+          "source": "https://en.wikipedia.org/wiki/Cursor_(company)"
         }
       ]
     },
@@ -1944,7 +2010,7 @@
       "indicative_cost_usd": "Not publicly disclosed",
       "pricing_confidence": "None",
       "best_fit_for": "Startups wanting a free-to-cheap orchestrated OSS scanning plan with light AI triage",
-      "last_verified": "2026-09-26",
+      "last_verified": "2026-12-14",
       "sources": "https://www.jit.io/ | https://www.opengrep.dev/",
       "product_url": "https://www.jit.io/",
       "is_new_entrant": false,
