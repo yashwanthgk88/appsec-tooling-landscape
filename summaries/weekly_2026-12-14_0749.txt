@@ -51,7 +51,7 @@ Main reasons: each of the seven category agents had about 26 web searches and 45
 
 Where to look:
 Sheet tabs changed: Feature Updates (now 743 dated rows), New Entrants (SecureDesignStudio added), SAST, SCA, Secret Scanning, SBOM & AI BOM, Threat Modeling, Security Requirements, Platforms & ASPM, AI Capabilities, Scoring Matrix, Executive Summary (totals moved from 249 to 250 tools; AI maturity GA 165, Beta or Preview 15, Marketing claim 15, None 55).
-Commit: COMMIT_LINK_PLACEHOLDER
+Commit: https://github.com/yashwanthgk88/appsec-tooling-landscape/commit/5da24e2f8f25257c64b14cb2f0eaabf1fcf23f88
 Workbook: https://github.com/yashwanthgk88/appsec-tooling-landscape/blob/main/AppSec_Tooling_Landscape_2026.xlsx
 
 Email to yashwanth.k@gds.ey.com was not sent: no Gmail or Outlook mail tool is connected in this session (the Gmail connector is installed but not connected). The summary was delivered through the run notification with the workbook and this file attached.
