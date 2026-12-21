@@ -1,0 +1,58 @@
+Subject: AppSec tooling landscape weekly update 2026-12-21: 0 new tools, 89 updates
+Run: weekly sweep, window 2026-12-08 to 2026-12-21, run started 2026-12-21 07:49 IST
+Headline: 250 tools tracked, 0 new tools added, 63 tool rows updated with 89 dated updates, 187 unchanged (65 checked with no change, 29 could not be verified, 93 not reached this run).
+
+New tools added:
+None
+The new entrant sweep ran only in Secret Scanning, Security Requirements and Platforms and ASPM before the shared search allowance ran out. Leads for next run: 0security (open-source AI security agents, covered 16 Dec), OWASP ThreatAtlas and OWASP Let's Threat Model (Incubator projects, no in-window date found), Dawnguard (July 2026 funding, outside the window), plus the carried-over list (Threat Forge, DataParade, SecureSketch, TARAFlow, Trusera ai-bom, TuxCare SecureChain), none of which could be tied to an in-window launch.
+
+AI maturity changes:
+None
+Wording added with the level unchanged on: GitHub Advanced Security and GitHub SBOM export (Copilot code review security scans moved from preview to GA on 15 Dec), GitHub Secret Protection (on-demand secret scanning in VS Code Chat, preview), GitLab rows (new Secret Scanning engine GA; Skill Analyzer and Claude Code activity import in beta), HCL AppScan on Cloud (AI SAST analysis on by default), Semgrep (Preflight public beta), Sonatype (AI/ML Governance Dashboard), SonarQube (CBOM with post-quantum readiness, beta), Checkmarx One (Claude Mythos available as a Fusion model), SD Elements (role-level MCP permissions).
+
+Notable updates:
+GitLab 19.7, six categories, 2026-12-17: the new GitLab Secret Scanning engine is GA for Ultimate (generic prefix-less detection, confidence scores, validity checks for 87 token types) and findings can block merge requests; automated triage and remediation profiles are GA with AI credit estimates; third-party CycloneDX SBOM import in beta; Skill Analyzer for AI agent skill files in limited beta; a Claude Fable 5.2 option for business-logic scanning; per-user daily AI credit caps. Detection benchmarks are vendor claims.
+GitHub, five categories, 2026-12-14 to 2026-12-17: Copilot code review Adaptive and Max effort and its three security scans (secrets, dependency vulnerabilities, licence compliance) are GA and billed in AI credits (vendor states about $0.25 to $10 per review; Adaptive becomes default on 14 Jan 2027); package firewall covers PyPI in preview; Dependabot version updates can be triggered on demand through the REST API; on-demand secret scanning reaches VS Code Chat in preview; secret risk assessments show public leak counts without a Secret Protection licence.
+Sonatype, SCA and SBOM, 2026-12-16: AI/ML Governance Dashboard (models in code, consuming apps, risk, lineage); Agent P opens remediation pull requests on GitHub and GitLab.com with CI validation; Firewall malware detection extended to Conan, RubyGems, Go and Conda.
+Aikido Security, four categories, 2026-12-14 to 2026-12-18: CBOM and AIBOM reports, Aikido Artifacts (malware-screened package registry that holds back brand-new releases), repository threat models, Zen Sidequest decoy credentials for AI attackers (beta), iOS pentesting of IPA files.
+Checkmarx One, three categories, 2026-12-08 and 2026-12-17: Anthropic Claude Mythos available to Fusion SAST customers on request (vendor press release); project-to-application association GA in release 3.72.
+CodeRabbit Security, SAST, 2026-12-17 (pricing change): base charge per review capped at 5 Carrots (about $5) on Essentials and 10 on Advanced and Enterprise; new coding-agent setup guides and pull request lookup from Claude.
+Tidal Cyber, Threat Modeling, 2026-12-16 (acquisition): acquired Detecteam, maker of the REFLEX AI detection engineering technology; terms not disclosed; read via a secondary report.
+SecureFlag Threat Canvas, Threat Modeling, 2026-12-17: StoryGuard derives per-story security requirements from threat models, pushes them to coding agents through the SecureFlag MCP Server and verifies the controls in code; availability and pricing not stated.
+SonarQube Server 2026.6, SAST, 2026-12-15: CBOM with post-quantum readiness (beta), MCP Server OAuth sign-in for agents, Hunter Agent on Bitbucket and with Kimi K3 and GLM 5.3 models.
+Snyk, SBOM and Platforms, 2026-12-08 to 2026-12-18: Test API runs AI-BOM tests without the CLI (early access); .NET 11, PHP 8.6, Swift 6.4 and sbt 2 support; CLI v1.1310.0; a pre-announced Snyk Code update for 18 Jan 2027 with hand-written cryptography detection.
+Black Duck Polaris, SAST and Secret Scanning, December 2026 (day not stated): a Black Duck plugin for Claude Code brings Signal Agentic Fix, scanning Claude's changes for high and critical static issues with up to three fix attempts.
+Akeyless, Secret Scanning, 2026-12-16 (analyst placement): Overall Leader in the 2026 KuppingerCole Leadership Compass for Enterprise Secrets Management (vendor release). Cycode, Platforms and ASPM, 2026-12-08: Visionary Leader in the 2026 Frost Radar for ASPM (vendor statement).
+SD Elements, Threat Modeling and Security Requirements, 2026-12-19 (second release date approximate): workflow prompt management (2026.12.1) and role-level MCP permissions limiting what AI agents can do through the MCP server (2026.12.2).
+Conviso Platform, Security Requirements, observed 2026-12-21: docs and blog domains now redirect to conviso.io; cut-over date unknown, row URLs stale, releases after 4.27 unverified.
+Socket, SCA, 2026-12-16 and 2026-12-17: Renovate creator Rhys Arkins joined as Head of Product, Autonomous Remediation; Socket Shield Partner Program launched with GuidePoint Security as flagship partner.
+Also recorded: Endor Labs CBOM exports and Echo image and library support (14 and 16 Dec, headlines only); Mend Platform 26.11.2 (13 Dec); Veracode integration maintenance including the Jira Cloud app move to Atlassian Forge with no rollback (10 to 17 Dec); HCL AppScan on Cloud SAST client 8.0.1768 and DAST engine 10.13.1 (14 and 17 Dec); JFrog SBOM repository separation and faster secrets scanning (14 and 15 Dec, titles only); GitGuardian certificate inventory from Azure Key Vault (14 Dec) and ggshield 1.58.0 release candidates; TruffleHog December detectors; Kingfisher v2.23.0; Semgrep November recap and week-of-7-Dec notes; Syft v1.58.0; Dependency-Track 5.2.3; cdxgen v13.10.0 with post-quantum flags; Corgea 10 Dec changelog; Prime Security agent-side design review (16 Dec); Wiz Workflows update (16 Dec, listing only); Siemens Polarion ALM 2612 with MCP integration (2 Dec, backfilled).
+
+Other updates recorded:
+All dated updates per category, including the ones listed above: SAST 14, SCA 16, Secret Scanning 14, SBOM and AI BOM 19, Threat Modeling 5, Security Requirements 4, Platforms and ASPM 17.
+The same news item is counted once on each row it applies to. 86 of the 89 entries are dated inside the window; 3 are earlier items recorded with their real dates (Semgrep week of 7 Dec on two rows, Polarion ALM 2612 of 2 Dec).
+
+Checked with no change:
+SAST 7, SCA 9, Secret Scanning 9, SBOM and AI BOM 3, Threat Modeling 15, Security Requirements 12, Platforms and ASPM 10
+
+Could not be verified this run:
+29 rows had no dated vendor page in the window that could be read:
+SAST (3): GitHub Advanced Security / CodeQL (only stale changelog copies); Kodem; Mobb
+SCA (1): Grype with Syft (stale releases page)
+Secret Scanning (4): HCP Vault Radar; Gitleaks; Entro Security; Cremit
+SBOM and AI BOM (1): Anchore Enterprise (6.4.0 listed, page not readable)
+Threat Modeling (16): Devici; SecureDesignStudio; Oplane; AWS Threat Composer; Amazon Q and Bedrock threat modeling; AWS Threat Designer; Red Hat agentic-threat-modeling; Threagile; OWASP Threat Dragon; OWASP AppSec Agent; OWASP Cornucopia and Elevation of Privilege; CAIRIS; Threatest; securiCAD; Tutamen; Aribot
+Security Requirements (3): Jit Security Plans; Aptori; SAMMY
+Platforms and ASPM (1): JFrog Platform (press room blocked)
+Most Threat Modeling rows are GitHub-hosted projects; github.com and the GitHub API are not reachable from the scheduled session, so their release lists could not be read.
+A further 93 rows were not reached before the shared web search allowance ran out:
+SAST 13, SCA 13, Secret Scanning 4, SBOM and AI BOM 26, Threat Modeling 5, Security Requirements 9, Platforms and ASPM 23.
+They keep their old check date and go first next week. Names are in CHANGELOG.md under 2026-12-21.
+Main reasons: the seven category agents shared one search allowance of about 200 searches for the whole run, so each got roughly 23 to 39; the page fetch tool refused every address that had not first appeared in a search result; GitHub pages and several vendor homepages were refused or served stale copies.
+
+Where to look:
+Sheet tabs changed: Feature Updates (now 799 dated rows), SAST, SCA, Secret Scanning, SBOM & AI BOM, Threat Modeling, Security Requirements, Platforms & ASPM, AI Capabilities, Scoring Matrix. New Entrants and Executive Summary did not change (250 tools; AI maturity GA 165, Beta or Preview 15, Marketing claim 15, None 55).
+Commit: https://github.com/yashwanthgk88/appsec-tooling-landscape/commit/780bf16924fba15c85aaa500da8bb0209fc6fbbf
+Workbook: https://github.com/yashwanthgk88/appsec-tooling-landscape/blob/main/AppSec_Tooling_Landscape_2026.xlsx
+
+Email to yashwanth.k@gds.ey.com was not sent: no Gmail or Outlook mail tool is connected in this session. The summary was delivered through the run notification with the workbook and this file attached.
